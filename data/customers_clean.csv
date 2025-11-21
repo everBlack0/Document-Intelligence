@@ -1,0 +1,938 @@
+customer_id,first_name,last_name,email,phone,company,industry,customer_since,status,country,city,postal_code,credit_limit,lifetime_value,data_quality_score
+CUST00001,Jacqueline,Barnes,johnsonjoshua@example.org,(518)519-6001,"Guzman, Hoffman and Baldwin",Consulting,2024-09-13,Active,Namibia,Lisatown,21427,30099.46,160636.63,100
+CUST00002,Michael,Lee,jpeterson@example.org,001-851-316-1559x40781,"Carter, Fuller and Mcclure",Manufacturing,2021-06-22,Inactive,Aruba,Port Keith,10959,65264.15,248367.11,100
+CUST00003,Angela,Cohen,michellejames@example.com,+1-952-855-3419x2832,Mayo-Bowman,Retail,2021-05-10,Active,Denmark,Port Leslieview,9176,64757.76,189750.09,100
+CUST00004,William,Davis,robinbradley@example.net,837-767-2423x88496,Osborn and Sons,Technology,2021-04-13,Inactive,Tokelau,East Courtneychester,78673,87195.8,11737.63,100
+CUST00005,Danielle,Lynch,cruzcaitlin@example.com,648.401.8451x46270,"Gaines, Harrell and Evans",Technology,2022-03-07,Active,Holy See (Vatican City State),New Stephanie,70015,8892.3,225914.48,100
+CUST00006,Tamara,Hickman,georgetracy@example.org,(443)903-9117x182,"Martin, Rose and Obrien",Real Estate,2022-08-04,Prospect,Rwanda,Raymondstad,57923,34342.22,57128.92,100
+CUST00007,David,Walls,omartinez@example.org,309-583-9301x03105,Caldwell-Lewis,Consulting,2025-09-27,Active,Morocco,Sanchezfort,53855,85977.58,203809.34,100
+CUST00008,Nancy,Jones,clintonhopkins@example.com,(467)801-0651x33387,Ramirez and Sons,Finance,2025-07-24,Active,Bolivia,Lake Yvettetown,12725,11902.72,195054.78,100
+CUST00009,Jill,Brown,gabrieltucker@example.org,(502)660-6474x6872,Novak PLC,Consulting,2023-07-20,Active,Azerbaijan,New Thomashaven,21136,27981.45,243081.54,100
+CUST00010,Leslie,Green,yuchristopher@example.org,291-336-1939,Sandoval-Cunningham,Consulting,2023-07-22,Active,Dominican Republic,Randyport,60430,65775.79,56052.93,100
+CUST00011,Jade,Carr,sarah10@example.com,+1-791-618-3842x513,Kim PLC,Manufacturing,2025-05-19,Active,Algeria,Sarahville,18102,9215.57,171013.5,100
+CUST00012,Dana,Green,darrell18@example.org,849-635-3487x401,Smith and Sons,Manufacturing,2024-08-21,Inactive,Micronesia,Hoffmanville,10363,9069.37,197677.21,100
+CUST00013,Richard,Oliver,amydavenport@example.net,+1-526-520-4505,"Garcia, Deleon and Henson",Education,2022-03-13,Active,Uzbekistan,Port Francisco,23707,54816.04,102962.21,100
+CUST00014,Mark,Lin,,563-542-1607x33754,Keller Group,Healthcare,2023-04-04,Active,Guernsey,Frazierside,43905,75271.7,94732.6,75
+CUST00015,April,Drake,wilsontara@example.org,001-340-819-6556,"Lee, Williams and Graham",Healthcare,2022-07-23,Active,Haiti,Jonesmouth,82179,63628.98,85078.12,100
+CUST00016,Kristi,Lawson,elizabeth14@example.net,665-864-8236x6299,"Bass, Torres and Clark",Consulting,2023-08-16,Active,Lao People's Democratic Republic,Ramosborough,67501,66171.57,153533.22,100
+CUST00017,Tracey,Carr,yleon@example.net,(514)589-5134,Johnson and Sons,Finance,2021-07-02,Active,Korea,Mercadoshire,25986,23966.3,149883.9,100
+CUST00018,Karina,Ramos,psnyder@example.org,+1-401-963-2870x8317,"Schmidt, Hansen and Stewart",Finance,2025-03-05,Inactive,Japan,Merrittfort,59492,45564.75,34354.39,100
+CUST00019,Patrick,Hernandez,karen48@example.com,+1-434-571-4345x5812,Individual,Education,2022-09-13,Prospect,Bahrain,Russellside,61570,89853.73,202374.35,100
+CUST00020,Anthony,Rogers,abrown@example.com,001-590-996-7054x66889,Nelson Group,Real Estate,2024-04-27,Active,Saint Kitts and Nevis,Port Tanner,17229,59500.13,213597.49,100
+CUST00021,Nicholas,Walton,meadowsbrittany@example.net,7165272046,Murphy-Juarez,Technology,2024-06-19,Prospect,El Salvador,South Andrewside,7327,28159.12,94719.75,100
+CUST00022,Tamara,Higgins,jeffrey10@example.org,530.992.3271,"Scott, Wood and Obrien",Finance,2022-04-10,Active,Georgia,New Anthonyport,75971,93173.48,65657.89,100
+CUST00023,Alexander,Fisher,,+1-866-731-9314x91905,Hunter LLC,Finance,2025-01-19,Active,Botswana,Yumouth,93209,10020.0,246182.01,75
+CUST00024,Matthew,Snyder,ryangross@example.net,998-577-6945x314,Hudson-Barnett,Manufacturing,2023-08-24,Active,Cocos (Keeling) Islands,Lewisview,45109,82924.72,186120.71,100
+CUST00025,Angela,Cooper,nicole48@example.org,531.836.7837x77014,"Sanchez, Beck and Wood",Education,2025-07-24,Prospect,Greenland,Jacquelineview,40690,80959.45,195777.48,100
+CUST00026,Amanda,Hill,jerry35@example.org,001-682-533-7498x9413,White-Smith,Retail,2021-05-06,Active,Micronesia,Heidiberg,84107,98612.44,39391.29,100
+CUST00027,Stacy,Miller,agarcia@example.net,377-275-2047x1167,Hernandez PLC,Real Estate,2022-12-29,Inactive,British Indian Ocean Territory (Chagos Archipelago),Obrienbury,68995,22423.26,165584.88,100
+CUST00029,Laura,Larson,ocarter@example.com,001-447-613-4936x183,Jones and Sons,Healthcare,2025-09-21,Inactive,Uruguay,Scottmouth,90767,91950.32,113394.3,100
+CUST00030,Denise,Moon,holly48@example.net,271.690.6594x0139,"Williams, Avila and Ruiz",Retail,2022-06-04,Active,Myanmar,Waltersfort,12460,92713.52,229079.27,100
+CUST00031,Aaron,Booth,vbailey@example.com,+1-712-356-7468x07154,Hancock-Bryan,Education,2024-10-23,Active,Isle of Man,East Aprilfort,82474,86478.44,218705.82,100
+CUST00032,Maureen,Wilson,nwolf@example.com,+1-424-677-1093,"Smith, Russell and Walker",Technology,2021-11-17,Active,Oman,South Sarah,38755,43423.26,244369.65,100
+CUST00033,Bethany,Keller,robert77@example.org,682.263.9821x465,Barber-Monroe,Healthcare,2022-02-22,Active,Kiribati,Reedside,71729,31638.13,176840.42,100
+CUST00034,Martin,Garcia,ugibson@example.org,001-939-263-6057x662,Shaw PLC,Real Estate,2024-08-16,Active,Bolivia,Smithberg,54237,83785.86,98853.99,100
+CUST00035,Julie,Hamilton,charlesharrington@example.com,696-515-8657x80913,Individual,Consulting,2021-09-19,Active,Senegal,South Garrettport,4295,86499.81,72136.65,100
+CUST00036,Steven,King,nguyenbrian@example.com,(862)538-6922x219,Durham-Thomas,Education,2023-01-20,Churned,Papua New Guinea,Port Stevenport,89316,44603.77,115491.05,100
+CUST00037,Randy,Smith,charleslandry@example.net,664-674-3671x3695,Spence Ltd,Consulting,2021-04-19,Churned,United States Minor Outlying Islands,Wallport,30663,24959.64,56322.18,100
+CUST00038,Alyssa,Mcintyre,jeffery39@example.com,+1-421-504-7095x21456,Buchanan LLC,Consulting,2022-04-13,Active,Equatorial Guinea,Coffeyport,98354,7542.17,55891.65,100
+CUST00039,Angel,Henson,linda71@example.org,001-836-785-1604x81754,Leonard Group,Healthcare,2025-08-28,Active,Greece,Lake Bryan,61353,45259.87,94370.79,100
+CUST00040,Brenda,Barber,debra12@example.org,9477113826,"Avery, Horton and Fernandez",Finance,2024-05-30,Active,Palau,Port Tracychester,37167,70958.23,242261.24,100
+CUST00041,Danielle,Maddox,vaughnjeff@example.com,551.358.5064,Davis-Lewis,Manufacturing,2021-04-24,Active,Solomon Islands,Johnberg,74501,79669.26,98290.11,100
+CUST00042,David,Howard,caseyhubbard@example.org,001-433-652-9042,Rodriguez Inc,Manufacturing,2022-11-27,Active,Namibia,Alfredview,7369,27949.96,170802.37,100
+CUST00043,Stephen,Maynard,judyfox@example.net,577-258-9178,"Logan, Camacho and Boyd",Consulting,2021-05-25,Active,Lesotho,Simmonsville,64761,82625.54,189811.67,100
+CUST00044,Melissa,Curtis,fjones@example.com,+1-621-924-9985x698,"Jacobs, Garcia and Miles",Real Estate,2025-07-27,Active,Saint Helena,South Shannon,30450,56558.01,237186.78,100
+CUST00045,Sue,Hoffman,dmorgan@example.com,(315)765-4527x11116,Hawkins PLC,Technology,2021-12-02,Active,Isle of Man,Morganchester,95011,55300.48,106346.65,100
+CUST00046,Megan,Villegas,schmittcaroline@example.com,798-332-7315,Andrews-Aguirre,Technology,2025-08-13,Active,Anguilla,Anthonyview,92605,89370.09,208698.12,100
+CUST00047,Jennifer,Frank,sandra50@example.org,(896)812-0183,Peterson-Wood,Retail,2025-09-16,Inactive,Nepal,North Ericton,88839,79320.9,239796.73,100
+CUST00048,Brian,Harris,nelsonebony@example.com,+1-976-643-8156x149,Walker PLC,Technology,2022-09-05,Inactive,Seychelles,Port Jonathan,43508,19556.25,202899.55,100
+CUST00049,Michelle,Johnston,smithjulie@example.org,(268)838-8516,Stevens Inc,Real Estate,2025-10-04,Prospect,Iraq,Robertsfurt,3234,78834.11,138951.22,100
+CUST00050,Cynthia,Schmidt,george97@example.net,(716)513-6968x164,Maxwell-Jones,Technology,2022-07-13,Active,United Kingdom,Michaelberg,31469,15345.39,40717.99,100
+CUST00051,Scott,Turner,thomasjames@example.net,(712)777-9979,Gonzales Group,Healthcare,2023-03-21,Prospect,Nauru,West Williamport,61022,72250.51,151492.01,100
+CUST00052,Edward,Brown,xjohnson@example.com,219-998-6798,"Pearson, Morris and Alvarez",Finance,2021-10-05,Active,Sudan,Toniland,66633,53136.05,198616.35,100
+CUST00054,Michael,White,aguilardonald@example.com,762-291-4865x2816,Individual,Education,2022-09-14,Active,Guam,Leeberg,20809,95820.62,190835.6,100
+CUST00055,Tara,Bishop,phillipskristin@example.net,001-988-205-9296x22292,Diaz-Ball,Finance,2024-09-12,Prospect,Djibouti,West Tammy,61975,94508.11,128564.71,100
+CUST00056,Angela,Garcia,michealvalentine@example.com,946.788.6239x240,Individual,Education,2025-04-08,Inactive,Thailand,West Christopherburgh,36256,17861.2,37477.17,100
+CUST00057,Anthony,Galvan,jwhitehead@example.com,737-550-6068,Vang-Brooks,Manufacturing,2023-09-25,Prospect,Somalia,East Benjamin,62426,17458.37,116958.36,100
+CUST00058,John,Fowler,katherineharrison@example.net,8103432898,Young-Martinez,Retail,2024-10-08,Active,Bahrain,Port Rebeccaside,2655,93137.9,214131.85,100
+CUST00059,Andrew,Marks,,7953396218,"Stephens, Hartman and Romero",Manufacturing,2021-04-02,Active,North Macedonia,Zavalaview,98453,91475.01,81371.83,75
+CUST00060,Bradley,Gonzalez,kellycarlos@example.org,001-419-352-0585x2772,"Parsons, Ellis and Carter",Consulting,2021-03-28,Prospect,Germany,Zacharyside,62550,40280.61,166961.76,100
+CUST00061,Ryan,Carney,benjamin34@example.com,001-705-641-5667x65277,Acosta Inc,Healthcare,2022-06-01,Active,Mayotte,Manuelland,43482,67732.28,82893.44,100
+CUST00062,Erika,Kim,kirk96@example.org,001-775-470-5964x016,Thomas PLC,Manufacturing,2021-12-15,Active,Bangladesh,Port Deanna,47968,55026.47,56494.47,100
+CUST00064,Sara,Little,jane39@example.com,001-373-612-1727x155,York-Joseph,Education,2023-12-16,Active,Malawi,North Tracie,18703,90776.86,4819.56,100
+CUST00065,David,Stewart,kristyjohnson@example.net,001-857-982-9114,"Jenkins, Ortiz and Andrews",Consulting,2021-07-06,Active,Korea,Frazierstad,17322,87837.32,247746.15,100
+CUST00066,Stephanie,Hill,katrinaanderson@example.net,7186242253,King Ltd,Healthcare,2023-06-16,Active,Nicaragua,New Danielleshire,76607,80574.64,6554.3,100
+CUST00067,Richard,Chavez,georgeweber@example.net,690-601-0943x96907,Sanchez-Aguirre,Consulting,2021-05-23,Prospect,Cayman Islands,Perrymouth,27242,45719.96,104106.82,100
+CUST00068,Sonia,Lin,catherine55@example.net,(962)558-8153x714,Davis LLC,Real Estate,2024-06-09,Active,Egypt,Port Mark,76219,14082.2,230124.32,100
+CUST00069,Nicole,Pena,james27@example.net,774.270.1687x339,Campbell PLC,Consulting,2024-11-19,Active,France,Port Danielberg,35165,10149.91,181290.69,100
+CUST00070,Phillip,Norton,kathryn50@example.com,9986358416,"Becker, Wilson and Hester",Consulting,2023-10-07,Active,Moldova,Kariborough,79467,76015.82,65288.09,100
+CUST00071,Jodi,Evans,cporter@example.org,(757)787-2982,Long PLC,Technology,2023-09-29,Active,Madagascar,Ericksonport,62746,40695.83,119739.94,100
+CUST00072,Christine,Randall,richardsonemily@example.com,001-240-997-4993,Warren Ltd,Retail,2022-02-20,Churned,Swaziland,North Ashley,92319,11492.55,144234.31,100
+CUST00073,Amanda,Payne,,(926)836-8970x28385,Frye-Stevens,Healthcare,2023-02-17,Active,New Zealand,Leebury,37070,84290.24,1638.15,75
+CUST00074,Kelly,Roberts,jeffrey44@example.net,875.875.8441,Blevins-Ballard,Retail,2021-07-21,Active,Guatemala,Douglasfort,28548,20041.27,89365.11,100
+CUST00075,Erin,Taylor,marianelson@example.net,001-242-319-9330x833,Rivera-Kennedy,Real Estate,2025-07-24,Active,Vanuatu,South Denise,62851,68306.81,12164.59,100
+CUST00076,Carrie,Hebert,wsantos@example.com,440-619-3802x62067,Smith PLC,Finance,2023-09-24,Active,Finland,Haysside,69224,86725.54,80073.57,100
+CUST00077,Zachary,Miller,ismall@example.net,543.415.2742x054,"Chase, Prince and Wilcox",Real Estate,2021-09-10,Active,Colombia,South Marcus,33013,13985.24,216159.84,100
+CUST00079,Bryan,Kelley,jeffreyanderson@example.org,995.768.7833x918,Stark Inc,Finance,2025-03-07,Inactive,Cook Islands,East Mark,68703,61125.04,104023.51,100
+CUST00080,Jennifer,Foster,nwilson@example.net,001-871-987-0728,"Brown, Ford and Roman",Consulting,2020-11-27,Active,Samoa,New Charles,56035,66161.17,133832.56,100
+CUST00081,David,Haney,isabella80@example.org,404.762.2656x7661,Individual,Manufacturing,2024-03-23,Prospect,Marshall Islands,Lake Tiffany,956,36690.4,135307.65,100
+CUST00082,Christina,Mayer,goodsteven@example.net,+1-668-563-3752,"Cannon, Johnson and Keller",Education,2021-01-05,Active,Dominican Republic,North Craig,4901,97741.83,4340.23,100
+CUST00083,Loretta,Young,tharper@example.org,606.573.8302,"Johnston, Ray and Barton",Real Estate,2022-02-06,Active,Panama,South Kevin,8490,99627.27,125504.88,100
+CUST00084,Jasmine,Shaffer,conniesimmons@example.com,8564856624,"Wells, Atkinson and Turner",Real Estate,2021-05-16,Active,Monaco,Faulknerside,69968,64807.01,197244.75,100
+CUST00085,Molly,Cook,paulscott@example.com,+1-317-551-8304x6990,"Ramsey, Hansen and Mendoza",Manufacturing,2021-01-04,Active,Croatia,Lake David,99372,13444.16,196931.76,100
+CUST00086,Jennifer,Gill,srocha@example.net,001-636-738-5467x854,"Andrade, Owens and Lang",Retail,2023-08-09,Inactive,United States Virgin Islands,West Lawrence,6493,31233.51,144758.89,100
+CUST00087,Lorraine,Levy,joycesmith@example.net,001-596-942-3536,"Pena, Cohen and Scott",Technology,2025-01-20,Active,Kuwait,Lake Laura,22686,35223.94,111996.7,100
+CUST00088,Sarah,Durham,jenniferfreeman@example.net,+1-508-901-0062x3120,Brown-Little,Technology,2025-01-11,Inactive,Andorra,New Andreatown,2693,94066.06,233413.43,100
+CUST00089,Stephen,Sanchez,amanda40@example.net,001-762-611-8233x984,Miller-Chung,Technology,2022-10-20,Active,French Southern Territories,Lake Victoriaton,12756,79520.9,162783.08,100
+CUST00090,Paige,Alvarez,jgray@example.com,2025176591,Valenzuela Ltd,Finance,2021-04-11,Inactive,Uzbekistan,Lake Saraside,74361,16720.68,178487.87,100
+CUST00091,Vanessa,Ramsey,whitemelissa@example.org,892.761.4293,Campos-Taylor,Finance,2025-02-20,Active,Samoa,Brianchester,30928,30610.93,10718.76,100
+CUST00092,Joseph,James,petersonkayla@example.net,(850)347-7358x6629,"Phillips, Wright and Jones",Retail,2022-03-12,Churned,Saint Vincent and the Grenadines,Stewartville,12496,5607.14,147336.75,100
+CUST00093,Christopher,George,hahnsean@example.com,821-326-7888,Davis PLC,Healthcare,2023-08-22,Prospect,Tonga,Smithchester,51330,81229.82,148124.48,100
+CUST00094,Robert,Washington,hardyanita@example.org,001-982-462-2444,Jackson LLC,Education,2021-07-14,Active,Guyana,Sherylfort,78332,61277.11,32512.83,100
+CUST00095,Luis,Navarro,stephentaylor@example.org,(559)965-7569x2459,Thompson-Sanders,Real Estate,2025-01-21,Inactive,Morocco,West Nicholas,52003,44107.95,127352.09,100
+CUST00097,Alex,Green,iaguilar@example.net,001-268-805-8911x352,Sheppard-Jordan,Healthcare,2025-03-23,Active,San Marino,South Neil,61195,48271.64,115025.09,100
+CUST00098,Carlos,Williams,michaeljohnson@example.org,961-312-5457x3875,Bowen-Chavez,Finance,2021-11-10,Active,Angola,Deborahburgh,97558,96143.52,41542.43,100
+CUST00099,Janet,Harris,zacharyarnold@example.com,+1-267-536-2266,Vargas-Price,Technology,2021-05-31,Prospect,Morocco,Port Monicaburgh,48446,57958.93,92419.2,100
+CUST00100,John,Wilson,james14@example.net,485.696.9691x5579,"Lawrence, Powers and Edwards",Finance,2024-01-21,Active,Puerto Rico,New Paul,78675,36184.51,70303.48,100
+CUST00101,Tamara,Wagner,baileyhenderson@example.com,+1-782-282-7422x5790,Taylor-Ochoa,Consulting,2025-02-02,Active,Ireland,Perrymouth,64555,39947.04,143351.45,100
+CUST00102,Bobby,Ball,christopherjohnson@example.org,304-638-4279x7881,"Morrow, Richardson and Carson",Real Estate,2025-07-12,Active,Cuba,Garciabury,39522,85536.57,16829.4,100
+CUST00103,Ashley,Patel,colemichael@example.org,513.239.5962x923,Individual,Technology,2025-06-18,Active,Chile,Tiffanyport,38424,19180.07,177701.83,100
+CUST00104,Nicole,Davis,stephanie81@example.org,001-660-842-2325x36729,Hayes-Schultz,Finance,2025-04-07,Prospect,San Marino,Heatherstad,60098,12805.89,107571.73,100
+CUST00105,Becky,Knight,amurphy@example.net,975-618-6363,Clayton-Morgan,Consulting,2025-01-03,Prospect,Solomon Islands,Patriciaton,6522,55962.8,10383.52,100
+CUST00107,April,Wallace,erik41@example.net,(241)552-0643x611,Miller-Wheeler,Consulting,2020-12-13,Prospect,Qatar,Lisachester,91469,63331.13,204697.82,100
+CUST00109,Carolyn,Griffith,courtneyhernandez@example.com,+1-473-511-2196x565,Newman-Wright,Finance,2023-04-22,Active,Slovakia (Slovak Republic),Port Melanieport,27429,18445.27,41035.5,100
+CUST00110,Ashley,Diaz,juliephillips@example.org,276.713.7918,Anderson-Valencia,Manufacturing,2022-05-08,Active,Serbia,Bestland,2688,27150.15,131189.87,100
+CUST00111,Terri,Moore,smithjason@example.org,(384)686-6618x8924,Dixon and Sons,Manufacturing,2023-08-30,Prospect,India,West Hollybury,8090,23237.0,223674.35,100
+CUST00112,Joseph,Tanner,christopherhamilton@example.com,+1-690-442-1020x275,Martinez-Norman,Retail,2021-02-17,Active,Grenada,Nelsonland,34966,73863.24,179269.61,100
+CUST00113,Samantha,White,crawfordwilliam@example.org,292.552.4191x3800,Ruiz Group,Healthcare,2021-03-07,Active,Micronesia,Walkerbury,55060,62365.19,95435.33,100
+CUST00114,Alan,Gonzalez,joseph19@example.com,980-623-8061,Murphy-Tran,Retail,2025-09-04,Active,Slovenia,Jodibury,61308,94500.77,133582.57,100
+CUST00115,Melinda,Acosta,brittany73@example.net,+1-232-706-0385,Blake Group,Technology,2021-10-06,Active,Costa Rica,South Travis,8351,71044.06,190267.19,100
+CUST00116,Sara,Long,jenniferdavis@example.org,865.471.9182x61990,Carter LLC,Real Estate,2023-08-28,Active,Ghana,Nelsonland,27070,50114.22,144573.93,100
+CUST00117,Christopher,Aguirre,kimberlyrichards@example.org,527-975-6185,Ford-Phelps,Education,2023-06-21,Active,Sweden,East Marymouth,19942,27689.75,104278.11,100
+CUST00118,Alexander,Greer,dawsontanya@example.com,404.342.0678x83171,Individual,Education,2022-10-09,Active,Bulgaria,Port Richard,90453,20836.69,121402.16,100
+CUST00119,Lorraine,Foster,aguilarjonathan@example.org,9132721510,Glass Group,Consulting,2021-02-17,Inactive,Hong Kong,Thompsonborough,25031,14018.99,237364.42,100
+CUST00120,John,Mcknight,joshua20@example.net,+1-493-847-6870x146,Day PLC,Technology,2025-07-04,Inactive,South Africa,South Kimberlystad,63374,34174.39,174748.11,100
+CUST00121,Joseph,Velasquez,kcooper@example.net,564-420-5930x40785,Wright and Sons,Retail,2021-05-10,Prospect,Serbia,New Meghan,51412,86647.82,82707.24,100
+CUST00122,Jesse,Robinson,savannah22@example.org,001-555-990-5992,"Parker, Henry and Davis",Consulting,2025-05-11,Active,Lesotho,West Samanthaborough,17604,72154.91,112211.18,100
+CUST00123,Kevin,Taylor,jennifer50@example.org,(392)718-5156,Individual,Retail,2022-03-22,Active,Saint Martin,Connerfort,85590,45102.19,100978.3,100
+CUST00124,Jeffrey,Cunningham,grant89@example.com,892.264.4220,Guzman PLC,Technology,2025-02-06,Prospect,Cambodia,Juliebury,45958,74786.04,11072.89,100
+CUST00125,Nicole,Snyder,gary15@example.com,2438315410,Oconnor-Costa,Healthcare,2024-02-07,Churned,Guernsey,Garciafort,76267,89363.55,91982.43,100
+CUST00126,Pamela,Moore,franciscojones@example.org,705-941-1526x2181,"Johnson, Dunlap and Martin",Technology,2021-09-28,Active,Greenland,East Robert,73129,54596.62,188518.47,100
+CUST00127,Timothy,Davis,donna43@example.org,8693872050,Colon-Weber,Education,2022-08-22,Inactive,Chile,Tiffanyfort,15640,80262.09,225694.42,100
+CUST00128,Bryan,Goodwin,kristen77@example.net,918-962-5652x704,Perez-Adams,Healthcare,2021-09-14,Active,Belize,Lindseychester,99651,60875.12,65361.46,100
+CUST00129,Teresa,Stokes,angelarandall@example.net,(487)393-7416x08989,Thompson-Joyce,Finance,2021-12-15,Active,Armenia,Millerchester,26966,86125.58,237530.82,100
+CUST00130,Kristin,Dean,maryscott@example.net,916-286-8548,Individual,Real Estate,2025-04-29,Active,Slovenia,Rodriguezberg,19925,67675.32,192300.15,100
+CUST00131,Pamela,Rivera,buckleyanna@example.org,885-464-6799x7024,"Franklin, Steele and Williams",Manufacturing,2022-11-26,Inactive,Australia,Mccallstad,3152,6135.17,202492.5,100
+CUST00132,Joyce,Malone,lisa44@example.com,513.824.7546x9137,Individual,Finance,2024-01-23,Active,Swaziland,New Laceyland,41280,28190.27,57267.96,100
+CUST00133,Randy,Leblanc,htaylor@example.net,7235303070,Richardson-Marshall,Retail,2021-02-20,Active,Dominican Republic,Tracymouth,23777,31304.85,138900.73,100
+CUST00135,Tammy,Franco,johnnytrujillo@example.com,001-846-365-7437x489,Hunt Ltd,Finance,2025-08-28,Active,Oman,Kennethville,63643,13011.8,105611.74,100
+CUST00137,Lindsey,Hines,matthewreeves@example.net,+1-375-984-2824,Figueroa Ltd,Retail,2022-06-09,Inactive,Yemen,Destinybury,47068,51427.05,15666.1,100
+CUST00138,Robert,Pitts,julieparker@example.com,(949)547-1709x991,"Wilson, Becker and Moreno",Retail,2022-03-01,Inactive,Burundi,West Robert,75133,25456.73,11097.42,100
+CUST00139,Ruben,Patterson,tthomas@example.org,001-917-352-5007x43292,Mendez Ltd,Healthcare,2024-12-10,Active,Hungary,North Amandastad,2346,35328.82,8734.12,100
+CUST00140,Alexandria,Hamilton,katherine83@example.org,+1-203-635-4216x89421,Bryant-Meyer,Healthcare,2022-01-07,Inactive,Guam,Howardborough,22112,23316.74,74328.75,100
+CUST00141,Daniel,Huff,osmith@example.net,(830)698-2150,"Dean, Wheeler and Williams",Consulting,2021-04-16,Active,Portugal,South Seanville,72234,41041.91,20832.53,100
+CUST00142,James,Gonzalez,thomas23@example.net,+1-304-661-8499x26189,Glover Group,Real Estate,2023-02-13,Inactive,Switzerland,West Jade,39213,47848.19,109900.65,100
+CUST00143,Tiffany,Baker,benjamincrawford@example.org,001-375-330-0119x721,Newman-Bryant,Education,2021-04-22,Prospect,Bolivia,Port Benjamin,38586,78238.32,12934.2,100
+CUST00145,Teresa,Anderson,danielhorton@example.org,(816)797-9729,"Johnson, Cohen and Roberson",Consulting,2025-01-12,Prospect,Bouvet Island (Bouvetoya),Alexanderland,34791,58939.55,152544.29,100
+CUST00146,Angela,Huerta,alexander89@example.net,001-935-788-9163,"Rhodes, Cruz and Combs",Retail,2021-05-06,Active,Algeria,New Melinda,65491,22374.24,140077.33,100
+CUST00147,Julie,Smith,charlesvasquez@example.org,340-983-8663x17797,Stewart-Hooper,Healthcare,2024-04-24,Prospect,Isle of Man,New Andrealand,79695,85536.42,144166.05,100
+CUST00148,Tamara,Carter,pamela83@example.net,+1-375-350-3758x99757,"Walker, Peterson and Gallegos",Education,2025-04-27,Active,Holy See (Vatican City State),North Pennyfort,18909,39612.48,16056.97,100
+CUST00149,Kelsey,Hayes,nrodriguez@example.org,216.337.3516,Individual,Healthcare,2025-03-03,Active,Burkina Faso,Smithton,73013,95299.9,216692.84,100
+CUST00150,Raymond,Cooper,eroberson@example.net,001-529-622-1699x58669,Individual,Retail,2023-05-20,Inactive,Korea,East Robert,92253,44968.71,177860.99,100
+CUST00151,Anna,Aguilar,megan85@example.net,001-383-733-9452x2885,Individual,Manufacturing,2024-06-07,Inactive,Peru,Nataliechester,2174,53431.07,22012.47,100
+CUST00152,Miranda,Stevenson,johnsondustin@example.net,5342244204,Cervantes-Garcia,Finance,2022-10-15,Prospect,Samoa,Youngport,91325,20458.49,39362.18,100
+CUST00153,Shane,Lucero,housepaul@example.net,580-604-3973x59893,Individual,Finance,2021-07-07,Inactive,Colombia,Lake Willie,49941,54706.28,133735.87,100
+CUST00154,Ashley,Howard,pattersonangela@example.org,(794)205-7202,"Gilbert, Stanley and Henry",Healthcare,2023-08-02,Inactive,Malta,East Abigail,66710,52554.03,232583.28,100
+CUST00155,Samantha,Sanchez,robertherrera@example.org,(233)355-5439x878,"Reed, Allen and May",Finance,2021-03-21,Active,Pitcairn Islands,Patrickville,51078,30559.14,39356.88,100
+CUST00156,Michelle,Coleman,amber40@example.net,001-258-387-7043x58112,Santiago and Sons,Retail,2021-10-06,Prospect,Costa Rica,Lucasland,98397,97143.1,55259.75,100
+CUST00157,Leslie,Price,andrewlove@example.org,610-824-8193,Hayes-Sullivan,Retail,2021-11-20,Active,Martinique,Lake Jenniferland,99586,97423.28,58895.91,100
+CUST00158,Julie,Robles,haynescharles@example.net,244-991-4766,Ferguson and Sons,Finance,2025-07-10,Active,French Polynesia,West Erica,96095,36917.01,28869.88,100
+CUST00159,Maurice,Gutierrez,susan08@example.net,(310)609-9688,Goodman Ltd,Retail,2025-03-29,Prospect,Cambodia,East Jeffrey,33628,34873.72,109515.84,100
+CUST00160,Jimmy,Mitchell,dannylambert@example.net,5879814141,Howard-Lambert,Technology,2021-06-22,Inactive,United Arab Emirates,West Todd,43537,84058.32,92994.05,100
+CUST00161,Tony,Rodriguez,heather29@example.net,(756)920-5336x452,Griffin-Hampton,Consulting,2021-07-30,Churned,Tajikistan,Micheleberg,71098,59513.43,151947.43,100
+CUST00162,Brittany,Vincent,josemercado@example.org,001-910-480-9969x3084,Long-Vance,Finance,2022-01-07,Active,Kyrgyz Republic,South Michaeltown,87359,36012.17,119660.7,100
+CUST00163,Brad,Clark,melaniedrake@example.net,+1-928-527-2299x27503,Baker and Sons,Manufacturing,2023-12-15,Prospect,Iceland,Hardinton,5731,48944.77,30812.33,100
+CUST00164,Laura,Eaton,dakota84@example.net,898-592-6659x184,"Sullivan, Roth and Reed",Consulting,2020-12-08,Active,Macao,South Gabriel,10605,81284.09,116466.65,100
+CUST00165,Brittany,Taylor,jason22@example.com,+1-813-265-1777x392,Williams PLC,Real Estate,2025-03-29,Churned,Armenia,North Gabriel,24098,93526.18,171672.11,100
+CUST00166,Carolyn,Norton,kgreene@example.net,5418379772,Individual,Technology,2022-06-06,Active,Nigeria,Garymouth,59938,65918.78,93714.52,100
+CUST00167,David,Munoz,hallpaul@example.org,9382862912,"Gordon, Wilson and Olson",Manufacturing,2020-11-21,Active,Ukraine,Boydstad,6194,9830.15,213673.01,100
+CUST00168,Kristine,Lane,zperez@example.com,001-865-699-1624x73149,Smith Ltd,Retail,2021-11-19,Active,Mali,South Diamondmouth,54089,7543.96,19138.96,100
+CUST00169,Vanessa,Lane,daniel69@example.com,986-495-9463x688,Hansen-Webb,Healthcare,2024-04-07,Active,Saint Pierre and Miquelon,Port Michelle,16109,74570.04,216322.43,100
+CUST00170,Sara,Graham,seanlyons@example.org,838-265-8902,Morrow Group,Retail,2021-06-05,Inactive,Estonia,West Christopher,5449,11538.6,4105.26,100
+CUST00171,Aaron,Moore,zarias@example.net,+1-284-590-2770x3843,"Jackson, Johnson and Allen",Finance,2023-03-25,Active,Slovakia (Slovak Republic),Gomezfurt,53644,99954.31,170036.12,100
+CUST00172,Sarah,Andrews,aprilmclaughlin@example.org,584-989-5543,Individual,Technology,2023-02-07,Prospect,China,Hunterside,9988,56848.45,215609.71,100
+CUST00173,Patrick,Kramer,matthew18@example.com,+1-994-976-9735,"Atkins, Olson and Scott",Real Estate,2022-10-03,Churned,Philippines,Port Leslie,46782,95662.62,247376.83,100
+CUST00174,Sarah,Lee,haynesjose@example.com,565-618-2755,Valentine Ltd,Real Estate,2022-07-31,Active,Dominica,Port Joseph,30543,70480.23,112149.42,100
+CUST00176,Leslie,Smith,kwalker@example.org,4869780856,Wolfe Group,Consulting,2022-09-03,Prospect,Hong Kong,West Michaelview,25031,29955.92,55447.2,100
+CUST00177,Angela,Chase,joel79@example.com,(427)563-6556x472,Le and Sons,Real Estate,2022-07-20,Active,Cameroon,South Linda,23649,24949.73,172429.28,100
+CUST00178,Thomas,Soto,oporter@example.net,+1-357-444-8906,Lewis LLC,Finance,2024-09-15,Churned,Samoa,Jordanstad,73947,55832.42,177883.71,100
+CUST00179,Gary,Morton,maurice61@example.com,+1-893-699-8245x58771,Welch-Thomas,Healthcare,2023-10-02,Active,Italy,Sweeneyland,10870,92444.76,119771.3,100
+CUST00180,Kara,Clark,matthewedwards@example.net,249-464-7598x7622,"Young, King and Manning",Technology,2024-04-04,Active,Bosnia and Herzegovina,North Sharonfort,72385,50931.1,207951.75,100
+CUST00181,Michelle,Nguyen,,001-411-449-2164x33472,Johnson LLC,Finance,2024-12-06,Active,Lao People's Democratic Republic,Amyberg,91939,50180.35,45568.78,75
+CUST00182,Alexandra,Chang,brittanybryant@example.net,+1-796-888-4578x3174,Moore-Smith,Real Estate,2022-01-15,Inactive,Guatemala,Taylortown,90648,9089.96,22724.87,100
+CUST00183,Debbie,Clayton,earroyo@example.com,8648930853,Wright-Espinoza,Real Estate,2022-10-04,Active,Estonia,South Colleenhaven,80876,63388.86,189892.04,100
+CUST00184,Brandon,Nichols,justin84@example.com,612.924.1797,Flores and Sons,Technology,2022-06-18,Inactive,Bosnia and Herzegovina,Josephmouth,95804,92346.85,230799.6,100
+CUST00185,Charles,Harrison,halledward@example.com,356.447.5705,Adams Group,Real Estate,2022-07-08,Active,Ukraine,Lisatown,16486,84791.49,75923.72,100
+CUST00186,Paige,Boyer,paulproctor@example.org,001-303-671-8376x4520,Little-Gonzalez,Real Estate,2022-09-25,Active,Bouvet Island (Bouvetoya),Lake Ryan,2475,34623.68,134658.29,100
+CUST00187,Sarah,Shea,laurarichards@example.com,500.497.9251,Davis-Montgomery,Finance,2021-05-23,Active,Bahamas,Deannaside,14577,78501.04,36088.3,100
+CUST00188,Michael,Oconnor,tonystewart@example.net,+1-657-930-6524x0778,Knight PLC,Consulting,2023-03-23,Prospect,Trinidad and Tobago,North Amanda,59402,8154.06,22250.71,100
+CUST00189,Dominique,Ryan,lori85@example.com,7863209593,Individual,Real Estate,2024-03-05,Prospect,Comoros,Cannonberg,80853,39764.59,159901.96,100
+CUST00190,Brandon,Walker,marcus51@example.org,910.622.0317x31096,Individual,Technology,2021-06-26,Active,American Samoa,Lake Travis,10981,25605.48,4703.91,100
+CUST00191,Craig,Hall,dowen@example.com,+1-665-309-4801,Yu Inc,Technology,2024-02-28,Active,Comoros,New Diane,75215,49862.47,88299.39,100
+CUST00192,Michael,Edwards,angelagrant@example.net,895-776-1228,"Moore, Murillo and Ramos",Consulting,2023-08-23,Active,Tanzania,Robertchester,95641,45272.71,29280.89,100
+CUST00193,Jason,Edwards,charlene98@example.org,(484)657-7600x4908,Evans and Sons,Retail,2023-03-25,Prospect,Uruguay,North Benjamin,47117,92571.14,144820.98,100
+CUST00194,Laura,Thompson,devonrichardson@example.net,334.741.9693,Individual,Manufacturing,2025-10-13,Inactive,Svalbard & Jan Mayen Islands,New Dawnton,96287,74251.4,188162.16,100
+CUST00196,David,Miller,alice58@example.net,(358)532-0679,Roberts-Foster,Real Estate,2025-09-28,Active,Samoa,New Raymondland,52736,51996.71,142509.3,100
+CUST00197,Marcus,Glass,iayala@example.org,683.876.9389x8331,Individual,Real Estate,2021-08-23,Inactive,Bouvet Island (Bouvetoya),Hendersonstad,25468,25687.27,228194.91,100
+CUST00198,Misty,Wilkins,melvin04@example.org,(397)292-7033x521,Rush and Sons,Real Estate,2020-12-30,Prospect,Guam,West Shannontown,44000,74335.8,137746.37,100
+CUST00199,Alan,Price,jodylewis@example.net,648.579.2069x80420,"Williamson, Brown and Pena",Healthcare,2023-03-10,Active,Panama,Michelletown,38838,10988.67,20606.93,100
+CUST00200,Matthew,Long,yhall@example.net,001-215-279-8123x878,Nielsen LLC,Real Estate,2022-03-20,Active,Andorra,Gabriellestad,82451,6553.06,159086.07,100
+CUST00201,Tara,Browning,joel84@example.org,+1-546-808-4325x6216,Berry Group,Finance,2023-09-07,Churned,Kiribati,East Denise,76657,43350.77,39244.16,100
+CUST00202,Julie,Underwood,michelleparker@example.net,226.729.2518x81252,Ali-Turner,Finance,2023-03-18,Active,Canada,North David,3934,30689.16,196809.64,100
+CUST00203,Thomas,Martin,catherine93@example.net,930.751.7289,Christian Group,Manufacturing,2022-10-22,Active,Antigua and Barbuda,Durantown,35871,56094.48,108509.37,100
+CUST00204,Richard,Williams,,531.827.9757,Individual,Technology,2024-02-12,Prospect,Saint Helena,Phillipshire,78332,58855.77,214884.26,75
+CUST00205,Maria,Murray,meyershannon@example.org,588.660.8680,Sanders-Torres,Retail,2024-06-22,Active,French Polynesia,Lake Zacharyberg,61263,33460.5,233247.64,100
+CUST00206,Christopher,Nguyen,gdavis@example.org,(498)926-6570,"Mosley, Huang and Khan",Consulting,2022-04-11,Active,Saint Barthelemy,North Dannymouth,83610,72907.09,170048.02,100
+CUST00207,Robert,Collins,christopher68@example.net,(468)460-2592,Hammond Inc,Healthcare,2024-09-04,Churned,France,North Rachel,27089,63343.15,21918.28,100
+CUST00208,Christine,Grant,deanjohnny@example.com,378.209.7339x7767,Khan LLC,Healthcare,2022-08-25,Active,Australia,East Brian,46247,37171.66,136774.81,100
+CUST00209,Kevin,Richardson,thomasantonio@example.net,+1-445-910-1622x499,"Riley, Huynh and Davis",Real Estate,2024-02-08,Prospect,Svalbard & Jan Mayen Islands,Port Ronaldside,9010,45497.39,247563.5,100
+CUST00210,Michael,Anderson,thomas14@example.com,868.733.9019x81794,Fox-Carney,Education,2025-09-01,Active,Luxembourg,Vasquezburgh,80377,36286.16,138737.15,100
+CUST00211,Hannah,King,jeanettekrause@example.org,707-713-9660,"Shaffer, Lewis and Davidson",Consulting,2021-06-16,Active,Gambia,Williammouth,1304,51094.79,62976.91,100
+CUST00212,Timothy,Burton,jenningsmatthew@example.net,001-290-423-5577,Individual,Real Estate,2025-06-13,Active,Ukraine,Stevenchester,97833,87035.14,206604.21,100
+CUST00213,Kimberly,Parker,conleykevin@example.net,+1-858-480-3955x12405,"Obrien, Lopez and Wilson",Technology,2023-07-23,Active,Russian Federation,West Robertfort,31649,75727.09,74280.37,100
+CUST00214,Kimberly,Thomas,shannon43@example.net,521-750-3178x0782,Oconnor-Mills,Consulting,2021-09-19,Active,Swaziland,East Jenny,60711,97469.92,226824.13,100
+CUST00215,James,Mitchell,hreeves@example.org,6402915701,"Blake, Fowler and Clark",Real Estate,2025-05-29,Active,Ghana,Lambertview,20072,84496.74,161875.12,100
+CUST00216,Matthew,Wallace,joshuasmith@example.net,+1-481-638-5854,"Sanchez, Jones and Austin",Education,2021-12-27,Prospect,Antarctica (the territory South of 60 deg S),Bergerton,14385,7802.88,247496.56,100
+CUST00217,Taylor,Bryant,bbrown@example.com,(399)979-5453,"Anderson, Hess and Gillespie",Finance,2024-11-02,Active,Latvia,East Douglas,81364,20247.82,197814.51,100
+CUST00218,Mark,Banks,roberta62@example.net,+1-755-477-0171x57724,"Garcia, Roth and Robles",Technology,2023-06-14,Inactive,Martinique,Moraleschester,31771,55563.7,215664.09,100
+CUST00219,Mary,Wilson,amydickson@example.com,553-496-6958,"Caldwell, Stevenson and Joseph",Retail,2024-10-26,Active,Greece,Port Seanport,53689,43889.39,53923.73,100
+CUST00221,Julian,Johnson,erinstewart@example.net,+1-246-251-9098x62405,"Castro, Irwin and Rodriguez",Manufacturing,2024-07-21,Active,Reunion,Garrettfurt,53720,58147.2,55252.08,100
+CUST00223,Melanie,Young,dawnperry@example.com,001-596-492-7868x765,Jacobs-Lane,Healthcare,2025-02-23,Active,Ethiopia,Houseshire,48600,16016.5,89180.86,100
+CUST00224,Elizabeth,Sutton,goodashley@example.net,(319)571-2847x818,Mccoy-Alvarado,Manufacturing,2025-06-20,Active,South Georgia and the South Sandwich Islands,Chloemouth,70628,20452.66,212372.73,100
+CUST00225,Gary,Williams,harrisonwilliam@example.com,001-656-654-4209,Soto PLC,Retail,2023-05-13,Active,Sudan,West Toddberg,66770,80223.52,24526.54,100
+CUST00226,Antonio,Riggs,yorkjoshua@example.org,+1-444-640-1929x275,"Young, White and Rose",Education,2022-02-11,Prospect,Nepal,Port Tyler,54626,28844.43,142445.79,100
+CUST00227,Frances,Price,cyoung@example.net,+1-623-995-0410x2767,"Vaughan, Nielsen and Hall",Manufacturing,2023-02-11,Active,Cameroon,Smithmouth,50571,15103.51,226224.93,100
+CUST00228,Amy,Chambers,suzanne01@example.net,+1-556-594-5441x4967,"Rogers, Vaughn and White",Real Estate,2021-06-17,Inactive,American Samoa,Davisville,90350,14365.8,7879.5,100
+CUST00229,Ashlee,Coffey,ubell@example.com,330-409-1093x911,Douglas-Yoder,Retail,2021-10-28,Churned,Qatar,West Kenneth,87071,11688.48,233874.72,100
+CUST00230,Chelsey,White,fowlersandra@example.com,001-465-942-1406x65044,Vasquez and Sons,Manufacturing,2025-01-24,Active,Botswana,New Kayla,29125,56116.46,295.94,100
+CUST00231,Peter,Smith,gainesjennifer@example.org,2112947072,"Myers, Hernandez and Rivera",Technology,2025-01-20,Active,Lesotho,Powellland,71296,12051.05,12980.27,100
+CUST00232,Deborah,Thompson,aaronfinley@example.com,798-755-4601,Randall LLC,Manufacturing,2021-03-20,Active,Hungary,West Heather,14495,64309.51,112524.99,100
+CUST00233,Allen,Morgan,tom73@example.org,6309937618,"Hanna, Cain and Levy",Technology,2023-10-03,Active,Solomon Islands,South Davidhaven,60580,46779.38,203393.43,100
+CUST00234,Stephen,Jackson,joycehall@example.org,2274079032,"Williams, Parker and Leon",Retail,2021-06-04,Inactive,Svalbard & Jan Mayen Islands,North Tylerbury,8772,28041.22,179740.96,100
+CUST00235,Heather,Tran,ronaldcain@example.net,+1-365-619-8253x09251,Todd and Sons,Technology,2024-08-11,Prospect,Ecuador,East Craigfurt,21178,15590.23,158549.5,100
+CUST00236,Heather,Carlson,hobbschristopher@example.org,(619)946-7232,Allen-Thompson,Retail,2025-02-18,Active,New Zealand,Lake Margaretport,46094,90961.82,184077.83,100
+CUST00237,Gina,Schmitt,psmith@example.org,581-695-8837,Lee and Sons,Finance,2024-11-30,Active,Luxembourg,East Elizabeth,6152,74862.33,46300.02,100
+CUST00238,Bethany,Barnes,newmanjustin@example.com,359-370-1082x207,Griffith PLC,Education,2023-08-26,Active,Denmark,West Jeremybury,97199,68929.52,208262.46,100
+CUST00239,James,Howard,ykane@example.org,979-470-6239,Brooks-Ellis,Retail,2023-03-05,Prospect,Cook Islands,Davidshire,8319,42838.3,208207.22,100
+CUST00240,Wendy,Vargas,derek77@example.com,(553)349-2929,Vincent-Burns,Retail,2024-10-25,Active,Fiji,Lake Ronniebury,32984,70550.39,156789.8,100
+CUST00241,Angela,Smith,ryan39@example.org,001-806-900-7806,"Nicholson, Chavez and Allen",Technology,2024-05-04,Prospect,Zambia,East Michael,31835,75892.09,38490.98,100
+CUST00243,Daniel,Diaz,courtney01@example.com,001-758-204-6498x931,"Dougherty, Leonard and Barron",Consulting,2021-03-24,Active,Haiti,Gregoryside,92890,71408.54,239216.66,100
+CUST00244,Alisha,Martinez,castrokim@example.org,238-317-9335x54864,Reed-Tucker,Consulting,2025-05-28,Active,Philippines,Shannonstad,88752,10662.66,124247.54,100
+CUST00245,Stephanie,Johnson,lopeznicole@example.org,462-941-1241,Golden PLC,Retail,2024-06-04,Inactive,Pitcairn Islands,South Michael,58678,16034.12,205518.63,100
+CUST00246,Todd,Arellano,carterbryan@example.org,456.695.5798x87749,Mccormick and Sons,Real Estate,2021-04-14,Prospect,Cameroon,Justinburgh,81586,95957.59,92991.91,100
+CUST00247,Earl,West,jennifermitchell@example.org,001-422-531-0592x745,"Mann, Wade and Spence",Technology,2022-04-07,Prospect,Martinique,Davidtown,53527,39624.56,160885.71,100
+CUST00248,Rachel,Taylor,dmack@example.com,(408)985-4749,Norris-Dennis,Real Estate,2025-07-26,Active,Brazil,Angelbury,58955,6070.15,139139.84,100
+CUST00249,William,Brown,christopher09@example.net,998.334.3018,"Foster, Henry and Morrison",Manufacturing,2023-12-14,Inactive,Indonesia,Lake Melissa,48949,39278.45,12470.64,100
+CUST00250,Vanessa,Fox,swatson@example.com,(847)481-3767x426,"Harper, Thomas and Turner",Technology,2023-09-26,Prospect,Bahrain,Davischester,84230,63067.4,204501.09,100
+CUST00251,Anthony,Smith,robert87@example.net,001-623-626-4870,Hansen-Ford,Technology,2023-02-12,Prospect,French Southern Territories,Martinezport,55178,35947.88,125549.88,100
+CUST00253,Amy,Brennan,luisjohns@example.org,(520)445-6504x481,George and Sons,Manufacturing,2023-06-11,Active,Faroe Islands,Codyshire,46589,94197.95,217367.68,100
+CUST00254,David,Smith,alexanderholmes@example.com,001-376-852-1328x33898,Moon-Wilson,Retail,2023-11-04,Active,Georgia,Donmouth,78836,87540.6,31691.69,100
+CUST00255,Todd,Reynolds,gerald40@example.net,332-823-4232,"Hines, Rodriguez and Smith",Education,2022-07-21,Active,Botswana,Port Donnashire,8269,59452.69,164784.22,100
+CUST00256,Shelly,Rush,qwilson@example.org,440-711-9393,Davis Ltd,Manufacturing,2023-11-03,Active,Guinea,Port Vincent,95994,42495.67,236881.94,100
+CUST00257,Noah,Lewis,williamjones@example.net,001-408-933-4280x13875,"Rosario, White and Kelly",Education,2022-10-25,Active,Ireland,Port Traceyville,61567,45159.63,46442.34,100
+CUST00258,Traci,Patterson,stonetyler@example.com,001-648-901-5716x479,Spencer LLC,Technology,2021-06-22,Active,Ukraine,Crosbystad,24001,36784.09,29829.28,100
+CUST00259,David,Massey,lutztravis@example.org,(578)711-2669x1215,Larson Group,Finance,2025-02-15,Active,Fiji,Katelynfurt,47175,32633.04,112035.44,100
+CUST00260,Mark,Turner,zestrada@example.com,342.971.1477x32010,"Johnson, White and Jacobs",Retail,2021-09-13,Prospect,Senegal,Lake Karenfort,61583,38878.59,70423.93,100
+CUST00261,Donna,Chan,kellyjimenez@example.net,885-988-0061x675,Johnson-Thompson,Retail,2022-04-11,Inactive,Liechtenstein,Taylorfurt,64392,69184.52,249690.6,100
+CUST00262,David,Richardson,carrolltracy@example.net,+1-789-677-8280x64796,Brown-Garza,Real Estate,2025-11-06,Active,Anguilla,Oscarchester,45739,9481.53,224152.02,100
+CUST00263,Ashley,Valenzuela,robert03@example.org,249.711.4152,Murray Group,Consulting,2023-02-24,Active,Angola,Chapmanmouth,50011,95170.94,5270.53,100
+CUST00264,Mary,Herrera,gmorris@example.com,735-878-5294,Crawford Inc,Technology,2023-04-29,Active,Estonia,West Wendyfurt,30108,78397.4,181685.7,100
+CUST00265,Shawn,Hines,robbinsbelinda@example.net,741-598-7635x14846,Morales-Weber,Retail,2022-06-02,Active,Turkmenistan,Lake Jacquelineburgh,76109,10371.24,118218.87,100
+CUST00267,Deborah,Johnson,jonathanburke@example.com,812.830.3477,Individual,Finance,2022-03-28,Active,Faroe Islands,North Jonathan,36909,95774.39,211857.68,100
+CUST00268,Maria,Herring,dawnwilliams@example.net,500.315.9416x5162,"Navarro, Fitzpatrick and Boyd",Real Estate,2025-05-07,Active,El Salvador,Wilkersonbury,79120,99947.16,97584.55,100
+CUST00269,Rodney,Vega,mejialawrence@example.net,001-263-963-2123x4764,"Brooks, Fry and Stewart",Finance,2023-03-30,Active,Turkmenistan,West Thomas,48701,45783.74,92791.09,100
+CUST00270,Joe,Clark,andrew90@example.net,+1-803-648-6451x83760,Davis-Carson,Education,2022-03-30,Churned,United States Virgin Islands,Welchchester,4941,14823.8,34074.1,100
+CUST00271,Derek,Morales,michelle77@example.net,(256)212-4815x69857,"May, Mccoy and Gibbs",Finance,2023-06-25,Prospect,Germany,North Erichaven,94029,78535.0,76115.0,100
+CUST00272,Jeffrey,Vaughan,melaniejennings@example.com,472.842.9543x165,Duffy-Wilkerson,Real Estate,2025-08-19,Active,Oman,North Terri,26488,29222.58,143189.64,100
+CUST00273,Sophia,Li,jacqueline20@example.com,+1-869-942-1529x108,"Snyder, Walker and Harris",Retail,2023-02-23,Active,France,Reyeschester,27581,14126.71,22559.14,100
+CUST00274,Christopher,Harrison,wandacampbell@example.net,962.562.0443,Aguilar-Holland,Education,2023-08-19,Active,Puerto Rico,Mcdanielfurt,93359,43952.74,139072.23,100
+CUST00275,Tiffany,Lambert,qfitzgerald@example.org,280-205-3759,Wagner-James,Manufacturing,2022-01-02,Active,Uganda,New Harryburgh,66528,49070.61,233595.85,100
+CUST00276,Justin,Mcdowell,dconrad@example.org,458-962-4150,Adkins-Howe,Manufacturing,2023-02-15,Prospect,Maldives,Ryanburgh,41859,83201.87,192425.08,100
+CUST00277,Ann,Ellis,jgallagher@example.net,+1-370-932-0320x74276,Alexander Ltd,Healthcare,2021-11-02,Active,Tanzania,North Michael,27204,43866.78,198693.17,100
+CUST00278,Anthony,Maldonado,henry28@example.com,001-393-590-8926,Rhodes-Clay,Consulting,2021-12-02,Active,India,Brittanyville,42907,69221.34,224698.74,100
+CUST00279,Amy,Guzman,anthonystevens@example.net,+1-277-649-0509x75923,Yates-Manning,Real Estate,2021-09-01,Active,Iran,Gregoryfurt,12191,58792.41,168177.22,100
+CUST00280,Anna,Henderson,phelpsfrank@example.com,521-947-6492x5158,Mcclure-Alvarez,Manufacturing,2024-06-22,Prospect,Sudan,Christinachester,83166,7091.77,169949.68,100
+CUST00281,Mckenzie,Mills,gdavis@example.com,632.478.8147x617,Sutton LLC,Consulting,2023-05-25,Active,Montenegro,New Charleston,67795,54970.49,229265.4,100
+CUST00282,Brenda,Gibson,dixonrobert@example.com,+1-294-354-9180x17226,Mcdowell-Evans,Consulting,2024-09-15,Active,Nigeria,Matthewburgh,28166,9414.27,187555.59,100
+CUST00283,Sylvia,Leonard,christianhendrix@example.com,+1-916-680-0610x27769,"Li, Jensen and Vazquez",Finance,2023-06-16,Active,Benin,East Alexander,15169,31770.52,243691.43,100
+CUST00284,Rachel,Rodgers,hortonjacob@example.org,972.436.8314,Henderson-Wilson,Real Estate,2024-09-01,Prospect,Libyan Arab Jamahiriya,Smithmouth,77207,80219.52,97039.19,100
+CUST00285,Jenny,Mcconnell,jameshudson@example.com,6502166799,Ross-Palmer,Real Estate,2025-01-11,Active,Djibouti,New Andrewshire,41900,60035.69,32253.51,100
+CUST00286,Briana,Cohen,adamsdeborah@example.com,579-957-6024,Kim-Romero,Finance,2024-11-12,Prospect,Bulgaria,Jenniferfurt,55139,74261.22,15931.91,100
+CUST00287,Michael,Moore,laura29@example.org,517-522-3297x1674,"Williams, Smith and Ibarra",Healthcare,2025-03-01,Inactive,Antigua and Barbuda,West Ryanbury,16319,96814.64,25791.29,100
+CUST00288,Rhonda,Moore,tomchaney@example.com,001-308-242-8910x77119,"Garcia, Soto and Pitts",Technology,2023-05-14,Active,Russian Federation,Gillfort,96518,16638.25,192146.0,100
+CUST00289,Michael,Ortega,mooremichael@example.org,437-360-3754,Watson-Fischer,Finance,2022-03-04,Active,Sao Tome and Principe,Cobbberg,56707,50447.28,25558.5,100
+CUST00290,Edward,Andrews,dhardin@example.net,+1-250-872-0811x55626,Keller Ltd,Consulting,2025-04-20,Active,French Polynesia,Moralesside,40389,98878.92,189745.26,100
+CUST00291,Jessica,Singh,regina04@example.net,+1-626-373-8997x563,Medina Group,Healthcare,2021-12-14,Active,Mali,Jasonhaven,72824,12430.89,64819.05,100
+CUST00292,Brandon,Curtis,,2897434681,Sims-Gomez,Consulting,2021-12-10,Prospect,Kiribati,Ashleytown,59895,95087.04,202357.2,75
+CUST00294,Madison,Thomas,colemandavid@example.org,815.986.9886x497,"Galvan, Burns and Mcpherson",Manufacturing,2021-12-17,Prospect,Libyan Arab Jamahiriya,Andersonhaven,69856,23236.31,52090.79,100
+CUST00295,Kelly,Johnson,bensonstanley@example.org,001-428-351-9611x5940,Torres-Brooks,Manufacturing,2022-02-04,Inactive,Cambodia,Williamsport,37657,51949.95,228270.58,100
+CUST00296,Catherine,Gill,isaacsingh@example.org,985-710-6794,Alvarez-Cortez,Healthcare,2025-03-05,Active,North Macedonia,Gillmouth,20028,69424.06,6834.66,100
+CUST00297,James,Montgomery,christopher99@example.com,(336)358-0741x2094,Individual,Finance,2025-10-15,Active,Saudi Arabia,New Aimeefort,66382,84204.15,229968.49,100
+CUST00298,Samuel,Perry,martinezsharon@example.org,7438397189,"Williams, Atkins and Johnson",Education,2025-05-16,Prospect,Ghana,Scottville,13520,7974.13,11078.99,100
+CUST00300,Bruce,Marshall,jgarcia@example.com,346-610-3399x37886,Individual,Manufacturing,2024-05-05,Active,Bahrain,Johnsonbury,2941,16753.06,170207.19,100
+CUST00301,John,Cisneros,,582.449.6718,Fernandez-Jackson,Manufacturing,2025-08-08,Inactive,Korea,North Lisaport,86098,34606.68,59889.58,75
+CUST00302,Maria,Hardy,aaronmahoney@example.com,394-665-3984x028,Foster Inc,Manufacturing,2023-04-05,Active,Turkey,Clarkhaven,42221,74081.4,227758.98,100
+CUST00303,Amanda,Cobb,cynthia74@example.org,+1-455-837-9502x09700,"Woodard, Warner and Farmer",Finance,2021-07-16,Prospect,Mauritania,Port Lisamouth,88613,22011.18,80803.19,100
+CUST00304,Colleen,Stokes,gomezlisa@example.net,(662)701-7537x030,Davis PLC,Technology,2022-10-06,Active,Djibouti,Coffeyton,37300,48036.24,67792.58,100
+CUST00305,Calvin,Green,,+1-530-436-1498x728,Chapman Ltd,Retail,2025-09-23,Inactive,Togo,New Jessica,36457,66086.22,25218.27,75
+CUST00306,Jennifer,Williams,melaniejohnson@example.net,+1-989-948-7060x56641,Holmes-Williams,Real Estate,2024-06-15,Active,Martinique,Stewartfurt,26008,44184.58,26712.61,100
+CUST00307,Laura,Mcconnell,christopher90@example.net,361.233.2541,Reynolds-Johnson,Technology,2023-01-04,Prospect,Egypt,South Johnmouth,7635,63896.35,125897.56,100
+CUST00308,Ryan,Garcia,april31@example.net,+1-471-279-1100x651,Brown-Bishop,Manufacturing,2021-05-10,Active,Monaco,West Melissafurt,13061,45280.53,198261.6,100
+CUST00309,Jennifer,Watkins,mhall@example.net,+1-707-567-6991x507,Garcia PLC,Finance,2022-07-12,Active,United Kingdom,Lake William,47082,23874.73,53838.46,100
+CUST00310,Kyle,Cooper,nolson@example.com,(732)600-2496,"Mcclure, Rowe and Hernandez",Finance,2024-01-07,Active,Algeria,North John,73829,74263.56,23486.68,100
+CUST00311,Kristina,Williams,hendersonjames@example.org,+1-631-853-7795x9959,Martin-Gibson,Healthcare,2022-09-30,Active,Uruguay,Lake Jeffreybury,61650,17480.51,161800.43,100
+CUST00313,Matthew,Clark,justinrobinson@example.com,001-825-383-2302x4102,Individual,Manufacturing,2024-10-05,Inactive,Dominican Republic,Lisaburgh,69566,17409.72,44820.97,100
+CUST00314,Jaime,Nichols,ejohns@example.org,(823)538-6559,Hines PLC,Consulting,2022-02-22,Active,Greece,North Crystal,37210,20874.91,51845.92,100
+CUST00315,Heather,Baldwin,melissaschmitt@example.com,717.991.2868,"Marshall, Morris and Brooks",Education,2025-02-02,Active,Lebanon,Biancashire,85663,19064.91,216949.25,100
+CUST00316,Sean,Bell,clarkpatricia@example.com,663.346.6925,Walton LLC,Retail,2025-11-06,Prospect,Armenia,Huntmouth,56351,11220.82,143335.44,100
+CUST00317,Michael,Payne,amcdonald@example.com,354.660.2734x1514,Garcia Inc,Healthcare,2023-09-20,Active,Congo,Johnview,25488,94661.6,156454.87,100
+CUST00318,Raymond,Perez,yeseniagoodwin@example.net,+1-240-944-5669,"Hunt, Juarez and Hernandez",Consulting,2022-09-01,Active,Lebanon,New Brenda,72933,35149.01,229953.89,100
+CUST00319,Matthew,Barnes,,415-636-6377x80529,"Smith, Cochran and Flowers",Finance,2024-04-24,Inactive,Serbia,Marktown,74894,18968.68,196847.3,75
+CUST00320,Shannon,Kline,weekseric@example.com,001-899-596-6361,Rodriguez-Hudson,Manufacturing,2021-09-03,Active,Chile,Lake Angelaton,90812,69191.69,22812.32,100
+CUST00321,Amanda,Mendoza,mjohnson@example.org,(743)834-8170x5802,Moore-Rodriguez,Retail,2021-06-19,Inactive,Iceland,East Monica,41101,17633.95,141920.13,100
+CUST00322,Cassidy,Wright,qmeyers@example.com,(599)249-3874,Griffin Group,Finance,2023-09-05,Active,United States Minor Outlying Islands,Stevensshire,5623,72668.22,99546.93,100
+CUST00323,Nicole,Moore,robertsnicole@example.com,(446)392-6329x676,Hale-Williams,Healthcare,2025-06-15,Active,French Guiana,Lake Jessicaborough,65183,17064.7,70121.17,100
+CUST00324,Kara,James,jriddle@example.org,(911)285-6724x380,Fowler Ltd,Manufacturing,2024-04-11,Active,Togo,South Benjamin,33348,63681.01,103816.78,100
+CUST00325,Judith,Jackson,,+1-277-371-1837x27422,Phillips PLC,Real Estate,2020-12-22,Active,Philippines,Ericstad,23823,13445.36,76915.27,75
+CUST00326,Nicholas,Allen,jenniferstafford@example.net,270.281.6470,Wang-Mcfarland,Retail,2021-08-28,Prospect,Andorra,Johnsontown,44687,90067.09,63038.44,100
+CUST00327,Michael,Thompson,erinbrown@example.org,+1-822-806-8155x83938,Hall Inc,Education,2024-04-20,Active,Palau,Alexanderborough,60633,92148.9,165166.34,100
+CUST00329,Roy,Sanchez,cynthiahenson@example.com,+1-571-250-9976x83890,"Blake, Martinez and Young",Technology,2021-07-22,Active,Bahamas,West Victor,26979,62475.81,103564.56,100
+CUST00330,Rebecca,Ortega,nicholasmay@example.org,001-797-752-4508x6403,Harris Inc,Education,2022-12-29,Active,Spain,New Monique,68851,13266.34,25425.28,100
+CUST00331,Jennifer,Sanchez,isaiah01@example.com,530-523-2129,"Miller, Hardy and Collins",Education,2022-05-20,Prospect,New Caledonia,West Justin,59256,32540.99,188591.1,100
+CUST00332,Sandra,Larson,josephharrington@example.org,(266)827-7689x627,Dickerson-Blake,Healthcare,2022-03-07,Prospect,Micronesia,West Oscar,40589,38103.84,117241.66,100
+CUST00333,Shelby,Waller,jcampbell@example.net,815.827.3230x0857,Individual,Finance,2024-01-21,Inactive,Hungary,Parkershire,9837,61270.51,100602.31,100
+CUST00334,Austin,Li,hdyer@example.com,001-223-864-5875,Fitzgerald-Allen,Real Estate,2021-02-13,Active,Qatar,West Catherine,89769,26230.64,225979.44,100
+CUST00335,Heather,Mason,jonathanguzman@example.net,(501)816-6918,Gallegos LLC,Technology,2025-06-01,Active,Palestinian Territory,Willischester,99127,77917.33,3307.34,100
+CUST00336,Ryan,Thompson,rodriguezashley@example.com,(343)364-0270,"Butler, Butler and Roberts",Finance,2022-06-20,Active,Romania,East Tom,66379,73853.7,107367.24,100
+CUST00337,Caleb,Johnson,hayeslisa@example.org,402.334.6791,Miller-Martinez,Education,2022-11-17,Prospect,Lesotho,Chambersville,1747,45993.24,103032.41,100
+CUST00338,Matthew,Maldonado,adamsstephanie@example.net,001-601-938-0698,Sherman-Munoz,Technology,2023-10-19,Active,Germany,West Elizabeth,50103,99391.64,15931.76,100
+CUST00339,Thomas,Gutierrez,hestermorgan@example.org,5767209184,Montgomery-Hopkins,Manufacturing,2022-06-24,Active,Afghanistan,Allenstad,6498,80815.28,249889.83,100
+CUST00340,Emily,Dunn,erica39@example.com,(291)456-7164x9328,Robles-Turner,Finance,2024-11-07,Active,Chile,Friedmanfort,87354,96089.16,191874.36,100
+CUST00341,Marvin,Walker,johnjackson@example.net,001-311-460-2564x347,"Schultz, Vasquez and Pope",Finance,2025-10-12,Active,Seychelles,Lake Matthewfurt,86211,15178.92,233858.8,100
+CUST00342,Aaron,Brown,ostokes@example.com,741-411-5931,Finley-Ray,Education,2025-06-09,Active,Comoros,Whitneymouth,48345,92688.11,18862.55,100
+CUST00343,Julie,Sweeney,aprilguzman@example.org,960-987-5243,Guzman and Sons,Real Estate,2021-03-04,Active,Netherlands Antilles,Kyleville,36342,92213.3,240398.72,100
+CUST00344,Michael,Myers,,446.205.2330x2764,"Long, Henderson and Kennedy",Finance,2021-06-29,Active,Marshall Islands,Justinborough,92396,99841.43,45059.53,75
+CUST00345,Jill,Smith,udavis@example.net,4475292774,Brock and Sons,Real Estate,2025-10-11,Prospect,Bosnia and Herzegovina,South Stephanie,56483,78087.88,79971.65,100
+CUST00346,Kevin,Carlson,saradavis@example.com,(501)285-9626,Allen Group,Manufacturing,2022-05-07,Active,Palau,Parsonsland,61275,80374.07,109321.47,100
+CUST00347,Todd,Newman,phill@example.com,(901)611-1783x099,"Mcgee, Bauer and White",Consulting,2024-07-27,Inactive,French Southern Territories,North Mark,94056,15184.26,37594.32,100
+CUST00348,Hector,Peters,richardhaynes@example.com,+1-588-371-8981,Atkins Ltd,Retail,2023-07-22,Active,British Virgin Islands,East Baileyburgh,12011,61470.72,192279.42,100
+CUST00349,Catherine,Dixon,melissa01@example.org,445.982.6034x08487,"Edwards, Bartlett and Shea",Education,2021-09-21,Active,Panama,East Benjaminberg,39784,14774.7,202845.93,100
+CUST00351,Daniel,Kelley,chadoconnor@example.net,001-235-598-9262x566,Nelson PLC,Finance,2021-06-10,Active,Greenland,West Reginaview,19680,47767.42,243761.03,100
+CUST00352,Henry,Shaffer,joshuagarcia@example.org,(611)328-4971x8594,Jackson Group,Real Estate,2025-05-27,Prospect,Micronesia,Woodsberg,34456,73849.51,14644.99,100
+CUST00353,Lauren,Shaw,parksjennifer@example.net,(826)994-0539,Gonzales LLC,Manufacturing,2023-03-24,Prospect,Zambia,Meyerbury,40502,49298.43,46580.13,100
+CUST00355,Gregory,Richardson,sullivanchristina@example.net,9684538909,"Conrad, Gallagher and Mckee",Technology,2022-01-06,Inactive,Malaysia,Stephaniechester,65448,26493.69,188984.82,100
+CUST00356,Brian,Smith,hjackson@example.com,+1-638-214-4744x30963,Stafford-Charles,Technology,2024-10-18,Active,Greenland,Michaeltown,46339,72952.08,204332.49,100
+CUST00357,Ian,Cain,richardsmith@example.com,931.888.2617x0243,Evans-Patterson,Technology,2021-10-21,Active,Kazakhstan,Martinstad,98423,23201.65,22617.14,100
+CUST00358,David,Burns,tsmith@example.org,434-502-6650,Moyer-Bird,Retail,2025-02-04,Active,South Georgia and the South Sandwich Islands,West Karen,52913,48550.54,128717.86,100
+CUST00359,Kathleen,Wright,ganderson@example.org,(225)880-3056,Roberts-Tucker,Healthcare,2022-03-06,Active,Saint Lucia,East Juan,15576,18562.71,54220.08,100
+CUST00360,James,Lin,virginia36@example.org,618.592.3923x1260,Simmons PLC,Manufacturing,2024-02-12,Prospect,Ireland,Isabelbury,29569,77555.0,9066.97,100
+CUST00361,Brett,Garner,ronald08@example.com,+1-204-214-5456x3502,Individual,Real Estate,2022-09-07,Churned,France,Ramirezville,56980,73454.79,42117.01,100
+CUST00362,Paige,Anderson,johnnyhenry@example.com,511-608-2555x9895,Silva Inc,Consulting,2021-11-26,Inactive,Armenia,East Janet,13429,90595.44,59609.69,100
+CUST00363,Crystal,Wilson,mcmahonchristine@example.com,001-773-982-0236x8485,Individual,Finance,2024-08-03,Active,Bangladesh,Barneshaven,3368,18286.16,185747.29,100
+CUST00364,Adam,Armstrong,carolhorton@example.org,809-803-6788x1278,Lawson-Clark,Consulting,2020-12-15,Active,Turkmenistan,Gordonhaven,34426,45784.16,153354.34,100
+CUST00365,Dawn,Wright,,+1-412-630-8340,Nelson Inc,Retail,2022-09-01,Active,Martinique,North Deborahstad,43041,69147.74,198937.07,75
+CUST00366,Molly,Walters,pottsnicole@example.com,001-226-394-5005x3424,"Reese, Reyes and Valdez",Retail,2025-07-26,Inactive,Costa Rica,Walkerview,27229,50290.36,60099.16,100
+CUST00367,Lisa,Mcdaniel,omoore@example.net,001-965-427-1727x2239,"Campbell, Collins and Mcclure",Real Estate,2022-06-24,Active,Bangladesh,North Ronald,60141,54247.54,164665.15,100
+CUST00369,William,Copeland,harristimothy@example.net,224.257.2308x481,Stephens Inc,Consulting,2022-02-01,Active,Afghanistan,North Jeremy,51013,52232.92,6041.09,100
+CUST00370,Roy,Rogers,michaelmitchell@example.net,(717)321-3145x1951,Munoz and Sons,Finance,2022-06-04,Inactive,Philippines,Hernandezport,82389,86215.18,47822.72,100
+CUST00371,Hunter,Cruz,michael14@example.com,+1-854-610-2252x67711,Davis and Sons,Education,2023-08-07,Inactive,Lithuania,Olsonchester,79372,73544.3,4241.59,100
+CUST00372,Jacqueline,Young,devon36@example.com,+1-378-887-8836,"Lane, Steele and Goodman",Real Estate,2020-11-26,Active,Costa Rica,West Angelaberg,14939,46719.28,311.95,100
+CUST00373,Bonnie,Woods,pruittmichael@example.org,272-886-3330x2126,Brown-Rodriguez,Retail,2022-03-24,Active,Antarctica (the territory South of 60 deg S),West Donald,32619,61740.44,247290.01,100
+CUST00374,Dawn,Munoz,smithmariah@example.com,(927)228-4765,Rodriguez-Brown,Real Estate,2022-05-11,Active,Macao,North Randy,56025,87367.98,115486.44,100
+CUST00375,Cassie,Jones,qspencer@example.net,543.862.4186x23690,Carson PLC,Finance,2024-11-12,Inactive,Lesotho,Denisefurt,50369,80240.42,168379.54,100
+CUST00376,Jacob,Harris,,(334)311-1595x03428,Harper LLC,Finance,2021-02-26,Prospect,Dominican Republic,Christophershire,74530,27509.22,34806.73,75
+CUST00377,Jacqueline,Davis,elliottkristy@example.org,5517405468,Swanson-Dickson,Retail,2024-05-06,Inactive,Ukraine,New Lindseyberg,3605,94318.03,86591.08,100
+CUST00378,Cindy,Bentley,,722-971-1332x2889,Morgan LLC,Healthcare,2021-03-22,Active,Uganda,Allenland,20476,5020.62,127843.16,75
+CUST00379,Kelsey,Scott,adavis@example.org,001-748-717-1752x42149,Jones Ltd,Retail,2024-11-27,Prospect,Equatorial Guinea,Santosberg,16749,73991.25,249972.29,100
+CUST00380,Eric,Garcia,swilliams@example.com,(292)275-8955x16874,"Gibbs, Lyons and Castro",Consulting,2024-01-29,Active,Cayman Islands,Nashbury,51386,35542.5,21585.67,100
+CUST00381,Matthew,Munoz,wcaldwell@example.com,387.711.2166x365,Individual,Finance,2022-09-09,Active,Reunion,Wilsonmouth,5518,5610.08,67421.18,100
+CUST00382,Christopher,Russo,stacythomas@example.org,690-696-0567x30306,"Thompson, Thomas and Hill",Finance,2024-09-20,Prospect,Tunisia,Warrenview,24628,10862.98,207125.91,100
+CUST00383,Christina,Morris,davisrachel@example.com,001-242-535-6778x26596,Sharp PLC,Finance,2023-07-29,Inactive,American Samoa,South Sarah,65964,10004.27,181291.38,100
+CUST00384,Erin,Friedman,daniel64@example.net,001-807-527-9103x3682,Clark-Lee,Education,2024-01-12,Prospect,Suriname,Allenport,66310,41839.44,32507.37,100
+CUST00385,Erin,Walters,lyonsdeborah@example.com,(465)858-6851x27652,Mitchell-Keller,Retail,2021-09-22,Prospect,Benin,North Debrachester,14089,72032.13,147602.84,100
+CUST00386,Stephanie,Bell,nbrady@example.net,978-890-4633,Gonzalez Group,Retail,2024-10-29,Prospect,Isle of Man,Smithstad,29852,23986.6,215422.85,100
+CUST00387,Maria,Solis,joseph44@example.com,+1-830-560-0025x89552,"Beltran, Lee and Newman",Manufacturing,2025-10-18,Active,Japan,Lake Peter,95936,25769.08,223068.47,100
+CUST00388,Eric,Montgomery,richardflores@example.org,(331)228-1964x82531,Smith-Carrillo,Healthcare,2025-07-04,Active,Uruguay,New Patrickberg,59969,68607.41,749.79,100
+CUST00389,Donald,Green,jacob34@example.org,+1-336-340-4120,Ho-Martinez,Manufacturing,2022-06-02,Inactive,Bermuda,South Meganborough,51723,22740.09,53725.47,100
+CUST00390,Christina,Payne,henryandrew@example.org,213.366.5722x4029,Chaney-Webb,Healthcare,2022-03-25,Active,Mali,Saraborough,79945,94724.15,105683.55,100
+CUST00391,Michael,Arnold,herreraapril@example.org,451.630.5231,Olson-Ashley,Education,2023-05-21,Active,Lao People's Democratic Republic,Grahamfurt,25805,13033.96,24514.05,100
+CUST00392,Michael,Hurst,gerald46@example.org,001-694-723-7676,"Rodriguez, Reyes and Gonzalez",Finance,2021-06-05,Active,Korea,North Susan,33670,45869.74,108597.79,100
+CUST00393,Alec,Barker,pcarter@example.net,(760)712-5625x313,Chan Inc,Technology,2023-09-05,Active,Croatia,Bradleymouth,30994,91046.54,73444.51,100
+CUST00394,Victor,Mooney,cruzcarolyn@example.net,718.749.1966,Gonzalez Group,Consulting,2024-06-18,Active,British Indian Ocean Territory (Chagos Archipelago),South Georgemouth,77986,69615.8,218591.36,100
+CUST00395,Robert,Turner,byoung@example.com,2907742608,"Smith, Harrison and Gallegos",Consulting,2023-07-31,Active,Sao Tome and Principe,Richardside,41549,48698.67,197879.14,100
+CUST00396,Jennifer,Burnett,zsalazar@example.com,001-377-715-9103x002,"Ramsey, Perez and Miller",Manufacturing,2025-06-15,Inactive,Albania,West Nicoleton,15024,32934.02,3328.96,100
+CUST00397,Donna,Bray,valentinecharles@example.com,001-896-942-2971x252,"Martinez, Rose and Lane",Finance,2023-08-15,Prospect,Sierra Leone,Perezview,39329,85499.32,21981.49,100
+CUST00398,Sheryl,Erickson,gomezmary@example.org,+1-731-517-0303x76371,"Gill, Palmer and Edwards",Consulting,2022-03-11,Active,Thailand,East Jefferystad,51039,45433.91,190763.21,100
+CUST00399,Dorothy,Chavez,gparrish@example.org,001-563-214-6249x12711,Lopez-Johnson,Technology,2023-02-21,Inactive,British Indian Ocean Territory (Chagos Archipelago),West Ryanberg,52527,44699.14,149325.18,100
+CUST00400,Susan,Robinson,dromero@example.com,651-906-6343x629,"Hamilton, Maldonado and Lucas",Education,2021-05-02,Prospect,Ukraine,New Josephland,70248,23321.44,140124.96,100
+CUST00401,Christy,Stevenson,hillnicole@example.net,001-666-661-3473x235,"Smith, Lopez and Velez",Consulting,2022-11-29,Prospect,Chile,Erinburgh,25056,16243.7,211372.44,100
+CUST00402,Lori,Bradley,rachel20@example.net,265.902.4120x9579,Kennedy Inc,Retail,2023-05-10,Active,Syrian Arab Republic,New Wesley,99459,90506.75,112923.88,100
+CUST00403,Andrew,Irwin,kimberlygarcia@example.net,977-358-4745x70545,Jennings-Chandler,Healthcare,2022-10-03,Inactive,Palestinian Territory,West Tyler,32530,60756.2,238049.58,100
+CUST00405,Kenneth,Chavez,mary16@example.com,001-654-410-7272,Tucker-Brown,Finance,2022-09-24,Inactive,Finland,North Tracytown,56904,18833.77,19907.91,100
+CUST00406,Sarah,Wright,donna00@example.com,(554)888-2142,"Hull, Carter and Johnson",Manufacturing,2024-03-02,Inactive,Jamaica,Rasmussenville,34744,6633.18,247998.43,100
+CUST00407,Cody,Rose,carla29@example.com,+1-959-423-4268x34414,Patton-Bass,Healthcare,2023-07-19,Prospect,Macao,Taylorchester,61652,28606.27,38955.5,100
+CUST00408,Karina,Long,dali@example.org,+1-706-412-9439,"Daniels, Cunningham and Carter",Retail,2024-04-22,Inactive,Paraguay,South Lindseyhaven,60823,34785.36,224936.88,100
+CUST00409,Tyler,Walker,millerjoseph@example.net,359-214-9750,"Harris, Thomas and Yang",Finance,2022-03-13,Active,Gabon,Jennifertown,64065,68627.31,246222.38,100
+CUST00410,Richard,Mcgrath,dannysmith@example.net,981-833-1708,Howe LLC,Retail,2022-11-17,Active,Tajikistan,Lorrainemouth,86767,47938.22,152281.29,100
+CUST00411,Heidi,Rodriguez,reynoldsdaisy@example.org,(632)388-3774,"Vasquez, Contreras and Myers",Technology,2024-06-05,Active,Suriname,Hernandezport,60411,6894.65,66632.59,100
+CUST00412,Jason,Orr,elliottalex@example.com,2974052774,Mason-Callahan,Consulting,2025-05-07,Prospect,Iceland,East Dianastad,86475,36947.06,78184.84,100
+CUST00413,Melissa,Moore,stephen24@example.net,761-776-7929x8842,"Williamson, Powell and Williams",Consulting,2021-09-13,Active,Papua New Guinea,South Sarahfort,42923,83534.28,21854.08,100
+CUST00415,Jessica,Bartlett,jeremiah26@example.net,719.801.3020,"Payne, Jones and Lopez",Real Estate,2025-05-16,Active,Luxembourg,Port Jared,62594,41970.69,14119.89,100
+CUST00416,Kelly,Clayton,michael82@example.org,566.219.1284x117,"Fernandez, Johnson and Nicholson",Healthcare,2024-03-15,Active,Romania,Carlosburgh,38258,85914.64,182863.18,100
+CUST00417,Kathy,Taylor,fergusonjohn@example.net,+1-284-769-0819x740,Green-Cook,Finance,2025-07-14,Active,Svalbard & Jan Mayen Islands,Sandraton,31383,49758.12,119391.38,100
+CUST00419,Brian,Hall,amandadalton@example.net,+1-308-770-6626x68217,Lee-Kim,Retail,2020-12-19,Active,Denmark,Burgessside,74956,99404.54,60225.45,100
+CUST00420,Catherine,Mendoza,ritteralexis@example.net,701.702.7240,"Rios, Sanchez and Carter",Consulting,2021-12-03,Active,Palestinian Territory,North Johnside,27483,89337.86,17385.22,100
+CUST00421,Joshua,Harris,wthornton@example.org,245.784.3845x881,Thornton-Howell,Finance,2022-01-18,Active,Tajikistan,West Judy,28126,12465.37,149255.74,100
+CUST00422,Joshua,Lynch,watsonlisa@example.org,6378710704,Wilcox-Miller,Consulting,2025-02-04,Active,Andorra,Cruzton,29919,80895.94,246450.09,100
+CUST00424,Juan,Fleming,petersonmaria@example.com,(801)986-4876x99842,"Riddle, Allen and Velez",Healthcare,2023-03-20,Inactive,Belize,Port Amy,44742,17768.15,238881.46,100
+CUST00425,Timothy,Richard,rjohnson@example.com,249-901-4954x277,Owens LLC,Real Estate,2022-09-25,Active,Ireland,New Sheilaview,80497,74219.05,495.87,100
+CUST00426,Bruce,Klein,stephanie72@example.com,001-944-772-3229x03102,Tran and Sons,Education,2023-01-31,Active,Equatorial Guinea,Lake Meganstad,71337,93803.94,193708.42,100
+CUST00427,Theresa,Merritt,burkemichael@example.org,471.281.3359x56164,Lawson-Ward,Technology,2024-01-26,Active,Latvia,Christyburgh,48775,27582.3,212579.6,100
+CUST00428,Whitney,Miller,carteredward@example.net,5198358895,"Johnson, Barber and James",Technology,2021-07-16,Prospect,Vietnam,New Wesley,75793,44539.4,59720.35,100
+CUST00429,Michael,Bryant,hryan@example.net,6975887543,Sanchez-Saunders,Real Estate,2021-11-11,Inactive,Puerto Rico,South Jessica,54230,59901.14,150351.86,100
+CUST00430,Ricky,Wagner,christopher88@example.org,(479)637-6392x836,Peterson-Wilson,Healthcare,2022-02-22,Active,Morocco,Chenborough,24082,57931.08,28890.52,100
+CUST00431,Michael,Morales,hsmith@example.com,887-812-0602x128,Individual,Technology,2025-08-14,Inactive,Dominican Republic,Davidmouth,78027,34047.85,152818.15,100
+CUST00432,Luke,Thompson,mcknightbrandon@example.net,(476)276-4722x981,"Watkins, Craig and Chavez",Real Estate,2023-04-04,Inactive,Western Sahara,East Kennethmouth,6830,55058.48,106603.87,100
+CUST00434,Carmen,Williams,justin14@example.com,473.224.4913x4213,Individual,Finance,2025-06-22,Active,Mauritania,North Tracy,3879,34931.86,208400.58,100
+CUST00435,Julie,Walker,james96@example.net,482.674.1176x741,"Barnett, Schmitt and Lara",Manufacturing,2021-07-06,Active,Greece,New Matthew,59937,90547.58,29381.95,100
+CUST00436,Jessica,Campbell,mannleroy@example.org,(618)953-8003x29633,Washington and Sons,Manufacturing,2022-07-27,Active,North Macedonia,New Mercedesborough,920,16236.27,55619.18,100
+CUST00437,Jesse,Carter,jjones@example.net,720.964.9693,"Sandoval, White and Evans",Healthcare,2025-01-03,Active,Liechtenstein,Harperside,63541,74938.85,16109.84,100
+CUST00438,William,Wu,colin14@example.com,953.961.2751x562,"Jenkins, Young and Carter",Finance,2024-05-11,Active,Bahamas,Josemouth,54401,53576.01,207648.08,100
+CUST00439,David,Fernandez,blamb@example.com,404-573-5047x639,"Rodriguez, Donaldson and Bishop",Consulting,2021-01-22,Active,Spain,Davismouth,46730,57063.03,75017.27,100
+CUST00440,Shelby,Johnson,penaapril@example.com,+1-732-886-3425,Tran and Sons,Healthcare,2021-01-19,Prospect,Saudi Arabia,New Raymondfort,6043,94480.06,242620.04,100
+CUST00441,Jill,Sparks,justinjohnson@example.net,001-230-241-6624x11186,"Greer, Jacobs and Hernandez",Finance,2022-07-14,Active,Switzerland,Kristenchester,67656,45221.94,195064.03,100
+CUST00442,Phillip,Watson,turnerstephen@example.org,697-564-6136x847,Smith-Crawford,Healthcare,2025-07-13,Active,Rwanda,South Jeffreytown,52582,31601.12,136088.67,100
+CUST00443,Kathleen,Brown,sergiowoods@example.org,+1-445-821-1823x7931,"Massey, Mills and Franco",Retail,2025-01-28,Active,El Salvador,Collinsmouth,20242,89745.71,35420.66,100
+CUST00444,Jeanne,Robertson,morrisannette@example.com,7439878753,Individual,Manufacturing,2021-07-29,Inactive,Uruguay,South Hollyfurt,17184,58385.47,142090.63,100
+CUST00445,Wendy,Cortez,martinkaitlin@example.org,471.806.7287,Smith-Wilson,Technology,2023-03-10,Active,Mali,Christinastad,74400,94350.66,193278.86,100
+CUST00446,Carlos,Rowland,donaldmills@example.org,+1-958-294-7735x228,Butler-Hernandez,Education,2023-07-14,Prospect,Reunion,East Heather,70982,25332.93,182818.47,100
+CUST00447,Jonathan,Weaver,drivera@example.net,892.615.8350x344,Weber-Powell,Finance,2022-08-09,Active,Belarus,North Jessica,37199,17535.05,195160.88,100
+CUST00448,Christopher,Pratt,josegarcia@example.net,001-565-499-9497,Logan and Sons,Manufacturing,2022-02-16,Prospect,Cambodia,South Nancy,42881,92531.75,54529.96,100
+CUST00449,Christian,Jacobs,huangbrett@example.net,967.754.8138x666,Roberson-Stewart,Education,2022-09-13,Prospect,Zimbabwe,Lake Martha,93738,8918.31,102571.17,100
+CUST00450,Wendy,Gonzalez,marycastro@example.com,001-541-586-5205x756,Brooks-Fitzpatrick,Technology,2023-12-14,Prospect,Malta,North Brenda,43551,48888.33,186555.32,100
+CUST00451,Wendy,Chen,bartlettruth@example.net,6942047604,"Morrow, Roy and Pennington",Real Estate,2025-01-19,Active,China,Bradyside,14117,37539.28,135336.96,100
+CUST00452,Joan,Cook,woodchloe@example.net,(722)316-1070,"Ramirez, Phelps and Rios",Education,2023-07-29,Active,Ukraine,New Jennifer,48506,88415.82,241370.6,100
+CUST00453,Joshua,Bell,shepardrichard@example.net,+1-801-438-2412x70493,"Francis, Massey and Smith",Education,2023-10-14,Prospect,Lao People's Democratic Republic,New Sarahland,15739,49056.76,224560.23,100
+CUST00455,Heidi,Baker,brian42@example.com,(695)663-3432,Individual,Education,2025-01-18,Active,Guinea,Michaelhaven,59440,53908.69,37066.95,100
+CUST00456,Anthony,Wilson,benjamindavenport@example.com,(689)336-5435,"Ayala, Scott and Mcdonald",Finance,2022-06-20,Active,Lebanon,South Brenda,49296,7824.04,242257.01,100
+CUST00457,Scott,Jensen,cbarrett@example.com,001-615-402-6755x125,Payne-Walton,Technology,2025-10-12,Inactive,Puerto Rico,Simonfort,32428,59681.42,210772.3,100
+CUST00458,Sherri,Gonzalez,jennifer95@example.com,+1-464-403-8166x49690,Tanner-Sanford,Finance,2025-09-17,Active,Sao Tome and Principe,East Elizabeth,7552,95815.22,139940.61,100
+CUST00459,Gail,Singleton,parkerkatie@example.com,562.570.2324x412,Davis-Sanchez,Technology,2024-01-24,Active,Albania,Mooreville,62209,29848.47,187096.35,100
+CUST00461,Vincent,Williams,icarlson@example.org,(279)803-9235x558,Brewer and Sons,Technology,2023-06-14,Prospect,Jordan,West Patrickburgh,56299,84289.1,68983.71,100
+CUST00462,Lindsay,Martin,justinhughes@example.com,3467226817,"Oconnor, Rios and Sullivan",Finance,2021-12-22,Active,Morocco,Parkstown,64220,98693.8,111248.96,100
+CUST00463,Edward,Rogers,dhenderson@example.com,(841)397-8575x85126,Individual,Healthcare,2023-01-28,Inactive,Congo,Grahammouth,37425,61425.71,188246.64,100
+CUST00464,Mark,Fields,martineztracy@example.com,6954465408,Kelly-Smith,Healthcare,2021-10-30,Inactive,Guinea-Bissau,New Joannabury,23469,40595.27,181910.59,100
+CUST00465,Dana,Macias,nicholsdavid@example.org,+1-776-745-7938x9701,Thomas Ltd,Consulting,2024-02-17,Active,Malaysia,West Saraport,55882,85584.32,106520.94,100
+CUST00466,Joshua,Barker,vjohnson@example.com,001-716-913-9449x8830,Hodges Group,Finance,2022-06-17,Inactive,Falkland Islands (Malvinas),New Raymondburgh,89395,57759.17,238701.22,100
+CUST00467,Thomas,Grant,joseph63@example.org,(624)947-9513x30531,"Fisher, Larson and Weaver",Manufacturing,2023-10-19,Active,Guam,Michaelmouth,20394,72981.1,122738.24,100
+CUST00468,Mike,Carter,fdickerson@example.org,+1-726-346-0917,Adkins PLC,Technology,2023-07-25,Active,Korea,Johnsonshire,22355,18452.18,135060.87,100
+CUST00469,Ashley,White,annette60@example.com,+1-373-868-2691,Lewis Inc,Healthcare,2022-03-27,Active,Seychelles,Piercestad,98972,25285.46,65169.05,100
+CUST00470,Matthew,Marshall,robertgreene@example.com,001-451-458-8863x67747,Roberts-Patel,Finance,2022-05-07,Active,Pitcairn Islands,South Bettychester,55324,79382.43,115997.34,100
+CUST00471,Chelsea,Jackson,blopez@example.net,229.798.1996,Individual,Technology,2024-11-23,Active,Poland,West Andrewfurt,72860,98625.5,115150.99,100
+CUST00472,Teresa,Porter,melissamartin@example.com,001-932-573-5241x0397,"Morrison, Fritz and Robles",Healthcare,2021-10-29,Active,Spain,Monicaburgh,32595,35100.89,142155.16,100
+CUST00473,Lisa,Clayton,ebowen@example.org,001-206-987-6164x8198,Carey-Brown,Real Estate,2021-03-21,Prospect,Haiti,Moranhaven,82980,71024.57,239261.42,100
+CUST00474,Dawn,Jones,hpatterson@example.org,(549)912-5652,Baker LLC,Consulting,2025-01-23,Prospect,Sao Tome and Principe,Port Jordan,39205,92969.16,12566.87,100
+CUST00475,Kristopher,Baldwin,crivera@example.net,794-690-2284x035,Individual,Consulting,2025-09-16,Active,North Macedonia,Thomasmouth,88748,8714.42,79442.07,100
+CUST00476,Brenda,Mason,eric22@example.net,864-930-3942x9045,"Yoder, Compton and Schneider",Real Estate,2025-05-01,Inactive,Holy See (Vatican City State),Grimesfort,85485,10340.5,246932.82,100
+CUST00477,Stephen,Durham,monicaolson@example.com,(701)953-4332x4913,Individual,Manufacturing,2020-12-25,Active,Tajikistan,Lake James,87564,48088.95,117086.39,100
+CUST00478,Gregory,Krause,rosscorey@example.com,414.588.8107x98334,Norris Group,Education,2023-02-21,Inactive,Micronesia,Christopherborough,96620,12811.36,32354.77,100
+CUST00479,Thomas,Garcia,escobardavid@example.com,2337399771,"Jones, Mendoza and Ramos",Manufacturing,2022-09-16,Prospect,Netherlands Antilles,Evanstown,76747,75812.58,160671.51,100
+CUST00481,Luke,Moreno,tonyflores@example.net,372.521.6417x5823,Parker LLC,Healthcare,2021-10-03,Active,Poland,Saraborough,75344,95139.98,202715.7,100
+CUST00482,Kevin,Thomas,mariolee@example.com,(629)525-8796,Kennedy-Chase,Healthcare,2023-09-20,Prospect,Saint Lucia,Mariamouth,59445,60330.38,22032.87,100
+CUST00484,Teresa,Williams,kenneth50@example.com,(465)788-3398x74113,"Castillo, Griffith and Harrison",Retail,2024-03-13,Active,Portugal,Wrightshire,49655,89227.24,111991.94,100
+CUST00485,Audrey,Hoffman,,485-674-1721x562,Individual,Real Estate,2024-08-10,Active,Ecuador,Ashleyview,73465,26287.67,237075.8,75
+CUST00486,Donald,May,hannah21@example.net,001-555-673-2573x755,Munoz-Cantu,Retail,2024-07-07,Active,Indonesia,Yateshaven,8402,30233.19,95317.97,100
+CUST00487,Gabriella,Meyers,allen60@example.net,387-949-5119x18182,"Santos, Lee and Jones",Education,2024-11-03,Active,Korea,Lake Mark,24313,63279.74,25611.3,100
+CUST00488,Katrina,Patel,shawn60@example.com,001-840-496-0035,Foley-Silva,Technology,2022-08-02,Active,Sierra Leone,Patriciashire,20503,88652.03,166632.88,100
+CUST00489,Kevin,Coleman,kendraharris@example.org,708-790-2851,Barrett and Sons,Manufacturing,2023-03-10,Prospect,Djibouti,Port Michael,18498,52729.99,6770.22,100
+CUST00490,Katherine,Martinez,ymartinez@example.org,336.407.7633x691,"Gentry, Ramsey and Martinez",Education,2025-01-15,Prospect,Saint Vincent and the Grenadines,Karamouth,54912,26819.32,213530.27,100
+CUST00491,Melanie,Turner,jasondavis@example.net,(774)781-7006x661,Copeland-Hamilton,Retail,2021-08-07,Active,Pakistan,Liutown,36508,72885.17,82799.98,100
+CUST00492,Robert,Thompson,brandon32@example.net,5286227009,Williamson-Morrow,Real Estate,2025-04-17,Active,Canada,West Natasha,14839,96933.76,103715.9,100
+CUST00493,Michael,Walker,anthonyharris@example.com,+1-254-895-0050x7026,"Sharp, Jackson and Garcia",Finance,2024-06-14,Active,Bahrain,South Stevenchester,70850,39140.49,197962.64,100
+CUST00494,James,Robinson,mtaylor@example.net,3479742585,Goodman-Christian,Healthcare,2021-12-26,Prospect,Sri Lanka,East Donna,97911,94282.79,218024.76,100
+CUST00495,Beth,Michael,lovejustin@example.net,633-442-4579,Henderson-Stanley,Finance,2021-03-04,Active,San Marino,Welchborough,24378,61440.36,36072.18,100
+CUST00496,Amy,Wilson,thomasaustin@example.org,(865)909-7753,Chavez LLC,Technology,2023-04-04,Active,Palau,Matthewburgh,33961,6425.36,63943.74,100
+CUST00497,Kenneth,Marks,,515.984.1560x821,Martinez Ltd,Finance,2023-06-29,Churned,Korea,Tranland,66656,70564.9,136893.42,75
+CUST00498,Nicholas,Garcia,raymondpugh@example.net,223.703.5892,"Hall, Valentine and Schmidt",Finance,2022-04-16,Active,North Macedonia,Port Sarah,94359,29710.63,209216.44,100
+CUST00499,Aaron,King,amberfriedman@example.com,940.764.6867,Griffith LLC,Healthcare,2025-08-10,Active,Paraguay,Jasonland,8263,94215.18,54933.49,100
+CUST00500,Scott,Chambers,etaylor@example.org,001-836-326-6933x51342,"Singh, Blackburn and Hernandez",Retail,2023-09-01,Prospect,Algeria,New Larryville,82885,66858.71,73369.0,100
+CUST00501,Brenda,Walter,chall@example.com,889-672-1540,Sims Group,Real Estate,2025-01-10,Prospect,Senegal,Jeffreyville,12110,21636.21,121342.9,100
+CUST00502,John,Simpson,john76@example.com,7143448564,Garcia Group,Education,2024-07-27,Active,Papua New Guinea,Daltonfort,73989,67460.05,209644.76,100
+CUST00503,Deborah,Alexander,qobrien@example.com,7918919113,Higgins-Williams,Consulting,2024-10-19,Prospect,Montserrat,South Lisachester,88197,9125.18,46258.97,100
+CUST00504,Holly,Walters,robinsonhenry@example.net,714-960-7455x53470,Individual,Retail,2022-03-31,Active,Cote d'Ivoire,Joystad,23052,68142.08,60044.83,100
+CUST00505,Matthew,Kim,vgates@example.com,+1-883-554-1165x972,Chase-Washington,Real Estate,2023-12-16,Active,Saudi Arabia,East Marcus,15112,50099.23,60870.85,100
+CUST00506,Michael,Anderson,bonniestout@example.net,+1-884-688-2691x3119,Baldwin PLC,Education,2024-02-27,Inactive,Bosnia and Herzegovina,Christinaland,42946,85988.72,148618.17,100
+CUST00507,Alexander,Sanchez,scottwilliams@example.net,(540)473-3337,Individual,Retail,2021-01-21,Active,Togo,Masseychester,73419,7127.48,129098.51,100
+CUST00508,John,Medina,robertabbott@example.net,(396)445-4655x3585,Heath-Andersen,Finance,2021-12-23,Active,Bhutan,Nicholsville,79680,93866.38,238595.39,100
+CUST00509,Andrew,West,jenniferrobbins@example.net,+1-937-849-0797,Benton and Sons,Retail,2021-05-15,Active,Ukraine,Thomasberg,8860,62002.23,225543.94,100
+CUST00510,Brenda,Huffman,cameron49@example.com,001-509-876-2637x4845,Miranda Ltd,Education,2021-05-01,Active,Rwanda,Brianaland,80959,86314.02,175505.65,100
+CUST00511,Paul,Russell,morenojessica@example.net,339.322.0715,Berry-Rush,Finance,2024-11-30,Prospect,Burundi,Isaacport,47052,26182.25,65033.87,100
+CUST00512,Angela,Fleming,jasminekoch@example.com,924-363-3515,"Scott, Suarez and Brown",Retail,2021-09-10,Active,Chile,New Alexandermouth,50931,43825.13,110820.09,100
+CUST00513,Meghan,Ingram,anthony99@example.com,323-497-2835,"Brooks, Thompson and Alexander",Manufacturing,2025-03-13,Active,Canada,Johnsonton,70963,75608.88,83223.72,100
+CUST00514,Paul,West,aguirrelarry@example.com,452-798-2173,Mcfarland-Kelley,Consulting,2021-11-14,Inactive,Paraguay,West Johnberg,31886,46371.86,11360.28,100
+CUST00515,James,Raymond,zlopez@example.org,(807)591-8158x998,Flores-West,Finance,2024-07-04,Inactive,Iraq,Bennettfort,3624,50072.97,240114.98,100
+CUST00517,Donna,Herman,erin03@example.org,823.551.3739x900,"Wilson, Roberts and Strong",Finance,2023-09-11,Active,Christmas Island,Serranostad,53186,55322.75,11300.89,100
+CUST00518,Katie,Anderson,moorecarol@example.net,+1-946-694-3460x66643,"Smith, Schwartz and Williams",Healthcare,2022-10-11,Inactive,Barbados,North Erikfort,9217,82587.41,130175.4,100
+CUST00519,Taylor,Rodriguez,amandajackson@example.net,364-984-4941x163,Martinez Inc,Real Estate,2022-10-29,Inactive,Argentina,Lopezland,32187,44049.12,197094.22,100
+CUST00520,Gregory,Murray,cgilbert@example.net,(279)408-3350,Villarreal-King,Consulting,2021-05-12,Active,India,Hernandezport,66770,15761.34,76866.02,100
+CUST00521,Jennifer,Ramsey,perezcourtney@example.com,+1-270-371-3984x82285,"Brown, Holmes and Smith",Technology,2023-08-14,Prospect,Heard Island and McDonald Islands,East Rachelbury,1274,58855.5,146260.89,100
+CUST00522,Tina,Fields,dsmith@example.com,001-891-930-9810x79649,"Young, Henry and Wright",Real Estate,2024-12-15,Inactive,Uruguay,South Amanda,47704,50469.43,189214.48,100
+CUST00523,Mary,Gomez,drewwalsh@example.org,(842)450-6420x7683,Individual,Manufacturing,2024-05-01,Active,Italy,Murraymouth,58682,36630.06,165246.68,100
+CUST00524,Amy,Chavez,vford@example.com,+1-862-783-3339x39578,"Parker, Long and Harrison",Healthcare,2024-05-21,Active,Austria,East Matthew,21042,80252.32,237974.66,100
+CUST00525,David,Velazquez,bgiles@example.org,403.869.2492x693,Mcdonald-Parrish,Education,2023-07-28,Active,New Zealand,Lake Coltonland,11740,77654.24,120915.61,100
+CUST00526,Ernest,Gilmore,smithmichelle@example.org,915-753-2341x59597,"Thompson, Turner and Lang",Retail,2022-04-09,Active,Israel,New Reneechester,21247,52247.11,190013.84,100
+CUST00527,Brenda,Huerta,,001-431-227-1026x767,Individual,Retail,2023-12-18,Active,Venezuela,Richardsburgh,59133,34162.09,63747.67,75
+CUST00528,Christopher,Morrison,wallerstacey@example.net,(551)751-2294x621,Dawson-Rush,Real Estate,2025-02-02,Active,Andorra,Freystad,33624,94596.58,103858.99,100
+CUST00529,Alex,Berry,williamhendrix@example.org,352.703.4476x5047,"Johnson, Wiggins and House",Real Estate,2023-06-16,Active,Hong Kong,South Norman,5217,5410.84,44990.59,100
+CUST00530,John,Thompson,heidi55@example.net,(765)325-4837x44171,Cochran Inc,Retail,2021-06-07,Inactive,Cape Verde,Port Christopher,10385,43911.29,155829.43,100
+CUST00532,Lisa,Erickson,lopezjennifer@example.org,5639301658,Individual,Manufacturing,2025-02-03,Active,Netherlands,South Keith,89126,47566.83,140065.04,100
+CUST00533,Ralph,Huff,ramoswilliam@example.org,(534)428-9311,Avila-Perez,Finance,2023-05-28,Inactive,Netherlands Antilles,Hunterport,29108,91388.47,139990.93,100
+CUST00534,Emily,Roach,wking@example.net,980.744.2101,"Brown, Campos and Jordan",Real Estate,2024-09-03,Active,American Samoa,West Briannastad,91999,74207.12,112796.01,100
+CUST00536,Edward,Rogers,bbarnes@example.org,862-965-0622x92310,Individual,Consulting,2021-01-24,Active,Luxembourg,Mooreside,36895,98100.72,216155.0,100
+CUST00537,Crystal,Morgan,jameslawson@example.com,(962)570-5115x79423,Henry-Frye,Retail,2023-07-11,Active,Poland,Carrberg,69921,81560.02,195730.43,100
+CUST00538,Thomas,Ramirez,matthew52@example.com,001-771-507-5633,Schultz-Winters,Retail,2023-10-12,Active,Morocco,Hollyberg,42684,83667.92,119561.43,100
+CUST00539,Carl,Price,jeanlynch@example.org,997.905.8162x9518,"Mccullough, Valentine and Luna",Education,2022-07-11,Active,Somalia,Jenniferstad,8237,95175.99,22400.96,100
+CUST00540,William,Wright,owright@example.org,359-678-2457x59833,"Brown, Dyer and Mills",Finance,2024-01-30,Active,Jamaica,West Joseberg,39311,40658.3,2441.9,100
+CUST00541,Joshua,Mccarthy,johnsondawn@example.com,957-727-6829,Giles Group,Finance,2024-09-26,Inactive,Finland,New David,2723,39060.8,240670.98,100
+CUST00542,Nicole,Brown,williamsmark@example.com,(225)668-0656x259,Cunningham-Carroll,Healthcare,2022-01-01,Prospect,Luxembourg,North Donaldville,69022,60037.54,103746.75,100
+CUST00543,Darius,Pruitt,shelbyyoung@example.com,(851)465-1768x086,"Carson, Olsen and West",Healthcare,2023-02-06,Prospect,Denmark,North Deanna,73597,9958.76,17475.68,100
+CUST00544,Robert,Jones,williamsmegan@example.org,600.933.2285x5660,Caldwell Ltd,Healthcare,2022-08-01,Active,Namibia,East Jeromefort,1438,5676.51,203357.02,100
+CUST00545,Jonathan,Gonzalez,jacqueline95@example.net,(763)828-0944,Davenport PLC,Consulting,2023-02-04,Active,India,Lake Justintown,58899,18238.53,19734.51,100
+CUST00546,Michelle,Clark,hharris@example.org,(613)539-4394x5703,"Johnson, Smith and Gallegos",Manufacturing,2024-03-09,Inactive,Saint Helena,Stephenfurt,79381,28275.53,101010.3,100
+CUST00547,Jason,Lee,samanthacastillo@example.net,931-891-0090x0404,"Carroll, Moore and Brown",Technology,2024-06-24,Inactive,Saint Vincent and the Grenadines,Charleschester,86173,90018.56,197277.98,100
+CUST00548,Spencer,Tanner,,442-247-3107,Miller and Sons,Real Estate,2025-08-15,Active,Faroe Islands,Andrewshire,63379,98859.46,135390.84,75
+CUST00549,Joseph,Wiggins,simoneric@example.org,(660)607-6762x0901,"Mendoza, Pham and Johnson",Manufacturing,2022-11-17,Active,Portugal,Patrickton,74322,52134.2,106812.79,100
+CUST00550,Malik,Fowler,shansen@example.com,404.751.9577,"Winters, Barber and Fernandez",Consulting,2024-05-05,Active,China,Watsonstad,38832,21832.55,170295.78,100
+CUST00551,Colleen,George,lisawalton@example.com,+1-486-256-1942x55778,Hunter-Heath,Finance,2025-06-23,Active,Norfolk Island,Port Lauren,18788,31695.57,191713.71,100
+CUST00552,Jessica,Robles,makaylasanders@example.com,488-508-1904,"Mckinney, Rogers and Wilson",Education,2025-07-18,Churned,Vietnam,Millsfurt,29215,98899.11,82285.42,100
+CUST00553,Allen,Phillips,kara13@example.net,+1-672-530-8172x1436,"Little, Lynn and Lee",Healthcare,2022-08-23,Active,Colombia,North Jonville,55802,64861.17,79204.04,100
+CUST00554,Michelle,Reyes,dorothy09@example.com,965-734-6997x99070,Johnson-Haynes,Healthcare,2025-06-19,Churned,Sierra Leone,South Haleystad,90265,50822.5,119496.11,100
+CUST00555,Marcus,Tran,yvang@example.org,917.248.1131x7653,Individual,Education,2024-09-19,Active,Cuba,Davisberg,78282,68682.57,246875.96,100
+CUST00556,Melissa,Williams,wallssean@example.net,(374)996-8049,Barrera LLC,Education,2023-09-13,Prospect,Japan,Lake Ericland,26600,14140.7,125723.54,100
+CUST00557,Anna,Kim,atucker@example.com,001-426-404-2359x73711,Yang PLC,Healthcare,2024-01-01,Prospect,South Africa,Smithhaven,91440,9772.4,123520.07,100
+CUST00558,Sarah,Taylor,cynthia16@example.com,7469861114,Hunter-Sanchez,Finance,2021-01-31,Inactive,Central African Republic,New Jacobborough,58972,7558.21,3242.69,100
+CUST00559,Julie,Myers,angela71@example.net,(696)418-0332,Individual,Education,2024-01-17,Prospect,Bahamas,North Aliciaview,77253,16542.31,200215.77,100
+CUST00560,Dustin,Martinez,turnerlisa@example.com,473.837.7731,"Schultz, Weaver and Lara",Finance,2025-03-21,Active,Cameroon,South Williamland,74708,27129.72,87638.62,100
+CUST00561,Timothy,Avery,johnmolina@example.net,(834)960-6056x035,"Huff, Walker and Solomon",Real Estate,2025-03-20,Active,Tuvalu,Lucasburgh,32133,79238.09,23036.86,100
+CUST00562,Matthew,Huff,tyler16@example.net,8616812054,Santos-Hatfield,Real Estate,2023-08-31,Prospect,Uruguay,Melissafort,67536,66679.87,213892.69,100
+CUST00563,William,Edwards,shughes@example.net,001-389-699-2751x758,"Adams, Nelson and Roberts",Manufacturing,2023-08-22,Prospect,United States of America,New James,40654,16614.76,35259.97,100
+CUST00564,Jenny,Walter,margaretholmes@example.com,749-563-9243x588,Perkins-Thompson,Technology,2022-12-25,Active,Costa Rica,Isaacfort,49652,53325.53,58182.45,100
+CUST00565,Sarah,Gibson,peterlove@example.net,285.324.9141x686,Burnett LLC,Consulting,2025-07-25,Active,Myanmar,Williamchester,26609,62403.63,144169.3,100
+CUST00566,Daniel,Nichols,brent67@example.net,776-265-1221,Boone LLC,Education,2021-12-18,Active,Slovenia,Lake Gloriaborough,5735,73317.34,94803.5,100
+CUST00567,Kathryn,Jackson,smithmatthew@example.net,001-544-463-3399x9485,Spencer LLC,Real Estate,2024-02-21,Active,Costa Rica,East Christopherview,64235,57608.93,98093.12,100
+CUST00568,Paul,Lewis,davismegan@example.org,579.622.3410,Riley-Greene,Finance,2021-09-25,Inactive,Tanzania,South Jennifermouth,20212,36047.44,39843.71,100
+CUST00569,Nathan,Warner,wjefferson@example.com,2849376855,"Gilbert, Massey and Obrien",Consulting,2024-02-04,Active,Chile,Clarkmouth,46804,93054.17,104864.93,100
+CUST00570,Jennifer,Blankenship,thill@example.com,269.870.9317,"Reed, James and Henry",Real Estate,2021-08-22,Prospect,Jordan,Michaelview,48551,30590.58,37259.95,100
+CUST00571,Shawn,Carter,timothy23@example.net,+1-289-683-0650x3121,Fox LLC,Consulting,2024-08-03,Active,Fiji,East Robert,22341,83793.46,74073.87,100
+CUST00572,Lisa,White,,2925487623,"Marquez, Jones and Garcia",Finance,2021-12-08,Prospect,Slovakia (Slovak Republic),Transtad,95293,62696.82,164254.31,75
+CUST00573,Meghan,Allen,ericfrederick@example.org,8524480880,Williams and Sons,Manufacturing,2024-01-02,Active,Montserrat,Stevenmouth,23457,43023.06,36020.07,100
+CUST00574,John,Giles,reevesfernando@example.net,001-901-762-0478x76886,"Ray, Monroe and Sullivan",Finance,2022-04-20,Inactive,Macao,Martinezton,27618,25270.95,39413.54,100
+CUST00575,Karen,Cole,greenemichael@example.com,996-566-4505,Lewis Ltd,Finance,2022-01-26,Active,Pakistan,Randyberg,2647,64804.64,216209.24,100
+CUST00576,Denise,Hamilton,rebeccaking@example.com,775.237.2603x214,Marshall-Hughes,Education,2023-05-20,Prospect,Guinea,Williamsfort,9381,23835.47,239772.41,100
+CUST00577,Steven,Howell,mark48@example.org,7122840083,Powell-Lindsey,Consulting,2023-04-22,Inactive,Heard Island and McDonald Islands,Port Zacharyville,57962,96096.45,168295.45,100
+CUST00578,Alexander,Anderson,ghamilton@example.org,+1-889-681-2657x42231,Robinson-Williams,Retail,2024-06-09,Active,Montenegro,South Lauren,20377,16154.15,30551.62,100
+CUST00579,Lisa,Cooper,qpayne@example.org,4129047137,Miller Group,Real Estate,2024-01-18,Active,Thailand,Sosaview,76135,98259.5,96152.49,100
+CUST00580,Laurie,Scott,crystal58@example.org,+1-998-849-3306x74584,Crane LLC,Healthcare,2022-02-20,Active,Moldova,Port Kristen,33103,28352.5,38825.85,100
+CUST00581,Carl,Edwards,gstein@example.net,+1-385-566-6954,Dean Ltd,Education,2021-05-13,Inactive,Jordan,Briggsberg,54794,64184.98,221243.13,100
+CUST00582,Matthew,Harper,vgood@example.com,843-577-6936,Sanchez-Ballard,Finance,2024-02-01,Active,Timor-Leste,North Christophertown,20167,96940.47,180121.42,100
+CUST00583,Brandi,Mcneil,fvasquez@example.net,+1-220-407-2024x5591,Rivera-Williams,Education,2020-11-18,Churned,Swaziland,Port George,51732,30468.78,37949.36,100
+CUST00584,Matthew,Martin,lrodriguez@example.com,+1-381-994-2179x428,"Walker, Campbell and Long",Finance,2024-11-25,Inactive,Sudan,Howardhaven,40661,62172.76,2025.56,100
+CUST00585,Justin,Cook,desiree66@example.org,353-937-2201x0912,Hernandez Inc,Finance,2023-08-09,Prospect,Mozambique,Lake Timothy,54224,80568.33,214156.06,100
+CUST00586,Perry,Hess,spearselizabeth@example.net,+1-594-737-0526,Williams LLC,Retail,2024-10-28,Active,Palestinian Territory,Bowersmouth,59432,44304.69,66809.57,100
+CUST00587,Robert,Townsend,lisamcgee@example.net,(559)920-2461x75202,Solomon-Le,Education,2023-12-13,Active,Rwanda,Laurenstad,44695,47520.26,86243.68,100
+CUST00588,Kayla,Simon,garciakelsey@example.net,532.858.4868,Individual,Finance,2021-03-20,Churned,Korea,Ambermouth,6335,63508.87,116852.32,100
+CUST00589,Benjamin,Perez,marvin69@example.net,576-979-9359,Evans-Pearson,Retail,2025-10-23,Inactive,Equatorial Guinea,Bakerhaven,30545,51873.07,244372.52,100
+CUST00591,Jonathan,Martin,kimberly36@example.net,001-452-683-0615x3701,Sandoval Ltd,Manufacturing,2024-07-04,Active,Costa Rica,West Connor,38351,80753.31,48267.56,100
+CUST00592,David,Contreras,whitney81@example.org,(710)331-4217,"Miranda, Chan and Marshall",Finance,2023-04-01,Prospect,Solomon Islands,West Kristinastad,23621,56271.03,9970.64,100
+CUST00593,Ryan,Aguirre,idrake@example.com,001-709-211-2252x8837,Castaneda-Sparks,Real Estate,2024-04-21,Active,Croatia,East Christine,63864,78487.9,141226.52,100
+CUST00594,Vanessa,Peck,cherryjulie@example.net,001-778-276-5530x07309,Individual,Education,2023-10-06,Inactive,Israel,West Michelleland,18075,87192.14,174922.01,100
+CUST00595,Kelly,Trevino,wheeleranna@example.org,001-227-778-8519,Collins Group,Finance,2021-05-07,Inactive,Wallis and Futuna,Elizabethberg,91714,27207.73,60158.72,100
+CUST00596,Cody,Baker,lisa24@example.com,(318)451-7446x00452,"Morrison, York and Cox",Retail,2023-09-21,Prospect,Ghana,East Barbarashire,10834,85498.43,82991.56,100
+CUST00597,Clinton,Duffy,brandoncollins@example.net,001-381-789-8484x16046,Figueroa-Taylor,Education,2020-11-30,Active,Botswana,Williamsstad,53714,11143.92,129134.12,100
+CUST00598,William,Mayo,bakerbrittany@example.net,515.422.9107,Rojas Ltd,Technology,2020-12-04,Active,Pitcairn Islands,Barbaraborough,65073,62485.33,95195.04,100
+CUST00599,Tiffany,Sullivan,brianclark@example.net,(338)845-2696x9443,Wong-Jimenez,Real Estate,2022-07-04,Prospect,San Marino,Hayleyshire,24665,46261.54,221465.93,100
+CUST00600,Robert,Peterson,coffeyjohn@example.net,3332016234,"Clark, Rodriguez and Horton",Education,2024-09-07,Prospect,Cambodia,Lake Deborah,16654,79917.02,181712.76,100
+CUST00601,Johnny,Hamilton,,+1-884-273-2365x33774,Individual,Technology,2022-03-25,Prospect,Bahamas,Lake Stephenport,27218,53902.73,138053.87,75
+CUST00602,Joseph,Castillo,srodriguez@example.org,942-560-7819x7543,"Shields, Franco and Stuart",Manufacturing,2024-08-10,Churned,United Kingdom,North Kimberly,85071,31840.88,38020.71,100
+CUST00603,Lisa,Todd,jcruz@example.net,+1-321-345-8414x8460,Roach LLC,Real Estate,2025-08-11,Inactive,Togo,Lake Tyler,69749,83928.25,113088.45,100
+CUST00604,Cody,Ruiz,hernandezandrew@example.net,001-586-895-0732x14644,"Wilkinson, Guzman and Elliott",Education,2022-07-20,Prospect,Tuvalu,West Brandon,44560,49402.39,226710.24,100
+CUST00605,Theresa,Alexander,thomas38@example.com,936.880.1192x3603,"Ferrell, Jones and Becker",Finance,2022-01-13,Active,Cyprus,East Nathan,5300,14981.59,44214.79,100
+CUST00606,Thomas,Hill,alexander96@example.org,597-231-5391x149,Individual,Real Estate,2022-04-20,Inactive,Palestinian Territory,Port Tracyborough,54477,33446.45,158008.63,100
+CUST00607,Lynn,Young,craig89@example.org,001-240-365-5782,"Armstrong, Contreras and Lee",Manufacturing,2021-04-07,Active,Saint Martin,East Margaret,26406,44259.18,185479.02,100
+CUST00608,George,Johnson,kennethbrown@example.com,492.301.3546,Wells Inc,Education,2022-05-16,Active,Poland,Rodriguezburgh,28260,25857.16,125400.57,100
+CUST00610,Jerry,Graves,stephaniecoleman@example.net,945.349.3036x468,"Wilson, Neal and Lester",Healthcare,2021-11-04,Active,Monaco,Fostershire,93883,52339.32,35343.75,100
+CUST00612,Anthony,Cannon,leahwalker@example.net,782-997-1681,Maldonado LLC,Technology,2021-02-10,Active,Singapore,Port Lisatown,11463,84264.1,68695.13,100
+CUST00613,Karen,Green,frederick91@example.org,001-737-817-8509x025,"Wilson, Rocha and Brewer",Retail,2021-08-09,Prospect,Mayotte,New Elizabeth,71281,92419.16,52571.92,100
+CUST00614,Aaron,Green,hmitchell@example.org,(224)889-0567,Johnson-Greene,Retail,2022-12-21,Active,Honduras,Danaland,47879,76327.46,83778.7,100
+CUST00615,Nicholas,Williams,alyssa66@example.net,236-724-8355,Underwood-Glover,Manufacturing,2021-03-20,Active,Niue,Brownborough,32009,86641.68,154834.42,100
+CUST00616,Johnny,Rice,nguzman@example.net,395.809.8221x040,Individual,Healthcare,2025-08-10,Active,United States Virgin Islands,West Connieview,84882,70240.67,204343.89,100
+CUST00617,Rickey,Moore,amywells@example.org,636.438.1643x21269,"Duncan, Caldwell and Cross",Retail,2022-12-12,Active,Turkmenistan,Avilaberg,48769,13144.38,109310.53,100
+CUST00618,Jacob,Kramer,tlewis@example.com,670-264-6255,Individual,Retail,2024-01-08,Active,Guam,West James,96084,95090.07,133866.72,100
+CUST00619,Chelsea,Terry,barnettterry@example.com,(444)689-8803x15388,Swanson-Anderson,Healthcare,2023-10-10,Prospect,Argentina,Gloriaton,38692,65042.11,88398.52,100
+CUST00620,Alicia,Griffith,jamesrobinson@example.com,384.395.1632,Dawson Group,Healthcare,2021-12-07,Active,Mayotte,New Theresabury,78268,24912.39,64693.17,100
+CUST00621,Michele,Maxwell,mccoyjames@example.org,(965)730-6011,Davis-Yu,Healthcare,2025-05-05,Active,Uganda,North Rhondaborough,3983,84778.4,188955.96,100
+CUST00622,Caitlin,Horne,willismatthew@example.com,982-998-0365,Daniel-Morrow,Manufacturing,2024-05-31,Active,United States Virgin Islands,New Erinfurt,48723,50766.95,142369.65,100
+CUST00623,James,Briggs,dennis01@example.com,+1-911-789-4184x336,Willis Group,Consulting,2022-03-22,Active,Western Sahara,New Carolyn,19884,97830.64,11946.78,100
+CUST00624,Julia,Stone,allenjoshua@example.com,(511)940-4288x60505,Patterson-Burch,Manufacturing,2021-09-12,Prospect,Brazil,South Kimberly,2856,19874.5,34807.8,100
+CUST00626,Alice,Baker,corythompson@example.org,955-806-8826x917,"Schneider, Thomas and Clark",Healthcare,2021-03-23,Active,Brazil,West Peggy,1150,81057.64,194835.1,100
+CUST00627,Shannon,Benson,vdeleon@example.com,778.382.6033,Garcia LLC,Healthcare,2021-04-14,Churned,Madagascar,Victoriashire,93240,32442.49,96535.12,100
+CUST00628,Caroline,Blair,prattjustin@example.org,8748926999,"Phillips, Tran and Jacobs",Healthcare,2024-10-05,Active,Benin,Dustinstad,76428,47868.7,132003.28,100
+CUST00629,Kelly,Thomas,kwalsh@example.org,(559)414-0849,Rodriguez and Sons,Education,2024-07-15,Inactive,Iraq,South Cindytown,73627,48526.5,126087.43,100
+CUST00630,Penny,Sherman,omoore@example.org,760.772.3483x893,"Sanchez, Dodson and Taylor",Manufacturing,2023-04-21,Prospect,Sweden,West Susanville,19173,77453.99,160283.52,100
+CUST00632,Ryan,Myers,tina14@example.org,001-546-282-3948x40027,Contreras PLC,Healthcare,2024-03-11,Active,Bahrain,North Marthafurt,66548,70853.17,77416.21,100
+CUST00633,Alejandra,Wiggins,charlesbarnett@example.net,200-916-8094x14915,Ayala-Roy,Finance,2024-08-26,Active,Norway,Simston,96180,29532.08,68262.25,100
+CUST00634,Julie,Vasquez,jeffrey44@example.org,477.794.6207x2662,Peters Inc,Technology,2024-11-30,Inactive,Uzbekistan,Leblancburgh,74611,60203.59,1527.54,100
+CUST00635,Ruth,Morales,hammondjoseph@example.com,584.713.3373x12552,Individual,Healthcare,2024-11-08,Prospect,Mayotte,South Alexburgh,89372,36643.34,162223.27,100
+CUST00636,Charles,Contreras,millerfrank@example.com,736-838-5277,Lee Group,Retail,2023-05-28,Prospect,Gambia,Brittanyburgh,76366,10587.6,185943.75,100
+CUST00637,Donald,Ford,brandon64@example.net,6163440373,Ruiz-Rodriguez,Healthcare,2025-02-17,Active,Papua New Guinea,East Charles,21666,87142.35,119645.67,100
+CUST00638,Michelle,Hall,humphreypatricia@example.net,+1-721-934-8629,"Mcdaniel, Kim and Chang",Retail,2025-06-20,Active,Ecuador,Port Zacharyside,89830,62585.62,41757.86,100
+CUST00639,Michael,Smith,ricky53@example.net,001-570-879-8661x77067,"Chan, Thomas and Sparks",Finance,2025-06-24,Active,Cambodia,Lake Maryburgh,29849,80932.84,21269.16,100
+CUST00640,Kari,Friedman,mark21@example.com,+1-350-458-7146x92182,Bradley-Novak,Healthcare,2025-08-16,Inactive,Nauru,Joeside,38355,23709.7,35384.59,100
+CUST00641,William,Rivers,bentondavid@example.org,309-338-6948x42495,Reed-Garrett,Technology,2021-03-09,Prospect,Puerto Rico,Davisburgh,31339,95366.02,110866.25,100
+CUST00642,Amber,Vincent,ewest@example.org,+1-320-997-4619,Bishop-Vasquez,Retail,2025-10-08,Active,United States Virgin Islands,Wagnerberg,17473,81963.11,39124.22,100
+CUST00643,Karla,Price,zachary37@example.net,2856806235,Alvarado LLC,Technology,2023-09-15,Active,Poland,Carrolltown,88713,70933.65,9087.16,100
+CUST00644,Jodi,Bradford,jacksonrachel@example.org,001-655-444-2867x96325,"Wright, Lynn and Sutton",Education,2024-03-17,Active,Switzerland,Port Shelia,72090,92073.52,130737.22,100
+CUST00645,Matthew,Franklin,petersonfrank@example.org,+1-552-585-7256x29269,Individual,Retail,2024-01-11,Active,Bosnia and Herzegovina,Port Victoria,66624,55774.47,54693.73,100
+CUST00646,Kristopher,Hanson,castropeter@example.com,7789468509,"Mitchell, Green and Smith",Finance,2025-03-28,Active,Sweden,Port Danielfort,79013,21433.37,17236.63,100
+CUST00647,James,Robinson,mmartin@example.net,001-759-634-0153x641,Rodriguez-Carey,Consulting,2022-05-11,Active,Haiti,Port Robert,95900,39753.71,200156.82,100
+CUST00648,Whitney,Horton,allenronald@example.com,7094421410,Reyes-Moreno,Technology,2025-05-03,Prospect,Lebanon,New Jessicaberg,99822,27378.65,4056.26,100
+CUST00649,Brian,Nguyen,xsmith@example.org,888.885.6225,Individual,Retail,2025-11-05,Active,Madagascar,Sparksmouth,71137,26072.9,109292.07,100
+CUST00650,Tammy,Burnett,kramirez@example.org,458.454.8596x5594,Rubio-Lozano,Healthcare,2024-07-10,Active,Grenada,East Sarahtown,5665,45400.54,70779.31,100
+CUST00651,Arthur,Harris,moorekurt@example.net,393.513.2155,Nguyen Group,Education,2024-07-02,Prospect,Moldova,Lake Craig,40250,61375.2,30856.87,100
+CUST00653,Nicole,Stone,lindathompson@example.net,623-312-3920,Bennett Inc,Education,2024-05-31,Active,Estonia,Mooreside,61211,19362.35,25955.69,100
+CUST00654,Mark,Montgomery,andrew27@example.com,417.822.5775x45847,Huffman Inc,Finance,2025-03-24,Churned,Svalbard & Jan Mayen Islands,Reyesside,32101,46628.86,2448.8,100
+CUST00655,Stephanie,Browning,longandrea@example.org,001-471-272-1733x739,White-Moore,Finance,2022-09-14,Active,Saint Vincent and the Grenadines,Keithville,96551,68393.41,117045.91,100
+CUST00656,Amber,Flores,,001-714-738-8232,"Brandt, Clarke and Foley",Technology,2023-07-03,Active,Ethiopia,Martinezmouth,97116,47278.95,132759.36,75
+CUST00657,Chad,Brown,zrobinson@example.com,930-295-4497x9127,Duncan Group,Manufacturing,2022-12-23,Active,Papua New Guinea,Wolffort,94710,22939.89,35282.45,100
+CUST00658,Brian,Lopez,lewisjean@example.com,(498)783-2201,Daniel-Barber,Consulting,2021-03-14,Active,Turks and Caicos Islands,West Kathleenfort,80006,60513.42,103473.64,100
+CUST00659,Paul,Miller,gstone@example.net,553.258.5238x600,Spence-Young,Education,2025-10-02,Inactive,Timor-Leste,Danielland,45968,69101.2,79773.29,100
+CUST00660,William,Brown,stephaniewiggins@example.net,602-592-9501,Ramirez-Parrish,Manufacturing,2022-07-20,Active,United States Minor Outlying Islands,New Robertfort,11333,29685.59,3208.98,100
+CUST00661,Brian,Obrien,gloriaporter@example.net,326-902-2132,Owens-Keller,Education,2021-08-22,Inactive,Brazil,South Richardberg,24186,27456.74,43320.11,100
+CUST00662,Alexander,White,martinezjennifer@example.com,(658)573-3930,James-Clark,Healthcare,2023-06-12,Active,Singapore,East Kathyport,23587,36815.34,185392.42,100
+CUST00663,Oscar,Gibbs,davisandrew@example.net,+1-268-525-0952x29462,"Bradford, Vang and Bell",Real Estate,2020-11-21,Prospect,Sri Lanka,Lake Elizabeth,78646,7385.21,21993.48,100
+CUST00664,Jordan,Jones,david97@example.org,001-813-671-2436x58585,Lewis Inc,Education,2022-03-18,Active,Anguilla,South Sarah,55873,71633.25,200607.65,100
+CUST00665,Jeremy,Martinez,coxfernando@example.org,+1-374-802-9907,Atkins-Johnson,Manufacturing,2023-04-11,Prospect,Marshall Islands,West Luisburgh,90213,27496.73,19670.43,100
+CUST00666,Calvin,Ramos,walkerjennifer@example.com,9307109567,Orozco-Parker,Technology,2023-11-04,Inactive,Holy See (Vatican City State),Ronaldburgh,32757,20041.16,115302.16,100
+CUST00667,Sherry,Burns,timothy12@example.com,260.810.8018x103,"Hall, Cole and Hill",Healthcare,2024-06-26,Active,Maldives,New Alexanderville,95759,70238.01,167211.89,100
+CUST00668,Monica,Ward,seth29@example.org,001-215-907-1380x6713,"Perez, Miller and Williams",Healthcare,2025-05-24,Active,Zimbabwe,Travisborough,53010,10263.44,52206.53,100
+CUST00669,Adam,Gonzalez,dannygonzalez@example.org,001-862-658-8576,Johnson-Martinez,Real Estate,2022-08-02,Active,New Caledonia,Mooremouth,33822,20540.86,152601.29,100
+CUST00670,Lance,Rivera,bpreston@example.org,259-218-3270,Powell-Coleman,Real Estate,2021-02-03,Active,Saudi Arabia,Port Darrenmouth,77638,83437.4,50669.04,100
+CUST00671,Cameron,Mueller,hestrada@example.com,6042938819,Wright-Bright,Real Estate,2021-03-29,Active,Equatorial Guinea,Port Brittanyfort,52274,61502.59,165629.47,100
+CUST00672,Robert,Reyes,pfowler@example.org,679.371.6698,Individual,Healthcare,2021-09-23,Active,Canada,South Justin,6937,43471.03,12971.27,100
+CUST00673,Rhonda,Martin,rcastillo@example.org,625.362.3899,"Griffin, Smith and Dawson",Education,2024-07-18,Prospect,Thailand,North Jason,7183,70496.35,15418.93,100
+CUST00674,Ashley,Larson,iweiss@example.org,316-502-0418,Cohen-Potter,Retail,2025-11-08,Prospect,Kiribati,North Christopher,58756,28899.85,245219.35,100
+CUST00675,Alejandra,Mclaughlin,simonamanda@example.net,001-448-401-8644,Hayes LLC,Healthcare,2022-11-12,Active,Montserrat,Comptonstad,57866,82532.43,136907.27,100
+CUST00676,Sarah,Dixon,ryanbryan@example.org,380-667-5712x369,"Powell, Duran and Contreras",Manufacturing,2025-02-17,Active,Peru,Laceychester,73860,28558.98,228846.58,100
+CUST00677,Dawn,Thompson,stevengoodwin@example.net,+1-770-840-9531x41961,Snyder PLC,Retail,2023-04-19,Active,Peru,West Jennifer,46906,55902.9,244009.23,100
+CUST00678,Calvin,Smith,maxwellsteve@example.net,+1-862-240-9649x66834,Chavez-Edwards,Finance,2025-08-26,Inactive,Guadeloupe,South Douglasstad,76522,55303.83,92595.1,100
+CUST00679,Timothy,Ewing,margaretrussell@example.net,+1-520-289-3486,Taylor-Green,Real Estate,2025-05-13,Active,Kenya,South Andrewland,12190,99068.35,25620.41,100
+CUST00680,Bradley,Scott,charles19@example.net,959.823.6133,Peterson and Sons,Retail,2025-08-12,Active,Malawi,South Martintown,22203,36467.36,16470.34,100
+CUST00681,Richard,Brown,rebecca44@example.com,(641)691-6503,French Group,Retail,2024-12-31,Inactive,Ukraine,Port Zacharyview,78429,82587.6,35300.36,100
+CUST00682,Zachary,Carney,paynestephanie@example.net,6678821417,Individual,Consulting,2022-10-22,Inactive,Taiwan,Cindyfurt,82629,48446.98,78646.04,100
+CUST00683,Lawrence,Keller,ivalentine@example.com,+1-689-339-6987x486,Peterson-Green,Real Estate,2021-10-27,Active,British Virgin Islands,Lake Carol,24170,30178.83,39944.1,100
+CUST00684,Jenna,Martinez,,(836)505-1171x603,Edwards-Jenkins,Real Estate,2025-04-05,Active,Mozambique,Markton,50175,14863.13,170853.1,75
+CUST00685,Ryan,Jenkins,bsmith@example.net,+1-694-824-8942x0466,Individual,Consulting,2023-08-30,Active,Somalia,Bakertown,41230,84227.37,208150.09,100
+CUST00686,Krista,Dickerson,rodney57@example.com,580-797-4533x89062,Lindsey-Liu,Finance,2022-06-13,Inactive,Sierra Leone,Rogersport,7604,56031.58,33340.79,100
+CUST00687,Richard,Gallagher,sandersmatthew@example.net,(930)806-2212x242,Benson-Wells,Finance,2021-06-15,Prospect,Iceland,North Christianview,93449,57244.93,100792.27,100
+CUST00688,Christian,Lane,davisrenee@example.net,888-960-0801x798,"Simpson, Hansen and Gonzalez",Consulting,2023-12-06,Active,Kenya,Port Joshuaberg,94647,39369.25,14201.63,100
+CUST00689,Cynthia,Richardson,ksparks@example.net,(712)812-0384x37536,"Williams, Spencer and Beltran",Real Estate,2023-02-18,Inactive,Yemen,West David,88548,50975.94,10245.5,100
+CUST00690,Traci,Mitchell,wesleyjohns@example.com,001-340-406-4454x75231,Moore Ltd,Consulting,2025-06-14,Active,Nicaragua,Flemingland,59581,70432.55,113509.03,100
+CUST00691,Lori,Hurst,zsantana@example.org,842.472.0388,Individual,Manufacturing,2023-11-21,Active,Rwanda,Lake Amyland,80027,46738.62,149436.67,100
+CUST00692,Kristin,Yang,crivers@example.com,530-669-3588x24935,Johnson Ltd,Manufacturing,2025-04-05,Active,Bangladesh,Alexanderhaven,38066,86303.94,111535.07,100
+CUST00693,Daniel,May,kirbymichael@example.org,344-954-4608x385,"Harvey, Cole and Mueller",Technology,2023-08-10,Prospect,Dominican Republic,East Amandahaven,67674,58688.66,103229.7,100
+CUST00694,Mary,Becker,morgan69@example.net,001-769-988-2904,"Warner, Monroe and Garcia",Healthcare,2023-01-15,Active,Honduras,North Lisa,96039,59207.53,191097.09,100
+CUST00695,Donna,Porter,lpage@example.com,(538)339-7283,Daugherty Ltd,Real Estate,2024-03-19,Inactive,Uruguay,New Jason,23098,23517.74,37739.61,100
+CUST00696,Steven,Gray,josephangela@example.org,(221)201-0232,Holt Group,Manufacturing,2021-04-07,Inactive,United States of America,New Maureenside,89202,16216.74,74768.53,100
+CUST00697,Christopher,Dixon,hespinoza@example.org,+1-514-635-6140,Santos-Davidson,Finance,2021-04-14,Inactive,Solomon Islands,Hillside,84585,58438.43,186295.02,100
+CUST00698,Brandon,Reynolds,jamesparker@example.net,810-903-0762x05459,Rivera Ltd,Healthcare,2024-03-13,Churned,Jamaica,Christophertown,85344,40101.98,41160.07,100
+CUST00699,Michael,Hoffman,thendricks@example.org,001-613-940-7851x699,Mills Inc,Education,2022-07-15,Prospect,Jersey,Kelleyport,73109,13834.72,34349.89,100
+CUST00700,Christina,Diaz,nicholasswanson@example.net,+1-362-969-7083x868,"Cooley, Guerrero and Washington",Manufacturing,2024-01-14,Inactive,Spain,Whitemouth,10663,77595.98,114032.91,100
+CUST00701,Angela,Smith,bmosley@example.net,+1-432-801-2657x898,Turner Inc,Retail,2025-09-29,Prospect,Heard Island and McDonald Islands,North Kristen,47845,50145.64,202962.91,100
+CUST00702,Richard,Taylor,william17@example.com,441.627.4692x118,Franklin PLC,Finance,2023-02-23,Prospect,Christmas Island,East Carrie,63091,8708.48,40703.7,100
+CUST00703,Megan,Richardson,william17@example.org,001-745-842-1854x570,"Martinez, Kirk and Thomas",Finance,2020-11-18,Active,Russian Federation,Lake Brandonfurt,29278,47146.59,80378.11,100
+CUST00704,Adam,Davis,robert07@example.org,724.672.8289,Individual,Manufacturing,2025-04-22,Active,Pakistan,East Haley,94489,66823.37,163545.43,100
+CUST00705,Darren,Watson,iallen@example.com,268-350-7105,Individual,Retail,2020-11-21,Active,New Zealand,Port Steven,14815,80361.44,63990.87,100
+CUST00706,Lee,Smith,edwardsronald@example.net,2539709230,Pacheco PLC,Retail,2024-12-30,Active,Equatorial Guinea,New Audreyport,74133,13354.45,55518.67,100
+CUST00707,Sara,Madden,holly32@example.net,376.898.9365x29447,"Davis, Weber and Le",Manufacturing,2022-08-08,Active,Sri Lanka,Lisaland,28447,78277.9,102550.47,100
+CUST00708,Alyssa,Sullivan,johnsonmartin@example.org,(689)563-2174x357,Savage-Hernandez,Education,2023-03-16,Active,Mayotte,Williamschester,59195,8549.51,180780.13,100
+CUST00709,Sean,Hill,briannarobinson@example.net,848-483-8425x364,"Williams, Cook and Griffin",Manufacturing,2021-04-22,Active,India,Shanemouth,46695,82917.66,172219.68,100
+CUST00710,Carol,Preston,diazrandy@example.org,001-220-990-8551,"Graves, Cross and Wade",Technology,2021-09-23,Active,Zambia,North Stevenhaven,51343,13053.28,68083.02,100
+CUST00711,Derek,Kim,burkegloria@example.org,347-460-2206x95354,Orozco Ltd,Retail,2023-07-20,Prospect,Slovenia,Monicaton,1887,93494.28,228957.74,100
+CUST00712,Bradley,Davenport,michellemalone@example.net,6159153259,"Zamora, Morgan and Kim",Retail,2021-09-24,Active,Serbia,Padillaberg,61278,65063.11,15559.49,100
+CUST00713,Natalie,Patterson,galvanjeanette@example.net,+1-350-231-0064x93403,Bailey-Pace,Technology,2025-03-10,Churned,New Zealand,Calebside,39808,68818.86,141584.92,100
+CUST00714,Tamara,Hudson,mosesveronica@example.com,+1-792-885-5359x520,Johnson Group,Finance,2025-10-17,Active,American Samoa,South Ashleyside,8206,6667.31,5949.18,100
+CUST00715,Stephen,Blake,paynejennifer@example.com,703-578-4233x944,Smith Group,Retail,2022-03-21,Active,Grenada,Alanburgh,83454,87624.25,33663.4,100
+CUST00716,Kristina,Parker,maria17@example.org,(254)426-2417x8429,"Valentine, Park and Hernandez",Real Estate,2021-09-09,Active,Bangladesh,Lake Kristinshire,5722,20243.47,206602.72,100
+CUST00717,Jeffrey,Taylor,ccombs@example.com,408.386.8430,Cruz Group,Finance,2020-12-08,Churned,Finland,Susanmouth,44289,93250.18,192345.48,100
+CUST00718,Laura,Dyer,kmorris@example.org,529-596-4260,Lambert-Khan,Healthcare,2022-01-31,Active,Kuwait,Michaelburgh,10690,18399.39,224895.07,100
+CUST00719,Jessica,Jackson,steven70@example.net,+1-520-871-1523x802,"Bernard, Garcia and Pope",Manufacturing,2023-11-18,Active,United States of America,New Ashleyfort,95238,20839.24,245040.12,100
+CUST00720,Ashley,Ford,parksariana@example.com,318-763-8558,Individual,Retail,2024-11-18,Active,Chad,South Angelaton,93408,86757.23,150786.45,100
+CUST00721,Wendy,Taylor,christensenkendra@example.org,689.731.8692x8972,Cline-Sandoval,Technology,2024-12-08,Active,Central African Republic,North Gregoryborough,81115,39423.63,27335.77,100
+CUST00722,Barbara,Page,amanda32@example.net,(404)314-4743,Fisher LLC,Finance,2020-12-19,Active,Peru,Lake Courtney,2210,65259.56,200671.12,100
+CUST00723,Matthew,Williams,barryclark@example.org,523-222-7752x135,Gordon Group,Finance,2023-01-14,Active,Indonesia,North Evelyn,8029,97854.58,87805.52,100
+CUST00724,Tiffany,Jones,jennifer93@example.com,475.369.1983x210,Fleming-Hess,Manufacturing,2023-06-03,Churned,Honduras,Port Shirleyshire,98683,35750.34,221260.74,100
+CUST00725,Walter,Richardson,davidglover@example.com,384.519.6622,Barnes Inc,Manufacturing,2025-08-15,Active,Turks and Caicos Islands,Tanyachester,52045,40691.5,204983.63,100
+CUST00726,Diana,Alexander,cfinley@example.com,262.619.8655,"Mitchell, Hines and Scott",Finance,2024-07-20,Active,India,Lake Kevin,25216,60964.09,92473.08,100
+CUST00727,Derrick,Poole,ashleycooper@example.com,+1-696-427-3226x2611,Robinson-Jenkins,Finance,2023-10-21,Active,Wallis and Futuna,Josephberg,13793,83714.67,51660.25,100
+CUST00728,Tammy,Hays,fergusontrevor@example.net,+1-591-796-2341x99643,Clay Ltd,Education,2024-10-20,Inactive,Colombia,Elizabethstad,70182,72694.36,18607.77,100
+CUST00729,Peter,Norris,jeffreygreen@example.org,7316158760,Boyer-Osborne,Real Estate,2023-03-02,Active,Luxembourg,Laurafurt,77417,73219.92,100836.43,100
+CUST00730,Ryan,Bullock,jennifer53@example.com,865.397.4669,Individual,Manufacturing,2021-12-15,Inactive,Belgium,West Justin,3401,93927.93,199636.74,100
+CUST00732,Eric,Perry,pwhite@example.org,242.635.9142x614,"Stephens, Gonzalez and Sparks",Retail,2021-11-14,Prospect,Gabon,Oliviaborough,94662,44799.34,44300.41,100
+CUST00733,Juan,Moore,chavezrobert@example.net,001-373-710-0817x85221,"Dunn, Davis and Cantu",Healthcare,2023-12-20,Active,Suriname,Jocelynburgh,57248,42597.63,73794.12,100
+CUST00734,Evelyn,Russell,rgreen@example.net,+1-970-917-3208x65237,Ray Group,Technology,2022-07-16,Active,Lao People's Democratic Republic,North Joshuaton,85134,55441.2,8260.46,100
+CUST00735,Gregory,Anderson,buckleycrystal@example.com,(278)210-5580,Webb Ltd,Consulting,2023-07-06,Active,Colombia,Stevenborough,16218,38491.89,134980.18,100
+CUST00736,James,Dean,tjohnson@example.org,001-513-368-1720,Individual,Manufacturing,2023-11-13,Inactive,Russian Federation,New Kimberly,23571,84658.74,127877.0,100
+CUST00737,Grant,Mitchell,burkejacob@example.net,+1-973-552-5953x3222,"Gilbert, English and Morrison",Healthcare,2024-11-28,Prospect,Portugal,Port Michael,17435,28471.34,105613.11,100
+CUST00738,Catherine,French,rodneymiller@example.com,4768108708,Individual,Finance,2021-11-28,Active,Serbia,Port Melissa,50456,19692.37,136318.73,100
+CUST00739,Jose,Thomas,garciatravis@example.org,(615)883-8821x7648,Gonzalez-Ramos,Education,2022-09-22,Prospect,Portugal,East Stephanie,93833,75507.49,77382.54,100
+CUST00740,Rachel,Allen,walterskaren@example.com,425-789-2225x606,Watson Inc,Education,2024-12-14,Active,Tonga,North Melissa,15540,18985.76,141651.36,100
+CUST00742,Carlos,Miller,gguerrero@example.com,+1-663-397-5615x47055,Zuniga Ltd,Manufacturing,2023-02-27,Prospect,Barbados,New Katiemouth,43747,40909.82,124143.82,100
+CUST00743,Linda,Brown,knelson@example.net,996-793-9578,Individual,Finance,2020-11-19,Inactive,Sudan,North Jon,57464,31541.61,35339.86,100
+CUST00744,Thomas,Jones,elizabethjones@example.net,912.912.4139x3696,Johnson-Friedman,Real Estate,2024-07-04,Active,Liechtenstein,Hallburgh,17783,17459.65,37273.19,100
+CUST00745,Kayla,Murphy,rpearson@example.org,659.588.9786x533,Morrison Ltd,Finance,2022-06-26,Active,Antarctica (the territory South of 60 deg S),Hunterville,19471,57828.62,187212.13,100
+CUST00746,Steven,Torres,moorebrenda@example.com,9572644974,"Williams, Taylor and Donaldson",Retail,2025-07-07,Active,Papua New Guinea,Crawfordport,75526,48772.38,75458.86,100
+CUST00747,Paul,Nelson,twatkins@example.org,(536)956-0450x06355,Johnson Ltd,Retail,2024-07-05,Active,Nicaragua,South Scott,14907,62606.55,175491.92,100
+CUST00748,Kevin,Archer,derrick63@example.com,305.497.0255,"Martin, Gutierrez and Clark",Consulting,2023-07-21,Active,Nicaragua,Sabrinaside,75201,11483.53,16558.57,100
+CUST00749,Joshua,Hayes,cheryl54@example.com,+1-863-545-4434x41491,"Sanchez, Thornton and Hodge",Real Estate,2022-10-22,Active,Morocco,Natalieview,2752,64775.61,33676.72,100
+CUST00750,Michelle,Gill,dustinwilliams@example.com,362.297.3988x94132,"Griffin, Brown and Thompson",Healthcare,2024-12-14,Prospect,Greece,Rachelhaven,46080,92616.34,25230.85,100
+CUST00751,Cheryl,Knight,justinmckinney@example.com,(857)692-2030x044,Hickman-Hernandez,Healthcare,2021-02-11,Active,Cambodia,Danielville,27244,86159.79,239717.02,100
+CUST00752,Jaime,Dominguez,zcook@example.com,596.335.9570x86199,Mccarthy-Tran,Finance,2024-04-03,Active,Iceland,North Charles,71547,25917.11,27982.95,100
+CUST00753,Andrew,Hall,brandon34@example.org,662.420.3347,Russell-Douglas,Manufacturing,2024-09-18,Active,Rwanda,Gordonfurt,71315,15459.04,13653.74,100
+CUST00754,Brian,Perez,johnsonlacey@example.net,629-546-9021x77417,Turner LLC,Education,2024-01-01,Active,Yemen,East Fernandoside,80389,17888.58,239974.84,100
+CUST00755,Jerry,Robinson,robert52@example.com,001-752-833-2829x30202,"Frey, Lewis and Rich",Consulting,2023-01-15,Prospect,Ireland,Alexanderville,88362,33188.03,20494.54,100
+CUST00756,Renee,Navarro,xlogan@example.org,762.579.9553x024,Miller and Sons,Manufacturing,2025-08-11,Active,Sierra Leone,Lisaburgh,31301,31687.26,157117.72,100
+CUST00757,Kelly,Ibarra,robinsonjennifer@example.org,9284471901,Stanley and Sons,Technology,2021-05-18,Inactive,Kazakhstan,Hendricksview,87081,48025.42,104000.92,100
+CUST00758,Cristina,Morgan,gblair@example.com,+1-575-946-1992x4065,Kramer Group,Finance,2021-06-05,Active,Cocos (Keeling) Islands,West Carol,77169,13694.95,185886.03,100
+CUST00759,Christopher,Williams,paul84@example.net,482-337-3379x121,Individual,Education,2025-05-25,Active,Kuwait,East Heidiside,55017,33441.5,45354.17,100
+CUST00760,Nina,Duran,caldwellpatricia@example.org,607.740.3925x199,George Ltd,Consulting,2025-01-30,Active,Bosnia and Herzegovina,East Douglas,65018,45103.22,204449.58,100
+CUST00762,Linda,Smith,mhorn@example.org,001-908-733-4447x0488,Nelson Inc,Consulting,2024-01-24,Active,Nicaragua,Cannonstad,9855,66185.5,31713.72,100
+CUST00763,Rhonda,Bradley,jake77@example.com,+1-926-963-2956x342,Flores-Jackson,Healthcare,2021-01-11,Active,Italy,South Michaelland,19081,77905.99,42629.79,100
+CUST00764,Richard,Graham,anthonywood@example.net,(229)441-1563,"Stewart, Todd and Haynes",Consulting,2024-10-27,Active,Paraguay,Lake Ricky,82083,7699.33,107007.57,100
+CUST00765,Melissa,Walker,elizabeth20@example.com,(515)249-8085x1331,Nelson PLC,Consulting,2022-03-20,Active,Bahrain,East Melissaville,23162,19040.03,128546.09,100
+CUST00766,Daniel,Murphy,watsonkenneth@example.net,858-626-8687,Garcia PLC,Finance,2025-08-12,Active,Mauritania,South Kyleport,98815,75074.11,193426.95,100
+CUST00767,David,Graham,marynunez@example.org,(829)687-7873x5856,Curry-Hampton,Manufacturing,2021-12-24,Active,Cuba,Donnaville,80522,23277.31,97031.74,100
+CUST00768,Todd,Dixon,jennifergraham@example.org,(413)620-4104,"Robinson, Kaufman and Campbell",Real Estate,2025-09-18,Active,Sierra Leone,North Thomasmouth,20610,81044.62,160593.15,100
+CUST00769,Gary,Smith,mchapman@example.net,898-812-8318x003,Smith-Watts,Healthcare,2020-12-04,Active,Guernsey,Lake Evan,44627,47657.41,232953.45,100
+CUST00770,Christina,Keller,amylopez@example.org,2507524383,"Norris, Buckley and Kirby",Finance,2025-09-07,Active,Seychelles,North Shannonside,91924,24281.26,57520.1,100
+CUST00771,Matthew,Wilson,dmartin@example.com,532.983.8963,Mccullough-Miller,Technology,2025-06-29,Active,United States Minor Outlying Islands,Thompsonmouth,14231,50467.34,248857.58,100
+CUST00772,Michael,Lopez,ryantorres@example.org,4133282339,"Fernandez, Romero and Arellano",Education,2021-06-02,Active,Marshall Islands,Nguyentown,53724,81383.02,24322.53,100
+CUST00773,Catherine,Huber,gsnyder@example.net,6655920881,Howell Group,Real Estate,2021-11-15,Prospect,Kuwait,West Tarachester,76464,65878.54,19789.83,100
+CUST00775,Ryan,Fields,ngallagher@example.com,001-412-757-3498,Walker-Nelson,Technology,2024-08-29,Active,Saint Pierre and Miquelon,Oliviashire,80170,46250.07,100467.26,100
+CUST00776,Angie,Jennings,wallacecourtney@example.org,001-296-969-4179x96708,Parks-Jimenez,Finance,2025-09-26,Inactive,Finland,Hillhaven,25868,20259.98,36718.15,100
+CUST00777,Garrett,Bowman,daniel73@example.com,285.636.9881x649,Stewart-Sparks,Technology,2024-03-27,Prospect,Turkey,West Tammieville,4616,17677.78,183743.72,100
+CUST00778,Ashley,Lee,raymondwoodward@example.org,(364)589-0082x4845,Hawkins PLC,Real Estate,2021-03-25,Active,Greenland,Torresside,72730,61892.05,48400.64,100
+CUST00779,Cristian,Oneal,christinedoyle@example.com,001-518-256-3027x5000,"Cooper, Myers and Shelton",Finance,2023-11-28,Active,Oman,North Rhonda,47350,85360.12,220091.42,100
+CUST00780,Anthony,Welch,jcarter@example.com,001-993-478-4679x08701,Humphrey-Lara,Real Estate,2022-08-13,Prospect,Japan,Pamelaville,6740,78389.31,157372.57,100
+CUST00781,Nicholas,Cobb,josephphillips@example.com,(899)706-7456,Turner Inc,Education,2021-12-14,Active,Brazil,Reneechester,63112,78741.52,48840.48,100
+CUST00782,Paul,Weaver,lesliecoleman@example.org,(921)290-5334,Porter-Castillo,Finance,2023-08-26,Churned,Holy See (Vatican City State),New Samuel,22877,84569.36,241840.47,100
+CUST00783,Brian,Figueroa,charleslisa@example.net,550.371.2455,Miles PLC,Healthcare,2024-03-27,Active,Brunei Darussalam,North Sarah,9412,46048.9,235888.61,100
+CUST00784,Breanna,Torres,xyoung@example.net,(777)726-4883,"Leonard, Spencer and Jackson",Manufacturing,2023-10-29,Active,Burundi,Craigville,66345,72456.91,180695.34,100
+CUST00785,Jerry,Diaz,tracy91@example.com,305-608-0549,Gibson-Adams,Real Estate,2022-09-16,Prospect,Guinea-Bissau,West Samuel,69828,36143.19,140780.07,100
+CUST00786,Anthony,Lee,daniel71@example.com,001-249-773-4493,Freeman PLC,Real Estate,2025-05-22,Active,Cuba,Millerland,90728,43226.19,85519.8,100
+CUST00787,James,Mitchell,johnnewman@example.net,(360)787-8828,Castillo Group,Healthcare,2025-08-07,Active,Jordan,West Gabrielle,41586,84507.51,142750.85,100
+CUST00789,Brian,Matthews,yramos@example.org,001-669-814-3362,"Leon, Green and Escobar",Consulting,2025-11-12,Active,Somalia,Lake Benjaminton,70266,80528.03,233535.7,100
+CUST00790,Joshua,Pace,timothy90@example.net,652.611.8968,Santos Group,Retail,2025-04-11,Active,French Southern Territories,Aguilarmouth,22874,48407.27,75691.51,100
+CUST00791,Crystal,Jones,madison75@example.net,001-995-982-8190x221,"Ryan, Guerrero and Bates",Real Estate,2022-01-19,Active,French Southern Territories,Lake Charlene,59726,52844.85,18563.26,100
+CUST00792,Matthew,Hamilton,murraysara@example.net,344.451.4367x28681,"Robinson, Johnson and Rice",Finance,2025-06-11,Active,Brazil,New Johnfort,71118,72024.37,160658.74,100
+CUST00793,Sandy,Richards,hillsabrina@example.net,2097921779,Hernandez-Hensley,Technology,2022-10-05,Active,Swaziland,Christophermouth,98085,18665.15,146876.39,100
+CUST00794,David,Berry,webstersteven@example.net,5533260119,Wright PLC,Finance,2024-11-30,Active,Gambia,Lake Michelle,46318,66367.87,165736.73,100
+CUST00795,Steven,Morales,sanchezronald@example.net,7852818104,Evans Ltd,Consulting,2023-10-20,Active,Venezuela,Harrisfurt,18832,61650.85,172492.01,100
+CUST00796,Elizabeth,Miller,smiller@example.com,896.393.3539x00585,Chen-Carter,Retail,2023-09-22,Inactive,Tokelau,Hooverbury,77149,19832.1,108403.76,100
+CUST00797,Todd,Bryant,wcarroll@example.com,516-943-6902,Individual,Technology,2022-03-25,Active,Mayotte,Barajasfurt,54222,54596.75,173364.21,100
+CUST00798,Nathaniel,Martinez,cooperjohn@example.org,716.644.1610x19753,Clayton-Williams,Real Estate,2022-06-27,Prospect,Paraguay,East Tracyborough,1585,89886.0,135219.31,100
+CUST00799,Robert,Salinas,douglas63@example.com,(581)744-4718,House PLC,Finance,2024-06-09,Active,Lithuania,Greentown,75168,66992.42,244797.67,100
+CUST00800,Darlene,Coleman,glenherrera@example.com,+1-987-345-5135x872,Adams-Gonzalez,Manufacturing,2025-08-01,Active,Monaco,Port Danielfurt,36020,52787.39,176927.23,100
+CUST00801,Clinton,Love,harrisstacey@example.net,881.687.3877x58333,Cole-Calderon,Education,2020-12-26,Active,Nigeria,West Jameschester,3540,33302.25,238303.93,100
+CUST00802,Carl,Brown,amyfoster@example.com,920-441-2319x057,Adams LLC,Healthcare,2025-02-02,Active,Portugal,Coryborough,21414,37361.4,167489.06,100
+CUST00803,Angela,Hernandez,nathan38@example.net,609-979-4122,Matthews Ltd,Education,2024-03-12,Active,Equatorial Guinea,Harrisburgh,49416,6457.23,116933.95,100
+CUST00804,Ryan,Watts,braunmegan@example.org,(240)243-2611,Torres PLC,Healthcare,2022-09-17,Churned,Australia,Smithside,52845,46010.74,218471.8,100
+CUST00805,Brandy,Smith,kbenson@example.org,(300)795-3662,Ortiz PLC,Healthcare,2024-11-01,Prospect,Lebanon,Anthonyville,65372,17485.26,148013.95,100
+CUST00806,Amber,James,derrickmoses@example.net,9074397130,Davis and Sons,Consulting,2021-03-26,Prospect,Samoa,Wilkersonfurt,65462,81419.21,63878.22,100
+CUST00807,Mandy,Malone,jacobjohnson@example.com,646-517-1928x17074,Brown-Good,Healthcare,2023-05-17,Active,Togo,East Michael,12670,52514.99,236250.31,100
+CUST00808,Jared,White,vsmith@example.org,994.912.0944,Bennett Inc,Real Estate,2023-11-20,Prospect,Germany,East Sandrafort,54106,86333.76,69563.01,100
+CUST00809,Daniel,Contreras,pearsoncarrie@example.com,001-480-324-5598x5160,Individual,Manufacturing,2023-08-08,Active,Zimbabwe,East Lindaside,53533,84908.07,148266.32,100
+CUST00810,Jerry,Nicholson,jessica86@example.com,686.686.2376x0088,Green-Dixon,Retail,2025-08-16,Active,Benin,New Antonioport,81727,23130.63,122945.52,100
+CUST00811,Eric,Walker,christopherturner@example.org,(898)636-9235x3484,Blackburn-Williams,Consulting,2025-05-15,Prospect,Isle of Man,Joshuaburgh,19904,28314.04,184456.85,100
+CUST00812,Shawn,Wheeler,jacksonwhitney@example.org,001-872-505-5033x0000,Manning-Mcknight,Consulting,2020-12-03,Inactive,Afghanistan,North Johnnyfurt,848,78275.53,225210.54,100
+CUST00813,Matthew,Daniels,rileymelissa@example.org,(292)832-7379x8979,Weaver Ltd,Real Estate,2021-07-31,Active,Western Sahara,Castilloview,51423,59337.04,104552.91,100
+CUST00814,Lucas,Bates,billyjohnson@example.net,001-984-333-6113,Mills Inc,Consulting,2025-08-09,Inactive,Oman,Heathermouth,66200,22484.14,241126.8,100
+CUST00815,Nicholas,Andrews,katherinemccarty@example.com,(503)640-1535,Jenkins-Griffin,Education,2023-01-04,Active,Finland,Michellechester,58384,43100.49,42296.1,100
+CUST00816,Susan,Myers,jenniferdavis@example.net,(540)928-1822,"Nielsen, Roberts and Smith",Technology,2021-03-02,Inactive,Marshall Islands,Vincentland,65628,35656.61,183473.13,100
+CUST00817,Ana,Parks,haley27@example.org,(436)342-3570x041,"Clements, Arnold and Rivera",Finance,2021-06-21,Inactive,Niue,Port Crystal,43409,79075.62,30403.01,100
+CUST00818,John,Thomas,anne46@example.org,8072923046,Miller PLC,Real Estate,2021-08-14,Inactive,Antarctica (the territory South of 60 deg S),Lake Natashaburgh,26781,21280.32,204183.18,100
+CUST00819,Nancy,Rios,ashleybranch@example.net,(515)612-0485x07665,Reyes-Williams,Healthcare,2022-02-09,Active,Kazakhstan,Huertaport,50677,77690.77,197494.65,100
+CUST00820,Amanda,Martin,rodriguezchristopher@example.org,7578347243,Henry Group,Technology,2023-08-02,Inactive,Saudi Arabia,Lake Erinmouth,88080,64907.09,242832.15,100
+CUST00821,Erik,Brown,philliphatfield@example.net,(966)656-2241x9768,"Carter, Mcdonald and Miller",Retail,2022-08-25,Active,Guyana,North Robertville,67381,26926.37,135804.28,100
+CUST00822,Krystal,Reynolds,vincent74@example.org,(835)443-4046,Hernandez LLC,Real Estate,2023-01-12,Active,Netherlands,Frankview,75845,76645.66,73797.76,100
+CUST00823,Roy,Parker,andreross@example.net,441-911-9738x818,Smith Ltd,Technology,2023-10-02,Active,Philippines,Vincenthaven,23932,54343.37,163373.21,100
+CUST00824,Larry,Douglas,ricejoshua@example.com,+1-206-464-0511,Martin LLC,Technology,2023-04-03,Active,Belize,East Michelle,16028,80471.38,235757.97,100
+CUST00825,Rita,Williams,nwilliams@example.net,560.337.2186x00320,"Griffin, Clayton and Dean",Education,2021-08-22,Active,Sri Lanka,Antoniotown,28007,48123.97,104605.86,100
+CUST00826,Karen,Williams,samantha71@example.org,871-497-8601,Sutton-Jensen,Healthcare,2025-03-13,Active,Eritrea,New Deborahmouth,69167,29204.93,106657.5,100
+CUST00827,Julie,Ruiz,michelle01@example.org,975.435.8210,"Rice, Camacho and Wallace",Education,2024-11-10,Active,Netherlands Antilles,Lake Jeremyville,54961,84604.52,50450.9,100
+CUST00828,Tracy,Martinez,simmonsangela@example.net,697-922-3996,Individual,Education,2022-07-26,Inactive,Libyan Arab Jamahiriya,Maryton,59143,50751.33,143240.07,100
+CUST00829,Geoffrey,Scott,gcastro@example.org,(248)208-5578,Individual,Retail,2023-05-17,Prospect,Congo,East Nancy,24909,37246.37,60517.15,100
+CUST00830,Michael,Kim,taramartinez@example.net,9692685746,Owen-Fleming,Education,2021-11-20,Active,Ecuador,Heidiberg,12224,5416.01,58946.09,100
+CUST00831,Jacqueline,Neal,brian16@example.com,(261)607-0335,Campbell and Sons,Healthcare,2025-06-17,Active,Tonga,New Derrick,71519,79986.37,204820.98,100
+CUST00832,Paul,Carter,wesley30@example.org,816-991-0530x2151,"Diaz, Aguirre and Pierce",Consulting,2022-12-19,Active,Djibouti,Jesseside,12391,6056.33,156696.63,100
+CUST00834,Melissa,Fowler,vwright@example.com,001-912-381-7751x2395,Cox-Moore,Consulting,2024-10-22,Active,Central African Republic,Lake Patrick,20621,10359.91,56381.39,100
+CUST00835,Denise,Schmidt,kristin65@example.com,(977)320-5171x07308,Cruz-Baker,Education,2022-11-02,Prospect,Liberia,East Connormouth,40726,71168.77,235572.2,100
+CUST00837,Jamie,Mendoza,martintownsend@example.com,+1-486-227-2884x07664,Delgado-Bennett,Technology,2021-06-16,Inactive,Tokelau,West Jared,72392,82775.51,181065.54,100
+CUST00838,Kimberly,Waters,salvarez@example.org,(692)838-6879x060,"Shelton, Thompson and Benson",Technology,2023-02-02,Prospect,Albania,Kristinahaven,79666,72911.66,107504.57,100
+CUST00839,Caitlin,Ford,thomaslane@example.net,759-876-4053,Brown-Wells,Manufacturing,2023-10-07,Active,Guatemala,Erikland,77400,95493.51,6830.75,100
+CUST00840,Timothy,Rodriguez,allenkimberly@example.com,(227)436-2732,Acevedo and Sons,Retail,2021-07-09,Active,Syrian Arab Republic,Greerfort,56328,8605.73,243769.15,100
+CUST00841,Mary,Moses,novakdaniel@example.org,8425985144,Brooks Inc,Education,2020-12-12,Active,Cote d'Ivoire,East Anthony,24117,91031.46,107547.84,100
+CUST00842,Miranda,Hayes,kcooley@example.net,8142264710,Individual,Finance,2021-01-17,Active,Uruguay,Port Whitney,52937,11224.68,200502.89,100
+CUST00843,Scott,Werner,seanosborne@example.com,+1-500-349-3326x72446,Moore-Ramirez,Real Estate,2025-08-08,Active,Albania,New Antonio,52628,78743.7,185687.65,100
+CUST00844,Lynn,Walker,jordan25@example.net,001-498-351-9393x2727,Jacobson Inc,Retail,2021-04-15,Churned,French Southern Territories,Brownchester,94679,23339.56,128837.45,100
+CUST00845,William,Payne,pchavez@example.com,(672)784-5397,Chavez Inc,Finance,2023-06-12,Active,Suriname,South Kaitlinstad,99268,6506.55,203780.7,100
+CUST00846,Nicole,Allen,bmathis@example.org,4803192902,Frank-Blackburn,Manufacturing,2021-02-27,Prospect,Fiji,Amyton,77149,31356.37,179045.29,100
+CUST00847,Daniel,Dyer,glennmoore@example.org,432.702.3510,"Trujillo, Cooper and Mcpherson",Manufacturing,2022-10-21,Prospect,Guadeloupe,Markton,30128,82719.36,117835.9,100
+CUST00848,Zoe,Hall,jcarpenter@example.net,439-233-3243x6296,"Johnson, Elliott and Yang",Real Estate,2021-12-15,Active,Switzerland,Karenland,21694,22310.06,219207.49,100
+CUST00849,Ernest,Escobar,wallacemathew@example.net,(359)999-2012x3763,Parker-Watson,Finance,2024-02-23,Inactive,Cocos (Keeling) Islands,Danielleshire,27128,49395.36,127963.14,100
+CUST00850,Joshua,Flores,ypeterson@example.org,001-722-567-1317,"Morales, Raymond and Wyatt",Retail,2025-03-17,Inactive,Norfolk Island,Kingville,19095,55508.64,172544.73,100
+CUST00851,Michelle,Gomez,zamoraronald@example.com,001-430-309-9284x52403,Gomez and Sons,Retail,2023-08-02,Inactive,Bhutan,Jasonberg,13656,64917.79,68635.12,100
+CUST00852,Isabella,Fernandez,evanselizabeth@example.org,377.597.2479x25422,"Cardenas, Fuller and Leonard",Consulting,2021-10-24,Prospect,Nauru,Lake Sara,1474,96849.64,8588.87,100
+CUST00853,Amy,Roberts,kelsey77@example.org,(776)293-3329x98651,Peterson Ltd,Retail,2024-07-26,Active,Falkland Islands (Malvinas),New Matthewhaven,47592,9735.25,137438.44,100
+CUST00855,George,Jenkins,kjackson@example.org,(650)918-2562,Individual,Manufacturing,2023-01-09,Active,Turkmenistan,Lake Alexander,22721,14441.87,174204.62,100
+CUST00856,Aaron,Sellers,johnhill@example.com,001-492-990-0966,Taylor Group,Finance,2023-10-18,Active,Sweden,New Michaelborough,24763,32122.47,145527.72,100
+CUST00857,Steven,Miller,woodsjustin@example.org,7395101933,"Harvey, Taylor and Evans",Finance,2022-10-09,Active,Hong Kong,Lake Brandontown,69821,63781.34,149342.48,100
+CUST00858,Alexis,Nguyen,stevenhopkins@example.com,(746)216-0762x6438,Individual,Real Estate,2024-10-26,Active,China,West Rodney,58787,78898.73,177873.27,100
+CUST00859,Cory,Bailey,ohopkins@example.net,333-861-0944,Taylor-Gonzalez,Manufacturing,2023-04-30,Active,Brazil,South Guy,62087,16552.32,167363.58,100
+CUST00860,Andrew,Miller,emills@example.com,001-706-734-9429x04617,Hunt Group,Healthcare,2025-02-01,Active,Niger,East Kevin,24454,98009.26,129463.23,100
+CUST00861,Gabriel,Sawyer,khanjustin@example.org,544.841.7234x565,"Scott, Hudson and Bright",Technology,2025-06-10,Active,Heard Island and McDonald Islands,South Megan,18433,70090.35,11728.2,100
+CUST00862,Greg,Myers,chansen@example.com,001-572-738-6410x095,"Blackwell, Olson and Acevedo",Real Estate,2023-04-02,Active,Dominica,Kimberlytown,4761,48332.12,248184.66,100
+CUST00863,Karen,Bridges,thomasjones@example.net,(904)276-1437x88443,Luna-Miller,Real Estate,2023-11-14,Active,Turkey,Scottchester,61758,5436.06,184867.07,100
+CUST00864,Thomas,Dominguez,erinhughes@example.org,(481)954-1858x9900,Individual,Education,2025-10-15,Active,Tajikistan,North Kimberlyport,44347,47811.94,215698.53,100
+CUST00865,Deanna,Wade,terrydebra@example.net,(604)835-6605x0337,"Hicks, Lewis and Sanders",Real Estate,2021-01-26,Inactive,Svalbard & Jan Mayen Islands,Ruizville,72327,93434.84,17706.52,100
+CUST00866,Paul,Walton,isaacwhite@example.com,794.219.0878x8653,Individual,Retail,2025-10-02,Active,Israel,West Erin,22673,28477.33,164988.71,100
+CUST00867,Jacob,Brown,barcher@example.net,850-949-2217x04861,Russell and Sons,Retail,2021-06-22,Active,Iran,New Sarah,89127,72262.17,229361.7,100
+CUST00868,Kayla,Barton,wellssherry@example.net,001-328-491-9827,Park-Church,Real Estate,2022-11-13,Prospect,Kyrgyz Republic,South Joantown,70479,26477.17,177670.84,100
+CUST00869,Kevin,Mayo,tshort@example.net,526-794-2039x831,Individual,Consulting,2021-01-16,Prospect,Bouvet Island (Bouvetoya),Michaelshire,80519,63036.75,81501.59,100
+CUST00870,Julia,Ramirez,ycole@example.net,(619)458-7305,Hall-Gaines,Consulting,2022-12-20,Active,Sudan,Lake Dwayneland,61568,72610.29,78814.48,100
+CUST00871,Mark,Gonzalez,perrywayne@example.org,(464)331-5890x1649,Individual,Consulting,2024-09-12,Active,Singapore,North Thomasberg,54537,90645.44,96842.36,100
+CUST00872,Stacey,Guerrero,brad03@example.org,480.681.7262x82968,Kirby-Nguyen,Finance,2021-01-16,Active,Kuwait,New William,76451,76033.08,71163.18,100
+CUST00873,Antonio,Anderson,stephanie27@example.net,411-968-0691x961,Myers-Smith,Retail,2021-01-09,Active,Dominican Republic,South Brianburgh,55718,29295.44,64523.95,100
+CUST00874,Douglas,Martin,emilykhan@example.com,435-296-2458x701,"Francis, Cochran and Arias",Healthcare,2024-01-23,Active,Cuba,Carlsonshire,12300,67466.72,39364.99,100
+CUST00875,Aaron,Hull,summerellis@example.org,8289497603,Individual,Education,2023-05-19,Active,Ecuador,Floresport,6009,48465.14,64226.02,100
+CUST00876,Sheila,Ross,michael64@example.net,001-718-975-4036x48821,Wright-Wood,Finance,2022-03-06,Active,Congo,East Ronnie,50460,77447.23,204538.69,100
+CUST00877,Anne,Anderson,mroman@example.net,664.491.2594x97220,"Warren, Lopez and Ali",Manufacturing,2024-02-23,Active,Israel,Jonesmouth,75106,98638.62,178534.48,100
+CUST00879,Anthony,Prince,nathannorman@example.org,513-548-2084x9315,"Miller, Ritter and Powell",Consulting,2023-05-06,Active,French Southern Territories,Lake Tiffanymouth,52785,24590.5,164610.56,100
+CUST00880,Theodore,Johnson,maryramsey@example.org,930-749-1341x0389,Santana PLC,Manufacturing,2025-06-23,Churned,Jordan,Marissafurt,39445,15593.72,233352.77,100
+CUST00881,Victoria,Patterson,juliaestrada@example.net,(540)759-2082,Johnson Group,Technology,2021-10-01,Active,Nigeria,Angelicafurt,16898,39854.4,129010.5,100
+CUST00882,Ashley,Spence,banksmeredith@example.com,+1-820-817-5307,Mayer Group,Consulting,2022-03-08,Active,Saudi Arabia,Melissatown,41083,51337.55,4826.39,100
+CUST00883,Tyler,Day,lauraparker@example.com,825-331-3795,Williams Group,Manufacturing,2021-07-03,Inactive,Luxembourg,Bryanchester,11794,35124.45,53998.82,100
+CUST00884,Jessica,Patrick,tammythomas@example.com,+1-599-619-3873x370,Individual,Real Estate,2023-07-10,Active,Falkland Islands (Malvinas),Mitchelltown,36012,12821.05,69252.96,100
+CUST00885,Samantha,Grant,creynolds@example.net,+1-762-335-1076,"Jones, Ruiz and Johnson",Education,2023-12-03,Active,Benin,Nealburgh,71045,80440.89,136430.75,100
+CUST00886,Christine,Caldwell,christian56@example.org,309-718-5805x581,Green-Higgins,Education,2022-12-31,Inactive,Netherlands,South Brandonfort,62471,11318.99,163515.33,100
+CUST00887,Erin,Chapman,williamsalex@example.org,4454418403,Brock Inc,Finance,2024-03-25,Prospect,Seychelles,Port Shelby,96365,74136.95,215364.53,100
+CUST00888,Christopher,Valenzuela,allennathan@example.net,+1-864-707-8802,Franklin LLC,Education,2023-04-14,Active,Puerto Rico,Fletcherborough,27203,10671.17,1757.13,100
+CUST00889,Cassie,Webb,matthewbutler@example.org,2398744088,Williams-Cortez,Manufacturing,2021-03-30,Active,Nepal,North Tiffany,94301,21611.5,103816.14,100
+CUST00891,Jessica,Benjamin,dominiquerodriguez@example.net,(904)672-2053x9707,Dawson-Phillips,Retail,2021-05-13,Active,Tonga,Lake Paula,10977,66447.71,206570.53,100
+CUST00892,Nicholas,Smith,schristensen@example.com,001-819-495-3946x7662,Murphy PLC,Retail,2022-11-09,Active,American Samoa,Lake Patrick,97476,67938.69,49869.9,100
+CUST00893,Nathan,Anderson,allen57@example.net,803.868.6050x630,Hamilton Inc,Healthcare,2025-05-25,Prospect,Tuvalu,Lake Cynthiaview,1551,25134.97,77605.37,100
+CUST00894,Sherri,Sherman,smithjavier@example.org,001-212-603-0252,Moore-Gonzalez,Retail,2025-09-19,Active,Lao People's Democratic Republic,Jesseville,75798,44073.56,4644.85,100
+CUST00895,Cassidy,Steele,tanyawilliams@example.net,001-486-202-7574x544,Mitchell-Hawkins,Retail,2023-09-07,Active,Czech Republic,North Angelaside,16331,70856.37,172320.18,100
+CUST00896,Brian,Lyons,wbailey@example.net,744.456.6229,Snyder Group,Manufacturing,2024-02-11,Inactive,American Samoa,Port Ricky,55551,79767.22,196409.56,100
+CUST00897,Nicholas,Gonzalez,kylehenderson@example.com,7473266023,Gordon-Johnson,Education,2020-12-01,Active,Bangladesh,Hallland,55965,20402.63,158389.01,100
+CUST00898,Charles,Sanchez,ulamb@example.com,6586790522,Individual,Retail,2023-08-29,Active,Gambia,Bradleyton,93516,53212.57,231319.49,100
+CUST00899,Jason,Rivera,uschmitt@example.net,(831)857-9057x191,"Zuniga, Abbott and Sullivan",Technology,2021-12-05,Inactive,Micronesia,East Nicole,94018,94399.81,167391.7,100
+CUST00900,Anne,Martin,qbaker@example.net,668.505.7023x771,Shaffer Inc,Retail,2023-12-11,Prospect,Jersey,Allenborough,19330,68805.21,173561.23,100
+CUST00901,Nicholas,Villarreal,rlewis@example.org,796.544.0282,Ochoa Group,Consulting,2022-06-21,Active,Eritrea,South Thomas,31533,54246.49,108595.98,100
+CUST00902,Devon,Nixon,jeffreynichols@example.com,+1-520-523-2091x4016,Black LLC,Retail,2025-02-01,Inactive,Palestinian Territory,New Brittanyberg,80206,94335.79,97165.08,100
+CUST00903,James,Chung,marshtimothy@example.com,854-352-6075,Individual,Manufacturing,2021-12-09,Prospect,Antarctica (the territory South of 60 deg S),Lake Marisaport,32725,82823.46,188571.47,100
+CUST00904,Sarah,Blair,emilylopez@example.com,+1-822-877-7733x1680,Individual,Retail,2021-02-13,Active,Uzbekistan,Smithside,47884,24400.26,94558.77,100
+CUST00905,Miranda,Kennedy,younglauren@example.com,+1-252-498-4241x074,Nelson-Leonard,Consulting,2024-01-01,Active,Madagascar,South Shawn,18552,39722.22,197462.73,100
+CUST00906,Brooke,Brewer,ashley06@example.org,8033638564,Berry-Adams,Manufacturing,2022-08-28,Active,Bosnia and Herzegovina,New Holly,75308,23069.99,174666.67,100
+CUST00907,Robert,Brennan,igoodman@example.net,291-649-8609x955,"Park, Stanley and Thomas",Manufacturing,2023-05-28,Active,Cuba,East Julie,77896,99162.23,218880.28,100
+CUST00908,Ian,Cole,patricia12@example.org,(789)581-1594,Smith-Lyons,Healthcare,2022-04-09,Inactive,Burundi,Port Brittany,70107,29014.55,230533.57,100
+CUST00909,Amy,Webb,sheila42@example.net,(456)478-7188,Cole Ltd,Healthcare,2023-09-08,Prospect,Palestinian Territory,Carloshaven,6985,60488.89,153460.16,100
+CUST00911,Brian,Beard,nparks@example.com,001-563-883-0972,Williams PLC,Education,2024-06-06,Active,Belize,Moralestown,13471,41881.38,88408.46,100
+CUST00912,Joshua,Smith,umorris@example.net,786.345.7865x557,Scott Group,Retail,2024-03-02,Active,Malta,Morganchester,70094,79877.22,167097.78,100
+CUST00913,James,Russell,kellybrown@example.org,(965)645-1224x44189,Thomas and Sons,Technology,2025-06-05,Inactive,Japan,New Kimberlymouth,62098,11774.81,76433.08,100
+CUST00914,Julie,Lewis,crossshawn@example.org,(230)594-4238x60205,Bird LLC,Finance,2025-10-19,Prospect,American Samoa,Littlefort,78669,78004.31,43175.11,100
+CUST00915,James,Molina,kparrish@example.com,(845)628-4135,"Smith, Stewart and Williams",Healthcare,2024-02-04,Prospect,Sao Tome and Principe,Evanshaven,2357,5685.15,26091.5,100
+CUST00917,Daniel,Parker,martinramirez@example.org,834.920.3197x774,Lynch-Sosa,Manufacturing,2025-04-01,Inactive,United Arab Emirates,Rojashaven,95087,47333.65,90795.33,100
+CUST00918,Gary,Snow,jamesmason@example.net,(895)486-8419,Lucas and Sons,Education,2021-02-22,Active,Saint Pierre and Miquelon,Jenniferfurt,94405,55429.15,210894.31,100
+CUST00920,Colleen,Bautista,kenneththomas@example.com,(459)946-9890x623,"Thomas, Valdez and Wilson",Finance,2021-02-09,Active,Canada,East Thomas,75632,73967.01,221336.64,100
+CUST00921,Chris,Cardenas,johnsonlisa@example.com,848-970-8477x95417,Edwards-Watkins,Education,2025-07-07,Churned,Mauritius,Port Shaunborough,61157,16292.79,52837.92,100
+CUST00922,Michelle,Chung,gomezcalvin@example.com,+1-508-694-5896x268,"Hunt, Jenkins and Warren",Technology,2024-12-15,Prospect,Iran,East Johnfurt,89794,76736.11,37050.41,100
+CUST00923,Adrian,Morales,whiteshari@example.net,+1-305-418-8129x886,Banks Group,Technology,2021-03-11,Active,Tunisia,North Shawnberg,29264,63792.08,152770.19,100
+CUST00924,Bradley,Henry,lmaxwell@example.net,(668)993-3486,Sanchez LLC,Manufacturing,2024-10-17,Active,Malawi,Atkinsbury,25536,61902.24,44511.56,100
+CUST00925,Timothy,Munoz,michael70@example.com,231.723.1555x057,Schneider PLC,Healthcare,2022-10-10,Inactive,Maldives,Jenniferview,35026,59491.09,42670.66,100
+CUST00926,Amanda,Wallace,collinstina@example.net,411.541.4701,"Mcguire, Rosales and Gonzalez",Consulting,2023-08-22,Active,Niue,Fuentesside,79372,36052.75,150036.38,100
+CUST00927,Kelly,Herman,manningbrandi@example.com,697.680.2344x568,Cherry-Andrews,Healthcare,2022-11-08,Active,Svalbard & Jan Mayen Islands,Swansonchester,39581,98008.95,48227.09,100
+CUST00928,Carolyn,Warner,jonesjeffery@example.org,+1-957-437-8315x975,Individual,Finance,2022-02-18,Active,Panama,Hallhaven,52078,36456.33,181483.05,100
+CUST00929,Stacey,Lozano,jennifertaylor@example.org,785-642-3324x16518,"Wright, Reynolds and Price",Consulting,2023-06-07,Prospect,French Guiana,Bradfordview,51458,41793.4,242610.46,100
+CUST00930,Scott,Rogers,jessicareed@example.net,001-858-341-7491,Individual,Education,2022-04-03,Inactive,Ukraine,North William,12827,24428.51,31850.02,100
+CUST00931,Brittany,Ball,ecunningham@example.net,913-644-7609x4837,Fitzgerald and Sons,Consulting,2021-12-12,Active,Mauritania,Robertsbury,26883,51114.3,201076.58,100
+CUST00933,Dennis,Sweeney,dbennett@example.org,+1-466-266-1025x634,Individual,Education,2021-12-20,Active,Burkina Faso,West Christina,71832,51494.4,172930.42,100
+CUST00934,Lisa,Martinez,jonesvanessa@example.net,368.736.7590x177,Reid LLC,Manufacturing,2023-05-19,Active,Anguilla,East John,46436,50490.36,113120.35,100
+CUST00936,Tanya,Chan,danielletucker@example.com,(741)349-0038x5025,"Bowen, Clark and Zuniga",Consulting,2023-01-21,Active,Turkey,Castilloburgh,70420,59539.83,45444.23,100
+CUST00937,Jose,Harrington,ashleyturner@example.org,614.554.6157,Howard Inc,Healthcare,2024-10-10,Active,Malta,Lawrencemouth,28505,46980.0,206859.13,100
+CUST00938,Wayne,Brown,andersonhaley@example.com,3955437766,Hale LLC,Healthcare,2025-06-10,Active,Lesotho,North Larry,76823,19550.65,180310.18,100
+CUST00939,Richard,Warren,nguyenshawna@example.com,367.986.2107,Williams Ltd,Education,2024-06-24,Inactive,Gabon,West Kathleen,7431,30227.62,26006.35,100
+CUST00941,Richard,Castillo,ljohnson@example.org,4286655052,"Davis, Roberts and Hernandez",Education,2021-10-04,Active,Germany,West Luisshire,74738,99793.69,59847.84,100
+CUST00942,Nathan,Taylor,,(563)438-2222x4005,Ortega Inc,Technology,2021-02-11,Active,Bhutan,Port Charlesborough,34058,76430.08,178117.61,75
+CUST00943,Matthew,Heath,jason91@example.org,525.628.6132,Individual,Healthcare,2023-04-17,Inactive,Grenada,East Kevin,66115,6443.08,116856.7,100
+CUST00944,Karen,Fields,zevans@example.com,+1-476-202-4986x634,"Patrick, Sampson and Wright",Retail,2024-11-28,Active,Niue,West Dorothy,72609,96687.37,43453.59,100
+CUST00945,Bruce,Hendricks,gregory73@example.com,(415)726-6559x1476,Brennan PLC,Finance,2024-06-03,Active,French Southern Territories,West Thomasstad,29228,10250.03,79577.19,100
+CUST00946,David,Schultz,richardperkins@example.com,(547)846-6535,Individual,Education,2025-10-14,Active,Micronesia,Julieberg,38464,42567.71,204090.57,100
+CUST00947,Robert,Murphy,nataliemann@example.com,592.741.5712x7638,Lewis-Hopkins,Finance,2024-07-13,Active,Egypt,South Kristenfurt,96279,34022.11,117868.48,100
+CUST00948,James,Murray,kennethruiz@example.net,399.381.6153,Prince-Robertson,Healthcare,2021-02-16,Active,Ecuador,South Lindsayfort,17645,38182.63,192075.68,100
+CUST00949,David,Krause,,(201)448-9678,Dennis-Berry,Manufacturing,2023-04-23,Active,Indonesia,New Kayla,58437,13928.45,192042.03,75
+CUST00950,Michelle,Chapman,pwhite@example.com,(392)964-5633,Adkins PLC,Healthcare,2023-06-09,Prospect,Algeria,South Lori,34876,58243.55,70058.41,100
+CUST00951,Geoffrey,Glover,holderdaniel@example.net,(764)597-1967x06833,"Rodriguez, Garcia and Price",Manufacturing,2025-09-27,Prospect,Antarctica (the territory South of 60 deg S),South Kimberlybury,74908,14499.37,129441.2,100
+CUST00953,Christopher,Morales,amanda14@example.org,001-584-210-1679,Mcknight PLC,Technology,2023-04-16,Active,Mozambique,Port Angelport,86504,52203.92,97214.15,100
+CUST00955,Mary,Hebert,davidsingleton@example.org,885-248-4203x531,"Woods, Joyce and Davis",Retail,2021-09-23,Active,Costa Rica,Brownmouth,63487,20523.24,51298.16,100
+CUST00957,Charles,Spencer,trosales@example.com,(971)893-6785,Dalton-Lopez,Healthcare,2021-07-23,Active,Argentina,Turnerville,86696,44985.88,87711.2,100
+CUST00958,Candice,Hamilton,kmartinez@example.com,(332)715-4013,Rivera Group,Manufacturing,2022-06-17,Active,Iceland,South Amystad,44689,95508.14,209709.26,100
+CUST00959,Ashley,Herring,yeseniathompson@example.net,641.702.5471x7989,Myers-Campbell,Retail,2022-10-05,Prospect,Azerbaijan,West Danielmouth,57214,78423.41,81243.9,100
+CUST00960,Michael,Richardson,qbailey@example.com,955.484.2271,Powell-Hodges,Education,2023-01-31,Active,Hong Kong,South Andrewton,11380,45803.65,67396.09,100
+CUST00961,Robert,Greene,michele41@example.org,3682624087,Schmitt Group,Manufacturing,2023-03-12,Inactive,Spain,South Derekberg,1511,86012.18,248897.48,100
+CUST00962,Alexander,Ramirez,mrussell@example.net,001-411-652-2328x2228,Individual,Real Estate,2023-08-30,Active,Tonga,New James,79930,45636.28,164123.02,100
+CUST00963,Sara,Martin,anthony41@example.org,001-784-579-1351x1350,Coffey-Acevedo,Healthcare,2025-05-24,Active,Nauru,Port Adrian,57737,30720.12,213177.34,100
+CUST00964,Michelle,Harding,david57@example.net,3972830280,Garcia-Roberts,Healthcare,2022-12-11,Prospect,Gabon,New Masonberg,67418,50503.27,1487.85,100
+CUST00965,Tina,Hansen,spearsjose@example.com,+1-567-242-8021,Walker-Cooper,Healthcare,2021-02-03,Active,Peru,South Angela,15627,34823.17,12633.34,100
+CUST00967,Nathan,English,dknight@example.net,852-989-8606x1065,Hall LLC,Healthcare,2021-08-02,Active,Iran,Douglaschester,12721,60370.44,172303.65,100
+CUST00968,Melinda,Phillips,robertcastro@example.com,001-580-925-3084,"Ross, Austin and Bowman",Manufacturing,2023-06-12,Churned,Kuwait,Heathburgh,42851,45041.02,180005.83,100
+CUST00969,Caroline,Murphy,schmidtemma@example.org,001-624-323-4800x4172,"Rivera, Wright and Marks",Technology,2023-10-04,Inactive,Germany,Campbellshire,4275,48125.8,249174.11,100
+CUST00970,Christopher,Bowman,fthompson@example.net,(702)642-5703x3329,White-Walker,Finance,2022-01-24,Churned,Malta,Perezview,3155,15636.85,61519.94,100
+CUST00971,Sara,Thompson,cassielong@example.net,+1-291-672-1742x922,Russell PLC,Consulting,2021-11-23,Active,Guinea-Bissau,New Gregory,53731,65492.8,87471.52,100
+CUST00972,Cody,Richards,emunoz@example.org,(732)250-3139x2804,Hernandez Group,Education,2021-10-14,Active,Morocco,Lake John,49478,12746.85,40078.01,100
+CUST00973,Jennifer,Rhodes,tracyfreeman@example.net,8004029561,Skinner Group,Education,2025-01-25,Prospect,Bahrain,Michaelport,823,99290.55,215987.9,100
+CUST00974,Scott,Roberts,nriley@example.org,904.953.2316,"Tate, Mitchell and Bennett",Consulting,2022-12-19,Inactive,Kenya,Port Jodyport,99714,52984.49,81525.57,100
+CUST00975,Amy,Russell,james91@example.org,+1-277-466-6505x27612,"Miller, Graves and Morris",Education,2021-07-06,Active,South Georgia and the South Sandwich Islands,East Davidland,88997,67270.74,16077.5,100
+CUST00976,Cynthia,Le,myersconnie@example.net,306.776.3532x237,"Moore, Melton and Gray",Retail,2025-03-29,Active,Heard Island and McDonald Islands,Walkerfort,11483,42349.13,205523.6,100
+CUST00977,Melvin,Hopkins,mitchelledwin@example.com,400.503.7539,"Terry, Clark and Green",Real Estate,2025-02-25,Prospect,Thailand,Jamesborough,17122,97957.72,95481.08,100
+CUST00978,Elizabeth,Johnson,ifischer@example.net,417-283-7659x153,Garcia LLC,Manufacturing,2024-03-06,Inactive,Spain,Frankchester,52001,40477.46,90009.92,100
+CUST00979,Taylor,Jenkins,jack73@example.com,927-724-5533,"Myers, Arias and Cruz",Manufacturing,2025-05-19,Active,Kazakhstan,Briannaburgh,22086,10888.24,194379.35,100
+CUST00980,Daniel,Cardenas,lisa94@example.net,(810)746-2506x929,Ferguson-Cook,Education,2021-05-05,Active,Tonga,Cannonmouth,55274,82690.76,170141.92,100
+CUST00981,Rachel,Lopez,owhite@example.net,809-779-3442x12914,Individual,Retail,2022-07-19,Active,French Guiana,Murraytown,38102,49613.84,121914.76,100
+CUST00982,Sherry,Meza,teresa97@example.org,(318)640-7033x982,Peters-Randall,Real Estate,2022-12-13,Prospect,Congo,Brewerberg,91388,84025.91,133827.98,100
+CUST00983,Nicole,Petersen,householly@example.com,516-276-7063x63286,Jones and Sons,Consulting,2021-02-10,Prospect,Swaziland,Lake Ericaport,66479,33977.5,109176.42,100
+CUST00984,Alan,Rogers,david48@example.org,836.979.6082,"Singh, Miller and Clark",Real Estate,2023-01-13,Active,New Caledonia,Pamelaberg,3650,20639.05,175093.84,100
+CUST00985,Kelly,Rodriguez,,001-201-232-4951x935,Rodriguez LLC,Finance,2023-10-25,Active,Solomon Islands,New Natalieborough,69172,63089.96,118084.02,75
+CUST00986,Kyle,Flores,mitchelldanielle@example.org,504-331-5668x5135,Robertson-Robinson,Consulting,2025-03-08,Inactive,Australia,North Claudia,2076,42850.91,139174.91,100
+CUST00988,Jennifer,Hancock,rodriguezzachary@example.com,(586)411-9976x75983,Jones-Kane,Consulting,2023-09-18,Active,Mauritania,West Jake,47233,41099.1,70453.3,100
+CUST00989,Taylor,Frank,chapmanrobert@example.com,001-628-453-5339x982,Ross-Thomas,Healthcare,2024-12-24,Active,Grenada,North Erinside,35586,35308.83,211465.21,100
+CUST00990,Ann,Holland,fpatterson@example.net,903.402.8532,Molina-Jordan,Technology,2023-01-19,Active,Ghana,Lake Nathanton,22076,17753.22,182059.34,100
+CUST00991,Samantha,Clements,david85@example.com,(513)408-7308x97207,Leon-Harrison,Finance,2021-11-13,Active,British Indian Ocean Territory (Chagos Archipelago),Donaldberg,91372,50633.94,244486.74,100
+CUST00992,Kelly,Robinson,ydelgado@example.org,4906071210,Lee Ltd,Finance,2021-04-28,Active,Guernsey,Allisonmouth,62059,54945.85,171498.62,100
+CUST00993,Erin,Warren,toddmary@example.net,(819)697-1659x65667,Lawson Ltd,Technology,2022-11-16,Active,Congo,Kimberlytown,2790,54756.72,204566.34,100
+CUST00994,Timothy,Sanchez,edwin42@example.net,(253)979-3221x9143,Cox LLC,Education,2021-04-22,Inactive,Serbia,West Trevorshire,15481,92698.13,43040.44,100
+CUST00995,Taylor,Rogers,velezmark@example.net,001-810-716-2600x802,"Armstrong, Clark and Green",Healthcare,2024-10-03,Active,Tonga,East Lucas,67033,7661.44,157167.59,100
+CUST00996,Melissa,Shelton,michaelkline@example.net,(814)596-7914,"Wagner, Gutierrez and Schultz",Education,2022-12-03,Active,Sudan,North Nancy,12509,76264.43,221229.21,100
+CUST00997,Nicole,Leonard,qschwartz@example.com,(652)282-4685x49272,Cochran Ltd,Education,2022-01-30,Active,Angola,Beckland,40372,30940.81,141834.2,100
+CUST00998,Vanessa,Flores,utyler@example.org,001-808-554-3271,"Brown, Newman and Swanson",Manufacturing,2024-06-17,Churned,Tanzania,South Carmen,26816,38965.61,77963.04,100
+CUST00999,Melissa,Schmidt,,001-209-608-9931x8781,Individual,Real Estate,2021-04-06,Active,China,West Holly,37028,60973.11,26643.49,75
+CUST01000,Angel,Mccormick,rogersnicole@example.net,001-829-809-3043x76613,Ferguson Ltd,Finance,2021-07-31,Prospect,Burundi,Lake Cynthia,68647,60572.71,204636.21,100

@@ -1,0 +1,1756 @@
+{
+  "timestamp": "2025-11-19T19:46:46.836193",
+  "summary": {
+    "customers": {
+      "total_issues": 89,
+      "issue_types": {
+        "Email": 69,
+        "Duplicate email": 20
+      }
+    },
+    "products": {
+      "total_issues": 3,
+      "issue_types": {
+        "Missing price": 3
+      }
+    },
+    "transactions": {
+      "total_issues": 154,
+      "issue_types": {
+        "Negative quantity": 61,
+        "Amount mismatch": 94
+      }
+    }
+  },
+  "details": {
+    "customers": [
+      {
+        "row": 13,
+        "customer_id": "CUST00014",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 22,
+        "customer_id": "CUST00023",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 27,
+        "customer_id": "CUST00028",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 52,
+        "customer_id": "CUST00053",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 58,
+        "customer_id": "CUST00059",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 62,
+        "customer_id": "CUST00063",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 72,
+        "customer_id": "CUST00073",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 77,
+        "customer_id": "CUST00078",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 95,
+        "customer_id": "CUST00096",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 107,
+        "customer_id": "CUST00108",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 133,
+        "customer_id": "CUST00134",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 135,
+        "customer_id": "CUST00136",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 143,
+        "customer_id": "CUST00144",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 174,
+        "customer_id": "CUST00175",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 180,
+        "customer_id": "CUST00181",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 194,
+        "customer_id": "CUST00195",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 203,
+        "customer_id": "CUST00204",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 219,
+        "customer_id": "CUST00220",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 221,
+        "customer_id": "CUST00222",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 251,
+        "customer_id": "CUST00252",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 265,
+        "customer_id": "CUST00266",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 291,
+        "customer_id": "CUST00292",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 292,
+        "customer_id": "CUST00293",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 300,
+        "customer_id": "CUST00301",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 304,
+        "customer_id": "CUST00305",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 311,
+        "customer_id": "CUST00312",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 318,
+        "customer_id": "CUST00319",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 324,
+        "customer_id": "CUST00325",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 327,
+        "customer_id": "CUST00328",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 343,
+        "customer_id": "CUST00344",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 349,
+        "customer_id": "CUST00350",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 353,
+        "customer_id": "CUST00354",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 364,
+        "customer_id": "CUST00365",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 367,
+        "customer_id": "CUST00368",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 375,
+        "customer_id": "CUST00376",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 377,
+        "customer_id": "CUST00378",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 403,
+        "customer_id": "CUST00404",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 413,
+        "customer_id": "CUST00414",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 417,
+        "customer_id": "CUST00418",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 432,
+        "customer_id": "CUST00433",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 453,
+        "customer_id": "CUST00454",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 479,
+        "customer_id": "CUST00480",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 484,
+        "customer_id": "CUST00485",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 496,
+        "customer_id": "CUST00497",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 526,
+        "customer_id": "CUST00527",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 534,
+        "customer_id": "CUST00535",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 547,
+        "customer_id": "CUST00548",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 571,
+        "customer_id": "CUST00572",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 589,
+        "customer_id": "CUST00590",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 600,
+        "customer_id": "CUST00601",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 610,
+        "customer_id": "CUST00611",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 651,
+        "customer_id": "CUST00652",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 655,
+        "customer_id": "CUST00656",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 683,
+        "customer_id": "CUST00684",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 740,
+        "customer_id": "CUST00741",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 787,
+        "customer_id": "CUST00788",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 853,
+        "customer_id": "CUST00854",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 877,
+        "customer_id": "CUST00878",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 889,
+        "customer_id": "CUST00890",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 915,
+        "customer_id": "CUST00916",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 918,
+        "customer_id": "CUST00919",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 934,
+        "customer_id": "CUST00935",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 941,
+        "customer_id": "CUST00942",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 948,
+        "customer_id": "CUST00949",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 955,
+        "customer_id": "CUST00956",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 965,
+        "customer_id": "CUST00966",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 984,
+        "customer_id": "CUST00985",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": 986,
+        "customer_id": "CUST00987",
+        "issues": [
+          "Email: Missing email"
+        ]
+      },
+      {
+        "row": 998,
+        "customer_id": "CUST00999",
+        "issues": [
+          "Email: Invalid email format"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00002, CUST00631",
+        "issues": [
+          "Duplicate email: jpeterson@example.org"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00012, CUST00106, CUST00242",
+        "issues": [
+          "Duplicate email: darrell18@example.org"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00024, CUST00423",
+        "issues": [
+          "Duplicate email: ryangross@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00031, CUST00940",
+        "issues": [
+          "Duplicate email: vbailey@example.com"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00032, CUST00932",
+        "issues": [
+          "Duplicate email: nwolf@example.com"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00094, CUST00299",
+        "issues": [
+          "Duplicate email: hardyanita@example.org"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00130, CUST00954",
+        "issues": [
+          "Duplicate email: maryscott@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00171, CUST00625",
+        "issues": [
+          "Duplicate email: zarias@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00188, CUST00460",
+        "issues": [
+          "Duplicate email: tonystewart@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00191, CUST00910",
+        "issues": [
+          "Duplicate email: dowen@example.com"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00300, CUST00516",
+        "issues": [
+          "Duplicate email: jgarcia@example.com"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00303, CUST00531",
+        "issues": [
+          "Duplicate email: cynthia74@example.org"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00331, CUST00774",
+        "issues": [
+          "Duplicate email: isaiah01@example.com"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00427, CUST00952",
+        "issues": [
+          "Duplicate email: burkemichael@example.org"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00452, CUST00761",
+        "issues": [
+          "Duplicate email: woodchloe@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00481, CUST00483",
+        "issues": [
+          "Duplicate email: tonyflores@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00556, CUST00609",
+        "issues": [
+          "Duplicate email: wallssean@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00660, CUST00731",
+        "issues": [
+          "Duplicate email: stephaniewiggins@example.net"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00763, CUST00836",
+        "issues": [
+          "Duplicate email: jake77@example.com"
+        ]
+      },
+      {
+        "row": "multiple",
+        "customer_id": "CUST00793, CUST00833",
+        "issues": [
+          "Duplicate email: hillsabrina@example.net"
+        ]
+      }
+    ],
+    "products": [
+      {
+        "row": 3,
+        "product_id": "PROD0004",
+        "issues": [
+          "Missing price"
+        ]
+      },
+      {
+        "row": 71,
+        "product_id": "PROD0072",
+        "issues": [
+          "Missing price"
+        ]
+      },
+      {
+        "row": 103,
+        "product_id": "PROD0104",
+        "issues": [
+          "Missing price"
+        ]
+      }
+    ],
+    "transactions": [
+      {
+        "row": 50,
+        "transaction_id": "TXN000051",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 107,
+        "transaction_id": "TXN000108",
+        "issues": [
+          "Amount mismatch: 6826.22 != 2705.48"
+        ]
+      },
+      {
+        "row": 195,
+        "transaction_id": "TXN000196",
+        "issues": [
+          "Amount mismatch: 9851.94 != 59617.219999999994"
+        ]
+      },
+      {
+        "row": 276,
+        "transaction_id": "TXN000277",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 299,
+        "transaction_id": "TXN000300",
+        "issues": [
+          "Negative quantity: -10"
+        ]
+      },
+      {
+        "row": 315,
+        "transaction_id": "TXN000316",
+        "issues": [
+          "Amount mismatch: 9432.84 != 7129.2"
+        ]
+      },
+      {
+        "row": 323,
+        "transaction_id": "TXN000324",
+        "issues": [
+          "Amount mismatch: 9825.36 != 13889.76"
+        ]
+      },
+      {
+        "row": 386,
+        "transaction_id": "TXN000387",
+        "issues": [
+          "Amount mismatch: 2810.09 != 945.5"
+        ]
+      },
+      {
+        "row": 388,
+        "transaction_id": "TXN000389",
+        "issues": [
+          "Negative quantity: -1"
+        ]
+      },
+      {
+        "row": 407,
+        "transaction_id": "TXN000408",
+        "issues": [
+          "Amount mismatch: 7140.42 != 20146.649999999998"
+        ]
+      },
+      {
+        "row": 448,
+        "transaction_id": "TXN000449",
+        "issues": [
+          "Negative quantity: -7"
+        ]
+      },
+      {
+        "row": 453,
+        "transaction_id": "TXN000454",
+        "issues": [
+          "Negative quantity: -7"
+        ]
+      },
+      {
+        "row": 464,
+        "transaction_id": "TXN000465",
+        "issues": [
+          "Amount mismatch: 3232.92 != 19814.3"
+        ]
+      },
+      {
+        "row": 473,
+        "transaction_id": "TXN000474",
+        "issues": [
+          "Amount mismatch: 9261.88 != 21126.05"
+        ]
+      },
+      {
+        "row": 571,
+        "transaction_id": "TXN000572",
+        "issues": [
+          "Negative quantity: -16"
+        ]
+      },
+      {
+        "row": 610,
+        "transaction_id": "TXN000611",
+        "issues": [
+          "Negative quantity: -18"
+        ]
+      },
+      {
+        "row": 631,
+        "transaction_id": "TXN000632",
+        "issues": [
+          "Negative quantity: -18"
+        ]
+      },
+      {
+        "row": 645,
+        "transaction_id": "TXN000646",
+        "issues": [
+          "Amount mismatch: 2422.14 != 8458.08"
+        ]
+      },
+      {
+        "row": 649,
+        "transaction_id": "TXN000650",
+        "issues": [
+          "Negative quantity: -14"
+        ]
+      },
+      {
+        "row": 699,
+        "transaction_id": "TXN000700",
+        "issues": [
+          "Amount mismatch: 4062.14 != 4555.68"
+        ]
+      },
+      {
+        "row": 738,
+        "transaction_id": "TXN000739",
+        "issues": [
+          "Negative quantity: -15"
+        ]
+      },
+      {
+        "row": 744,
+        "transaction_id": "TXN000745",
+        "issues": [
+          "Amount mismatch: 6452.25 != 351.42"
+        ]
+      },
+      {
+        "row": 854,
+        "transaction_id": "TXN000855",
+        "issues": [
+          "Amount mismatch: 4581.03 != 24138.620000000003"
+        ]
+      },
+      {
+        "row": 871,
+        "transaction_id": "TXN000872",
+        "issues": [
+          "Amount mismatch: 7975.52 != 9710.88"
+        ]
+      },
+      {
+        "row": 899,
+        "transaction_id": "TXN000900",
+        "issues": [
+          "Amount mismatch: 6120.71 != 30314.059999999998"
+        ]
+      },
+      {
+        "row": 913,
+        "transaction_id": "TXN000914",
+        "issues": [
+          "Amount mismatch: 7380.45 != 18056.88"
+        ]
+      },
+      {
+        "row": 933,
+        "transaction_id": "TXN000934",
+        "issues": [
+          "Amount mismatch: 7107.14 != 2230.95"
+        ]
+      },
+      {
+        "row": 1032,
+        "transaction_id": "TXN001033",
+        "issues": [
+          "Amount mismatch: 9857.19 != 39399.659999999996"
+        ]
+      },
+      {
+        "row": 1155,
+        "transaction_id": "TXN001156",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 1165,
+        "transaction_id": "TXN001166",
+        "issues": [
+          "Negative quantity: -4"
+        ]
+      },
+      {
+        "row": 1183,
+        "transaction_id": "TXN001184",
+        "issues": [
+          "Amount mismatch: 1412.28 != 4554.12"
+        ]
+      },
+      {
+        "row": 1215,
+        "transaction_id": "TXN001216",
+        "issues": [
+          "Amount mismatch: 674.33 != 1526.44"
+        ]
+      },
+      {
+        "row": 1217,
+        "transaction_id": "TXN001218",
+        "issues": [
+          "Amount mismatch: 4882.96 != 24431.210000000003"
+        ]
+      },
+      {
+        "row": 1233,
+        "transaction_id": "TXN001234",
+        "issues": [
+          "Amount mismatch: 4708.87 != 14751.52"
+        ]
+      },
+      {
+        "row": 1280,
+        "transaction_id": "TXN001281",
+        "issues": [
+          "Negative quantity: -9"
+        ]
+      },
+      {
+        "row": 1327,
+        "transaction_id": "TXN001328",
+        "issues": [
+          "Amount mismatch: 1403.52 != 16749.3"
+        ]
+      },
+      {
+        "row": 1335,
+        "transaction_id": "TXN001336",
+        "issues": [
+          "Amount mismatch: 2964.16 != 2313.36"
+        ]
+      },
+      {
+        "row": 1339,
+        "transaction_id": "TXN001340",
+        "issues": [
+          "Negative quantity: -17"
+        ]
+      },
+      {
+        "row": 1433,
+        "transaction_id": "TXN001434",
+        "issues": [
+          "Amount mismatch: 2662.88 != 10801.36"
+        ]
+      },
+      {
+        "row": 1452,
+        "transaction_id": "TXN001453",
+        "issues": [
+          "Amount mismatch: 340.39 != 52576.16"
+        ]
+      },
+      {
+        "row": 1480,
+        "transaction_id": "TXN001481",
+        "issues": [
+          "Amount mismatch: 1420.98 != 14984.400000000001"
+        ]
+      },
+      {
+        "row": 1493,
+        "transaction_id": "TXN001494",
+        "issues": [
+          "Amount mismatch: 1718.24 != 22941.0"
+        ]
+      },
+      {
+        "row": 1543,
+        "transaction_id": "TXN001544",
+        "issues": [
+          "Amount mismatch: 6239.2 != 2831.6"
+        ]
+      },
+      {
+        "row": 1617,
+        "transaction_id": "TXN001618",
+        "issues": [
+          "Negative quantity: -20",
+          "Amount mismatch: 5581.36 != -46355.8"
+        ]
+      },
+      {
+        "row": 1639,
+        "transaction_id": "TXN001640",
+        "issues": [
+          "Amount mismatch: 5451.77 != 11658.960000000001"
+        ]
+      },
+      {
+        "row": 1643,
+        "transaction_id": "TXN001644",
+        "issues": [
+          "Amount mismatch: 4256.65 != 6980.219999999999"
+        ]
+      },
+      {
+        "row": 1665,
+        "transaction_id": "TXN001666",
+        "issues": [
+          "Amount mismatch: 9071.41 != 8024.039999999999"
+        ]
+      },
+      {
+        "row": 1708,
+        "transaction_id": "TXN001709",
+        "issues": [
+          "Amount mismatch: 4662.62 != 2282.4"
+        ]
+      },
+      {
+        "row": 1718,
+        "transaction_id": "TXN001719",
+        "issues": [
+          "Negative quantity: -19"
+        ]
+      },
+      {
+        "row": 1729,
+        "transaction_id": "TXN001730",
+        "issues": [
+          "Negative quantity: -11"
+        ]
+      },
+      {
+        "row": 1830,
+        "transaction_id": "TXN001831",
+        "issues": [
+          "Amount mismatch: 5950.17 != 13267.32"
+        ]
+      },
+      {
+        "row": 1852,
+        "transaction_id": "TXN001853",
+        "issues": [
+          "Amount mismatch: 4757.01 != 6766.98"
+        ]
+      },
+      {
+        "row": 1873,
+        "transaction_id": "TXN001874",
+        "issues": [
+          "Amount mismatch: 1026.76 != 4222.82"
+        ]
+      },
+      {
+        "row": 1931,
+        "transaction_id": "TXN001932",
+        "issues": [
+          "Negative quantity: -8"
+        ]
+      },
+      {
+        "row": 1964,
+        "transaction_id": "TXN001965",
+        "issues": [
+          "Negative quantity: -17"
+        ]
+      },
+      {
+        "row": 1997,
+        "transaction_id": "TXN001998",
+        "issues": [
+          "Negative quantity: -15"
+        ]
+      },
+      {
+        "row": 2005,
+        "transaction_id": "TXN002006",
+        "issues": [
+          "Negative quantity: -18"
+        ]
+      },
+      {
+        "row": 2027,
+        "transaction_id": "TXN002028",
+        "issues": [
+          "Negative quantity: -3"
+        ]
+      },
+      {
+        "row": 2059,
+        "transaction_id": "TXN002060",
+        "issues": [
+          "Amount mismatch: 8657.97 != 1959.42"
+        ]
+      },
+      {
+        "row": 2087,
+        "transaction_id": "TXN002088",
+        "issues": [
+          "Amount mismatch: 5411.42 != 73904.64"
+        ]
+      },
+      {
+        "row": 2128,
+        "transaction_id": "TXN002129",
+        "issues": [
+          "Amount mismatch: 8862.93 != 8869.96"
+        ]
+      },
+      {
+        "row": 2171,
+        "transaction_id": "TXN002172",
+        "issues": [
+          "Negative quantity: -13"
+        ]
+      },
+      {
+        "row": 2182,
+        "transaction_id": "TXN002183",
+        "issues": [
+          "Negative quantity: -16"
+        ]
+      },
+      {
+        "row": 2282,
+        "transaction_id": "TXN002283",
+        "issues": [
+          "Negative quantity: -14"
+        ]
+      },
+      {
+        "row": 2302,
+        "transaction_id": "TXN002303",
+        "issues": [
+          "Negative quantity: -11"
+        ]
+      },
+      {
+        "row": 2307,
+        "transaction_id": "TXN002308",
+        "issues": [
+          "Amount mismatch: 3502.46 != 32676.659999999996"
+        ]
+      },
+      {
+        "row": 2308,
+        "transaction_id": "TXN002309",
+        "issues": [
+          "Amount mismatch: 667.23 != 1040.16"
+        ]
+      },
+      {
+        "row": 2350,
+        "transaction_id": "TXN002351",
+        "issues": [
+          "Negative quantity: -17"
+        ]
+      },
+      {
+        "row": 2413,
+        "transaction_id": "TXN002414",
+        "issues": [
+          "Negative quantity: -15"
+        ]
+      },
+      {
+        "row": 2422,
+        "transaction_id": "TXN002423",
+        "issues": [
+          "Amount mismatch: 6374.27 != 750.54"
+        ]
+      },
+      {
+        "row": 2451,
+        "transaction_id": "TXN002452",
+        "issues": [
+          "Amount mismatch: 6941.68 != 20679.79"
+        ]
+      },
+      {
+        "row": 2484,
+        "transaction_id": "TXN002485",
+        "issues": [
+          "Amount mismatch: 8882.68 != 3266.08"
+        ]
+      },
+      {
+        "row": 2514,
+        "transaction_id": "TXN002515",
+        "issues": [
+          "Amount mismatch: 6547.85 != 1105.1599999999999"
+        ]
+      },
+      {
+        "row": 2538,
+        "transaction_id": "TXN002539",
+        "issues": [
+          "Amount mismatch: 2165.25 != 21570.949999999997"
+        ]
+      },
+      {
+        "row": 2565,
+        "transaction_id": "TXN002566",
+        "issues": [
+          "Amount mismatch: 4597.66 != 10583.91"
+        ]
+      },
+      {
+        "row": 2571,
+        "transaction_id": "TXN002572",
+        "issues": [
+          "Amount mismatch: 8900.13 != 47481.51"
+        ]
+      },
+      {
+        "row": 2649,
+        "transaction_id": "TXN002650",
+        "issues": [
+          "Amount mismatch: 8337.1 != 82411.8"
+        ]
+      },
+      {
+        "row": 2671,
+        "transaction_id": "TXN002672",
+        "issues": [
+          "Amount mismatch: 1746.51 != 16489.64"
+        ]
+      },
+      {
+        "row": 2678,
+        "transaction_id": "TXN002679",
+        "issues": [
+          "Amount mismatch: 5533.81 != 40360.04"
+        ]
+      },
+      {
+        "row": 2689,
+        "transaction_id": "TXN002690",
+        "issues": [
+          "Amount mismatch: 3020.52 != 54241.990000000005"
+        ]
+      },
+      {
+        "row": 2708,
+        "transaction_id": "TXN002709",
+        "issues": [
+          "Negative quantity: -15"
+        ]
+      },
+      {
+        "row": 2716,
+        "transaction_id": "TXN002717",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 2718,
+        "transaction_id": "TXN002719",
+        "issues": [
+          "Amount mismatch: 1294.8 != 53819.22"
+        ]
+      },
+      {
+        "row": 2738,
+        "transaction_id": "TXN002739",
+        "issues": [
+          "Negative quantity: -20"
+        ]
+      },
+      {
+        "row": 2784,
+        "transaction_id": "TXN002785",
+        "issues": [
+          "Negative quantity: -19"
+        ]
+      },
+      {
+        "row": 2839,
+        "transaction_id": "TXN002840",
+        "issues": [
+          "Amount mismatch: 9927.81 != 33150.06"
+        ]
+      },
+      {
+        "row": 2841,
+        "transaction_id": "TXN002842",
+        "issues": [
+          "Amount mismatch: 3187.81 != 36288.8"
+        ]
+      },
+      {
+        "row": 2868,
+        "transaction_id": "TXN002869",
+        "issues": [
+          "Negative quantity: -2"
+        ]
+      },
+      {
+        "row": 2921,
+        "transaction_id": "TXN002922",
+        "issues": [
+          "Amount mismatch: 6455.09 != 12868.699999999999"
+        ]
+      },
+      {
+        "row": 2929,
+        "transaction_id": "TXN002930",
+        "issues": [
+          "Negative quantity: -3"
+        ]
+      },
+      {
+        "row": 2933,
+        "transaction_id": "TXN002934",
+        "issues": [
+          "Negative quantity: -10"
+        ]
+      },
+      {
+        "row": 3036,
+        "transaction_id": "TXN003037",
+        "issues": [
+          "Amount mismatch: 8476.45 != 33496.88"
+        ]
+      },
+      {
+        "row": 3037,
+        "transaction_id": "TXN003038",
+        "issues": [
+          "Amount mismatch: 1750.0 != 9136.82"
+        ]
+      },
+      {
+        "row": 3052,
+        "transaction_id": "TXN003053",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 3053,
+        "transaction_id": "TXN003054",
+        "issues": [
+          "Amount mismatch: 1002.87 != 26904.43"
+        ]
+      },
+      {
+        "row": 3093,
+        "transaction_id": "TXN003094",
+        "issues": [
+          "Amount mismatch: 607.67 != 43384.92"
+        ]
+      },
+      {
+        "row": 3153,
+        "transaction_id": "TXN003154",
+        "issues": [
+          "Amount mismatch: 6139.03 != 40840.15"
+        ]
+      },
+      {
+        "row": 3154,
+        "transaction_id": "TXN003155",
+        "issues": [
+          "Negative quantity: -15"
+        ]
+      },
+      {
+        "row": 3195,
+        "transaction_id": "TXN003196",
+        "issues": [
+          "Amount mismatch: 3670.16 != 28924.64"
+        ]
+      },
+      {
+        "row": 3207,
+        "transaction_id": "TXN003208",
+        "issues": [
+          "Negative quantity: -4"
+        ]
+      },
+      {
+        "row": 3220,
+        "transaction_id": "TXN003221",
+        "issues": [
+          "Amount mismatch: 8031.71 != 66303.72"
+        ]
+      },
+      {
+        "row": 3238,
+        "transaction_id": "TXN003239",
+        "issues": [
+          "Negative quantity: -20"
+        ]
+      },
+      {
+        "row": 3296,
+        "transaction_id": "TXN003297",
+        "issues": [
+          "Amount mismatch: 9058.7 != 11978.230000000001"
+        ]
+      },
+      {
+        "row": 3299,
+        "transaction_id": "TXN003300",
+        "issues": [
+          "Amount mismatch: 2542.16 != 52270.4"
+        ]
+      },
+      {
+        "row": 3347,
+        "transaction_id": "TXN003348",
+        "issues": [
+          "Negative quantity: -1"
+        ]
+      },
+      {
+        "row": 3368,
+        "transaction_id": "TXN003369",
+        "issues": [
+          "Amount mismatch: 9277.89 != 24703.63"
+        ]
+      },
+      {
+        "row": 3444,
+        "transaction_id": "TXN003445",
+        "issues": [
+          "Amount mismatch: 723.34 != 3261.69"
+        ]
+      },
+      {
+        "row": 3453,
+        "transaction_id": "TXN003454",
+        "issues": [
+          "Amount mismatch: 7169.93 != 3614.26"
+        ]
+      },
+      {
+        "row": 3471,
+        "transaction_id": "TXN003472",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 3503,
+        "transaction_id": "TXN003504",
+        "issues": [
+          "Amount mismatch: 1107.39 != 8132.599999999999"
+        ]
+      },
+      {
+        "row": 3564,
+        "transaction_id": "TXN003565",
+        "issues": [
+          "Amount mismatch: 4909.36 != 12607.08"
+        ]
+      },
+      {
+        "row": 3592,
+        "transaction_id": "TXN003593",
+        "issues": [
+          "Amount mismatch: 9134.74 != 60025.3"
+        ]
+      },
+      {
+        "row": 3611,
+        "transaction_id": "TXN003612",
+        "issues": [
+          "Amount mismatch: 4488.06 != 14712.300000000001"
+        ]
+      },
+      {
+        "row": 3615,
+        "transaction_id": "TXN003616",
+        "issues": [
+          "Negative quantity: -7"
+        ]
+      },
+      {
+        "row": 3633,
+        "transaction_id": "TXN003634",
+        "issues": [
+          "Amount mismatch: 868.35 != 22481.059999999998"
+        ]
+      },
+      {
+        "row": 3634,
+        "transaction_id": "TXN003635",
+        "issues": [
+          "Amount mismatch: 7139.18 != 6759.6900000000005"
+        ]
+      },
+      {
+        "row": 3704,
+        "transaction_id": "TXN003705",
+        "issues": [
+          "Negative quantity: -13"
+        ]
+      },
+      {
+        "row": 3725,
+        "transaction_id": "TXN003726",
+        "issues": [
+          "Negative quantity: -6"
+        ]
+      },
+      {
+        "row": 3750,
+        "transaction_id": "TXN003751",
+        "issues": [
+          "Amount mismatch: 240.09 != 26855.879999999997"
+        ]
+      },
+      {
+        "row": 3774,
+        "transaction_id": "TXN003775",
+        "issues": [
+          "Amount mismatch: 9227.53 != 3619.84"
+        ]
+      },
+      {
+        "row": 3775,
+        "transaction_id": "TXN003776",
+        "issues": [
+          "Amount mismatch: 4699.74 != 20491.62"
+        ]
+      },
+      {
+        "row": 3782,
+        "transaction_id": "TXN003783",
+        "issues": [
+          "Amount mismatch: 7388.83 != 34669.46"
+        ]
+      },
+      {
+        "row": 3825,
+        "transaction_id": "TXN003826",
+        "issues": [
+          "Negative quantity: -8"
+        ]
+      },
+      {
+        "row": 3972,
+        "transaction_id": "TXN003973",
+        "issues": [
+          "Amount mismatch: 4116.1 != 13182.119999999999"
+        ]
+      },
+      {
+        "row": 3977,
+        "transaction_id": "TXN003978",
+        "issues": [
+          "Amount mismatch: 9200.48 != 1633.17"
+        ]
+      },
+      {
+        "row": 3985,
+        "transaction_id": "TXN003986",
+        "issues": [
+          "Amount mismatch: 4074.96 != 74916.75"
+        ]
+      },
+      {
+        "row": 4012,
+        "transaction_id": "TXN004013",
+        "issues": [
+          "Negative quantity: -18"
+        ]
+      },
+      {
+        "row": 4016,
+        "transaction_id": "TXN004017",
+        "issues": [
+          "Negative quantity: -8"
+        ]
+      },
+      {
+        "row": 4032,
+        "transaction_id": "TXN004033",
+        "issues": [
+          "Negative quantity: -16"
+        ]
+      },
+      {
+        "row": 4079,
+        "transaction_id": "TXN004080",
+        "issues": [
+          "Amount mismatch: 2572.84 != 14882.579999999998"
+        ]
+      },
+      {
+        "row": 4158,
+        "transaction_id": "TXN004159",
+        "issues": [
+          "Negative quantity: -6"
+        ]
+      },
+      {
+        "row": 4169,
+        "transaction_id": "TXN004170",
+        "issues": [
+          "Negative quantity: -1"
+        ]
+      },
+      {
+        "row": 4196,
+        "transaction_id": "TXN004197",
+        "issues": [
+          "Amount mismatch: 4976.09 != 9417.75"
+        ]
+      },
+      {
+        "row": 4198,
+        "transaction_id": "TXN004199",
+        "issues": [
+          "Amount mismatch: 5614.38 != 13223.82"
+        ]
+      },
+      {
+        "row": 4302,
+        "transaction_id": "TXN004303",
+        "issues": [
+          "Amount mismatch: 1922.51 != 37536.07"
+        ]
+      },
+      {
+        "row": 4304,
+        "transaction_id": "TXN004305",
+        "issues": [
+          "Negative quantity: -10"
+        ]
+      },
+      {
+        "row": 4331,
+        "transaction_id": "TXN004332",
+        "issues": [
+          "Amount mismatch: 7758.85 != 34200.24"
+        ]
+      },
+      {
+        "row": 4409,
+        "transaction_id": "TXN004410",
+        "issues": [
+          "Amount mismatch: 519.95 != 14031.900000000001"
+        ]
+      },
+      {
+        "row": 4451,
+        "transaction_id": "TXN004452",
+        "issues": [
+          "Negative quantity: -7"
+        ]
+      },
+      {
+        "row": 4520,
+        "transaction_id": "TXN004521",
+        "issues": [
+          "Negative quantity: -13"
+        ]
+      },
+      {
+        "row": 4624,
+        "transaction_id": "TXN004625",
+        "issues": [
+          "Amount mismatch: 1050.34 != 404.89"
+        ]
+      },
+      {
+        "row": 4661,
+        "transaction_id": "TXN004662",
+        "issues": [
+          "Amount mismatch: 3891.17 != 9992.29"
+        ]
+      },
+      {
+        "row": 4675,
+        "transaction_id": "TXN004676",
+        "issues": [
+          "Negative quantity: -14"
+        ]
+      },
+      {
+        "row": 4681,
+        "transaction_id": "TXN004682",
+        "issues": [
+          "Negative quantity: -5"
+        ]
+      },
+      {
+        "row": 4692,
+        "transaction_id": "TXN004693",
+        "issues": [
+          "Negative quantity: -11"
+        ]
+      },
+      {
+        "row": 4694,
+        "transaction_id": "TXN004695",
+        "issues": [
+          "Amount mismatch: 3069.99 != 23831.43"
+        ]
+      },
+      {
+        "row": 4717,
+        "transaction_id": "TXN004718",
+        "issues": [
+          "Amount mismatch: 1492.12 != 6994.349999999999"
+        ]
+      },
+      {
+        "row": 4749,
+        "transaction_id": "TXN004750",
+        "issues": [
+          "Negative quantity: -10"
+        ]
+      },
+      {
+        "row": 4777,
+        "transaction_id": "TXN004778",
+        "issues": [
+          "Negative quantity: -11"
+        ]
+      },
+      {
+        "row": 4783,
+        "transaction_id": "TXN004784",
+        "issues": [
+          "Amount mismatch: 8501.03 != 36534.96"
+        ]
+      },
+      {
+        "row": 4821,
+        "transaction_id": "TXN004822",
+        "issues": [
+          "Amount mismatch: 8534.92 != 62114.39"
+        ]
+      },
+      {
+        "row": 4862,
+        "transaction_id": "TXN004863",
+        "issues": [
+          "Negative quantity: -19"
+        ]
+      },
+      {
+        "row": 4886,
+        "transaction_id": "TXN004887",
+        "issues": [
+          "Amount mismatch: 4123.77 != 3679.6499999999996"
+        ]
+      },
+      {
+        "row": 4939,
+        "transaction_id": "TXN004940",
+        "issues": [
+          "Negative quantity: -17"
+        ]
+      }
+    ]
+  }
+}

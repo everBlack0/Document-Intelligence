@@ -1,0 +1,9 @@
+timestamp,table,action,records_affected
+2025-11-19 19:49:24.395468,customers,Removed duplicate emails,63
+2025-11-19 19:49:24.950868,customers,Nullified invalid emails,26
+2025-11-19 19:49:25.099440,customers,Filled missing companies,92
+2025-11-19 19:49:25.308146,products,Removed missing prices,3
+2025-11-19 19:49:25.365972,products,Filled missing stock,5
+2025-11-19 19:49:25.638277,transactions,Removed invalid foreign keys,425
+2025-11-19 19:49:25.640274,transactions,Removed negative quantities,59
+2025-11-19 19:49:25.741905,transactions,Fixed amount mismatches,84

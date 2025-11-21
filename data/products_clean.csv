@@ -1,0 +1,148 @@
+product_id,product_name,category,price,cost,stock_quantity,supplier,sku,weight_kg,discontinued
+PROD0001,Audience Enterprise,Services,243.65,146.19,134.0,Farrell-Grimes,XDA-9474,22.6,False
+PROD0002,Try Premium,Services,4236.54,2541.92,337.0,Pruitt-Robinson,NRX-1058,38.3,False
+PROD0003,Site Enterprise,Electronics,2272.49,1363.49,269.0,Smith PLC,CNG-6739,8.99,False
+PROD0005,Involve Basic,Software,2177.82,1306.69,454.0,"Boyer, Holland and Todd",ESG-1676,7.48,False
+PROD0006,Mr Enterprise,Software,3590.02,2154.01,164.0,Mendoza-Kane,APB-2883,42.72,False
+PROD0007,Off Plus,Services,4401.14,2640.68,392.0,"Escobar, Estrada and Johnson",LLK-6276,21.04,False
+PROD0008,Create Basic,Software,3601.23,2160.74,271.0,Reynolds-Wallace,CPZ-8093,13.05,False
+PROD0009,Bed Basic,Software,2789.41,1673.65,208.0,Mayo-Nguyen,MAD-2898,26.4,False
+PROD0010,Film Enterprise,Hardware,326.69,196.01,236.0,"Silva, Stokes and Cunningham",NEE-1255,4.18,False
+PROD0011,Make Enterprise,Services,3394.65,2036.79,266.0,Hamilton PLC,JMJ-7640,47.18,False
+PROD0012,Hope Plus,Services,1267.99,760.79,74.0,"Patel, Stewart and Glass",XYV-4171,22.95,False
+PROD0013,Meeting Pro,Accessories,2107.89,1264.73,337.0,"Aguilar, Armstrong and Ashley",WZF-2956,39.72,False
+PROD0014,Nor Basic,Hardware,1619.87,971.92,96.0,"Alexander, Wong and Skinner",DPX-4860,17.85,False
+PROD0015,Staff Premium,Services,3854.02,2312.41,269.0,Smith PLC,TOL-2449,32.33,False
+PROD0016,Necessary Basic,Hardware,4512.47,2707.48,377.0,Hoffman-Small,PBX-5703,18.58,False
+PROD0017,Chance Enterprise,Accessories,2190.81,1314.49,0.0,"Gonzalez, Martinez and Simon",PGZ-2501,5.7,False
+PROD0018,Thing Premium,Software,4690.13,2814.08,91.0,"Johnson, Hill and Duncan",JLK-0695,41.7,False
+PROD0019,Dream Basic,Electronics,4626.8,2776.08,389.0,Russell and Sons,KCA-1806,40.3,False
+PROD0020,Stay Premium,Hardware,3396.51,2037.91,316.0,Fowler-Smith,PTB-2426,9.4,False
+PROD0021,Chair Plus,Services,48.07,28.84,94.0,Miles-Andrews,BSZ-5374,28.41,False
+PROD0022,General Premium,Hardware,1953.8,1172.28,319.0,Henson-Vaughn,XAR-4469,18.64,False
+PROD0023,Standard Pro,Hardware,135.93,81.56,266.0,Scott-Le,PTQ-8735,19.99,False
+PROD0024,Yard Plus,Services,4495.73,2697.44,171.0,Robinson-Rivera,JIQ-1466,43.82,False
+PROD0025,Test Basic,Services,4068.67,2441.2,23.0,Gomez-Sawyer,YSJ-3483,23.2,False
+PROD0026,Site Premium,Software,4794.36,2876.62,193.0,Stanley LLC,FNB-8626,29.27,False
+PROD0027,Including Plus,Accessories,488.98,293.39,311.0,Holmes-Allen,HEA-0775,16.78,False
+PROD0028,Window Pro,Accessories,1264.55,758.73,469.0,"Santana, Roberts and Moore",QPQ-6983,6.26,False
+PROD0029,First Plus,Services,2393.14,1435.88,392.0,Savage Ltd,CWB-6958,18.61,False
+PROD0030,Source Premium,Hardware,2390.0,1434.0,317.0,"Tyler, Flores and Brown",RZD-0928,28.74,False
+PROD0031,Company Basic,Electronics,3938.8,2363.28,367.0,"Carson, Williams and Gonzalez",CSD-2939,1.55,False
+PROD0032,Likely Basic,Software,4385.42,2631.25,40.0,Melendez Group,OYW-2954,15.2,False
+PROD0033,Reflect Basic,Accessories,2209.08,1325.45,185.0,"Montes, Smith and Hart",VJW-0162,33.61,False
+PROD0034,Break Plus,Electronics,1689.89,1013.93,480.0,Johnson-Anderson,QLJ-0450,49.03,False
+PROD0035,Between Plus,Electronics,3827.68,2296.61,253.0,Clark-Perez,QXR-1279,5.3,False
+PROD0036,Right Plus,Electronics,4027.12,2416.27,228.0,"Cohen, Holloway and Christensen",ZUU-9531,12.77,False
+PROD0037,Western Basic,Services,1801.6,1080.96,154.0,Rodriguez and Sons,KZW-5904,41.42,False
+PROD0038,Crime Enterprise,Services,3550.21,2130.13,0.0,Montoya-Hernandez,HSD-6625,43.42,False
+PROD0039,Need Pro,Software,1482.2,889.32,111.0,Crawford-Rice,VFQ-8554,36.86,False
+PROD0040,Project Basic,Hardware,1732.23,1039.34,180.0,Davila-Yates,GFE-1935,8.87,False
+PROD0041,Reduce Premium,Services,1414.78,848.87,376.0,Cooper-Howard,IEL-3706,43.37,False
+PROD0042,Of Plus,Electronics,891.85,535.11,41.0,Perry and Sons,GIF-3746,48.81,False
+PROD0043,Region Basic,Software,3282.06,1969.24,150.0,Rivas-Brooks,GLW-6264,44.83,False
+PROD0044,Language Plus,Electronics,1399.39,839.63,335.0,Palmer PLC,KAL-1876,25.84,False
+PROD0045,Pretty Basic,Accessories,3738.37,2243.02,6.0,Coleman and Sons,BYP-1963,24.08,False
+PROD0046,Wind Basic,Electronics,1487.48,892.49,42.0,"Harper, Dodson and Graham",CTV-7045,44.7,False
+PROD0047,Set Premium,Software,1134.74,680.84,143.0,"Underwood, Fernandez and Hardin",RZG-2673,8.44,False
+PROD0048,Yourself Pro,Hardware,2199.78,1319.87,176.0,Farley and Sons,HCT-4388,9.17,False
+PROD0049,Morning Enterprise,Software,1902.65,1141.59,260.0,Horn-Davis,XMP-4202,8.77,False
+PROD0050,Institution Plus,Accessories,2211.27,1326.76,463.0,Diaz-Trevino,GPQ-2823,6.36,False
+PROD0051,Cause Pro,Electronics,4152.08,2491.25,63.0,Cox-Watson,NEH-6729,16.71,False
+PROD0052,Serious Plus,Accessories,2387.96,1432.78,147.0,Carter-Johnson,HTM-4431,29.63,False
+PROD0053,Radio Enterprise,Hardware,2839.53,1703.72,213.0,Wright-Andrade,RPK-5310,49.45,True
+PROD0054,Red Premium,Hardware,2250.85,1350.51,481.0,"Webb, Wilson and Day",RLH-5062,11.42,False
+PROD0055,Report Basic,Services,3753.43,2252.06,241.0,Jacobs-Price,KGH-5173,18.8,False
+PROD0056,Thousand Pro,Accessories,2146.54,1287.92,454.0,Thomas-Mendez,NJK-0873,27.89,False
+PROD0057,Billion Basic,Hardware,4103.31,2461.99,263.0,"Pierce, Sanders and Yoder",BXE-5737,40.51,False
+PROD0058,Build Pro,Electronics,207.56,124.54,220.0,Howard PLC,CPS-8770,5.4,False
+PROD0059,Half Premium,Services,469.81,281.89,180.0,"Yang, Pittman and Miller",UDA-3044,3.1,False
+PROD0060,Table Plus,Hardware,594.1,356.46,477.0,Smith Ltd,FJN-6838,13.99,False
+PROD0061,Already Plus,Accessories,2257.24,1354.34,205.0,Garner LLC,UGZ-5029,31.88,False
+PROD0062,Local Premium,Accessories,4258.29,2554.97,386.0,Williams-Wong,XUY-0409,37.88,False
+PROD0063,Describe Plus,Software,3187.86,1912.72,317.0,Russell-Norris,TUJ-5418,8.07,False
+PROD0064,Education Basic,Software,3757.76,2254.66,370.0,Weaver-Davis,CLE-1382,40.97,False
+PROD0065,Anything Basic,Electronics,1347.1,808.26,329.0,Garcia-Sanchez,TKJ-6018,10.37,False
+PROD0066,Able Plus,Hardware,4007.16,2404.3,50.0,Young Ltd,LCX-8253,29.2,False
+PROD0067,Oil Enterprise,Accessories,343.94,206.36,433.0,"Gonzalez, Simon and Keith",OAA-6816,17.52,True
+PROD0068,Economy Pro,Accessories,2483.27,1489.96,0.0,"Cunningham, Contreras and Miller",ADV-7369,49.84,False
+PROD0069,Mrs Pro,Software,1377.28,826.37,214.0,"Mccarthy, Wong and Patterson",WIF-2000,14.08,False
+PROD0070,Even Premium,Hardware,550.81,330.49,477.0,"Love, Deleon and Levy",PRJ-0716,48.79,False
+PROD0071,His Basic,Software,1726.82,1036.09,46.0,Bauer Ltd,LND-8951,3.42,False
+PROD0073,High Premium,Services,2274.09,1364.45,41.0,Donovan-Fisher,WVY-7296,26.76,True
+PROD0074,Test Enterprise,Services,3143.57,1886.14,422.0,Greene Group,CCU-6713,7.38,False
+PROD0075,Return Pro,Services,4042.67,2425.6,109.0,Watts Ltd,BPL-8862,35.57,False
+PROD0076,Health Premium,Accessories,2170.68,1302.41,21.0,Rodriguez-Harmon,BXX-6783,36.09,False
+PROD0077,Miss Enterprise,Services,2730.39,1638.23,256.0,Ellis and Sons,CKU-8874,32.06,False
+PROD0078,Challenge Enterprise,Software,3923.75,2354.25,299.0,Mcdaniel Ltd,TYZ-4614,37.08,False
+PROD0079,Various Enterprise,Hardware,1227.23,736.34,403.0,Thompson-Coleman,EZD-3041,5.85,False
+PROD0080,Keep Plus,Electronics,2592.6,1555.56,283.0,Sutton and Sons,GOH-1524,41.12,False
+PROD0081,Plant Plus,Accessories,110.2,66.12,0.0,Mooney-Mclaughlin,BQY-3647,34.13,False
+PROD0082,Form Basic,Hardware,1498.71,899.23,100.0,Ryan-Cunningham,NYJ-9870,17.26,False
+PROD0083,Operation Basic,Electronics,2842.03,1705.22,448.0,Smith LLC,POZ-8379,45.65,False
+PROD0084,Shoulder Enterprise,Accessories,1475.5,885.3,257.0,Vaughn Inc,XTM-5922,28.08,False
+PROD0085,Build Pro,Software,4145.75,2487.45,294.0,"Schneider, Olson and Brown",ECQ-5934,21.95,False
+PROD0086,Apply Pro,Accessories,4320.26,2592.16,172.0,Newton-Jennings,CKI-9118,48.07,False
+PROD0087,Must Basic,Software,3306.31,1983.79,78.0,Campbell Inc,IHC-8301,9.51,False
+PROD0088,Same Premium,Electronics,4348.9,2609.34,237.0,"Barton, Shah and Pearson",NUY-7578,24.83,True
+PROD0089,Think Basic,Electronics,2913.49,1748.09,335.0,"Meyer, King and Ray",NMD-4997,38.88,False
+PROD0090,Four Premium,Accessories,1714.23,1028.54,147.0,Spears and Sons,RIA-1711,7.82,False
+PROD0091,Street Plus,Electronics,2471.68,1483.01,486.0,Travis-Kelly,QGA-1898,12.12,False
+PROD0092,Lead Premium,Hardware,4986.19,2991.71,332.0,Vasquez Ltd,AMG-5631,25.58,False
+PROD0093,Concern Basic,Software,1199.68,719.81,161.0,"Murray, Friedman and Wall",AMT-7261,7.16,False
+PROD0094,Politics Premium,Services,2153.28,1291.97,482.0,Robinson-Sloan,NHS-8119,31.65,False
+PROD0095,See Pro,Software,3378.96,2027.38,351.0,"Wong, Eaton and Brown",WNP-8201,12.54,False
+PROD0096,Than Premium,Accessories,363.26,217.96,392.0,Porter Group,HYO-7532,34.42,True
+PROD0097,Suffer Basic,Electronics,4820.31,2892.19,353.0,"Lee, Mccall and Lang",HVR-3179,29.31,False
+PROD0098,Particular Enterprise,Software,1017.49,610.49,472.0,Webster Inc,ERK-4903,20.11,False
+PROD0099,Plant Basic,Hardware,2132.57,1279.54,170.0,Brady-Watson,SAP-5835,9.65,False
+PROD0100,Response Pro,Software,4037.45,2422.47,30.0,"Stark, Kelley and Rivas",MOJ-2743,36.22,False
+PROD0101,Check Enterprise,Electronics,3929.76,2357.86,498.0,Waters-Mcclain,MSV-1741,46.0,False
+PROD0102,Create Basic,Hardware,3329.71,1997.83,456.0,Grant-Humphrey,GTL-4762,28.56,False
+PROD0103,Seat Premium,Hardware,3917.11,2350.27,248.0,Sullivan Inc,KMQ-1863,4.15,False
+PROD0105,Director Premium,Electronics,862.21,517.33,301.0,Morrison Inc,QVV-7968,14.33,False
+PROD0106,Stage Pro,Hardware,3154.99,1892.99,333.0,"Williams, Matthews and Dominguez",DIO-4598,9.76,False
+PROD0107,Fall Premium,Accessories,3755.3,2253.18,297.0,"Johnson, Galloway and Carr",OXM-2177,36.74,False
+PROD0108,Get Enterprise,Electronics,3354.31,2012.59,416.0,"Bautista, Frost and Barnes",NNE-8113,27.99,False
+PROD0109,Dark Pro,Software,1000.74,600.44,0.0,Chavez-Mendoza,TSA-2173,18.62,False
+PROD0110,Seat Pro,Accessories,1930.22,1158.13,228.0,Torres Ltd,SNH-2241,29.6,False
+PROD0111,Until Plus,Services,2807.64,1684.58,479.0,"Perez, Pacheco and Jenkins",UTA-3236,39.73,False
+PROD0112,Between Pro,Services,4049.6,2429.76,344.0,"Garcia, Gibbs and Roberts",JQQ-2484,40.35,False
+PROD0113,Allow Premium,Electronics,1494.59,896.75,27.0,Steele and Sons,CAW-5094,33.24,False
+PROD0114,Science Pro,Software,4978.07,2986.84,148.0,Wilson Ltd,ARA-8615,11.38,False
+PROD0115,Position Premium,Accessories,1750.22,1050.13,240.0,"Mitchell, Parker and Bell",MDC-9891,21.56,False
+PROD0116,Front Plus,Software,1406.84,844.1,471.0,Rivas-Anderson,GLY-5190,24.24,False
+PROD0117,Trade Premium,Accessories,2877.09,1726.25,109.0,Contreras Inc,UNR-0356,21.41,False
+PROD0118,Course Premium,Hardware,899.5,539.7,414.0,"Lane, Branch and Johnson",TYB-2376,0.23,False
+PROD0119,Past Enterprise,Electronics,2324.61,1394.77,11.0,"Zuniga, Henderson and Thompson",OIY-2953,29.41,False
+PROD0120,Better Plus,Hardware,621.73,373.04,472.0,"Wright, Davenport and Weber",NYO-8390,31.48,False
+PROD0121,Step Basic,Electronics,1252.12,751.27,446.0,Martinez-Valdez,BRL-2406,30.44,False
+PROD0122,Music Basic,Electronics,4750.55,2850.33,451.0,"Lopez, Ortiz and Harris",OPQ-4889,18.29,False
+PROD0123,Detail Premium,Hardware,3041.6,1824.96,280.0,Watson-Crosby,QUC-8669,47.47,False
+PROD0124,Movement Plus,Accessories,1283.35,770.01,15.0,Parsons-Cox,UJL-4243,15.03,False
+PROD0125,Identify Enterprise,Hardware,798.05,478.83,104.0,"Duffy, Spencer and Cooper",BKW-7435,45.79,False
+PROD0126,Common Premium,Software,1072.19,643.31,188.0,"Schultz, Boyle and Roman",OAP-5947,41.25,False
+PROD0127,Outside Enterprise,Software,1522.97,913.78,66.0,Roman-Jacobs,UMG-6453,15.94,False
+PROD0128,Those Enterprise,Hardware,1082.73,649.64,357.0,Sullivan-Williams,MAC-7188,15.8,False
+PROD0129,Sound Premium,Services,4348.9,2609.34,374.0,"Yates, Peterson and Taylor",SVU-8734,10.96,False
+PROD0130,Popular Basic,Hardware,2568.8,1541.28,301.0,"Morales, Bennett and Mccarty",NLQ-6798,0.14,False
+PROD0131,Loss Plus,Electronics,1105.37,663.22,372.0,Ortiz Inc,DFQ-7069,7.24,False
+PROD0132,Pretty Pro,Hardware,1409.71,845.83,162.0,Odonnell-Miller,GVZ-3847,27.59,False
+PROD0133,Media Enterprise,Software,3947.13,2368.28,137.0,Barnes-Luna,UGB-0518,46.27,False
+PROD0134,Yet Pro,Hardware,3734.82,2240.89,284.0,Parks Group,URL-7449,28.4,False
+PROD0135,Democratic Enterprise,Electronics,2594.79,1556.87,174.0,Benson-Booker,HUB-5969,23.01,False
+PROD0136,Use Plus,Services,3246.24,1947.74,128.0,Nguyen-Blankenship,YOF-5669,33.38,False
+PROD0137,Gun Pro,Services,3993.5,2396.1,128.0,Williams-Summers,EES-4286,39.15,False
+PROD0138,Not Basic,Electronics,3463.61,2078.17,15.0,"Jackson, Rivera and Griffin",DRP-4025,38.92,False
+PROD0139,Nothing Basic,Services,2391.7,1435.02,320.0,Savage-Duarte,GYE-6264,42.97,True
+PROD0140,Professional Premium,Hardware,2810.06,1686.04,474.0,Hodges-Wright,JDQ-4936,1.45,False
+PROD0141,Image Pro,Hardware,4080.61,2448.37,461.0,Morris LLC,XFW-3010,12.92,False
+PROD0142,Chance Plus,Services,4867.92,2920.75,391.0,Dunn-Bennett,AWS-5193,30.98,False
+PROD0143,Question Basic,Services,3648.64,2189.18,339.0,"Heath, Hernandez and Oneill",YWE-7758,14.91,False
+PROD0144,Anything Enterprise,Electronics,3281.68,1969.01,35.0,Hughes Group,NQT-2036,21.76,False
+PROD0145,Response Premium,Hardware,4162.96,2497.78,231.0,Lewis-Larson,VVT-6896,18.24,False
+PROD0146,Election Basic,Electronics,3686.54,2211.92,310.0,Garcia Inc,CRA-2335,29.0,False
+PROD0147,Behavior Pro,Accessories,815.26,489.16,239.0,Klein-Newton,CTR-0731,48.94,False
+PROD0148,Trial Plus,Accessories,1383.35,830.01,181.0,Murray-Mercado,PZC-2626,30.4,False
+PROD0149,Nothing Enterprise,Accessories,4191.83,2515.1,335.0,Horton-Hicks,QYF-8977,39.69,False
+PROD0150,Spring Enterprise,Electronics,2764.73,1658.84,87.0,Austin-Sutton,ILW-3485,37.05,False
